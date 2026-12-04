@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:39:31.013941+00:00",
+  "generated_at": "2026-12-04T14:35:17.415625+00:00",
   "sources": {
     "kev": {
       "fetched": true,
@@ -7,11 +7,11 @@
     },
     "epss": {
       "fetched": true,
-      "entries": 335
+      "entries": 336
     },
     "nvd": {
       "fetched": true,
-      "entries": 336
+      "entries": 338
     }
   },
   "apps": [
@@ -1109,7 +1109,7 @@
       "fixed_version": "42.0.0",
       "app": "pygoat",
       "cvss": 7.5,
-      "epss": 0.01118,
+      "epss": 0.01109,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 20,
@@ -1393,6 +1393,30 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-33034:django:4.2",
+      "cve": "CVE-2026-33034",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "4.2.30",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00873,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\nASGI requests with a missing or understated `Content-Length` header could\r\nbypass the `DATA_UPLOAD_MAX_MEMORY_SIZE` limit when reading\r\n`HttpRequest.body`, allowing remote attackers to load an unbounded request body into\r\nmemory.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Superior for reporting this issue.",
+        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.4, 5.2 anterior a 5.2.13 y 4.2 anterior a 4.2.30.\nLas solicitudes ASGI con un encabezado \u2019Content-Length\u2019 faltante o subestimado podr\u00edan eludir el l\u00edmite de \u2019DATA_UPLOAD_MAX_MEMORY_SIZE\u2019 al leer \u2019HttpRequest.body\u2019, permitiendo a atacantes remotos cargar un cuerpo de solicitud ilimitado en la memoria.\nLas series de Django anteriores y no compatibles (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n podr\u00edan estar afectadas.\nDjango desea agradecer a Superior por reportar este problema."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-25673:django:4.2",
       "cve": "CVE-2026-25673",
       "package": "django",
@@ -1467,30 +1491,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-33034:django:4.2",
-      "cve": "CVE-2026-33034",
-      "package": "django",
-      "ecosystem": "PyPI",
-      "installed_version": "4.2",
-      "fixed_version": "4.2.30",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00816,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\nASGI requests with a missing or understated `Content-Length` header could\r\nbypass the `DATA_UPLOAD_MAX_MEMORY_SIZE` limit when reading\r\n`HttpRequest.body`, allowing remote attackers to load an unbounded request body into\r\nmemory.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Superior for reporting this issue.",
-        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.4, 5.2 anterior a 5.2.13 y 4.2 anterior a 4.2.30.\nLas solicitudes ASGI con un encabezado \u2019Content-Length\u2019 faltante o subestimado podr\u00edan eludir el l\u00edmite de \u2019DATA_UPLOAD_MAX_MEMORY_SIZE\u2019 al leer \u2019HttpRequest.body\u2019, permitiendo a atacantes remotos cargar un cuerpo de solicitud ilimitado en la memoria.\nLas series de Django anteriores y no compatibles (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n podr\u00edan estar afectadas.\nDjango desea agradecer a Superior por reportar este problema."
-      },
-      "references": [
-        "https://docs.djangoproject.com/en/dev/releases/security/",
-        "https://groups.google.com/g/django-announce",
-        "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2025-66418:urllib3:1.26.9",
       "cve": "CVE-2025-66418",
       "package": "urllib3",
@@ -1534,6 +1534,30 @@
       "references": [
         "https://github.com/urllib3/urllib3/commit/c19571de34c47de3a766541b041637ba5f716ed7",
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-2xpw-w6gg-jr37"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-33033:django:4.2",
+      "cve": "CVE-2026-33033",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "4.2.30",
+      "app": "pygoat",
+      "cvss": 6.5,
+      "epss": 0.00998,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\n`MultiPartParser` allows remote attackers to degrade performance by submitting multipart uploads with `Content-Transfer-Encoding: base64` including excessive whitespace.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Seokchan Yoon for reporting this issue.",
+        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.4, 5.2 anterior a 5.2.13 y 4.2 anterior a 4.2.30.\n\u2019MultiPartParser\u2019 permite a atacantes remotos degradar el rendimiento mediante el env\u00edo de cargas multipart con \u2019Content-Transfer-Encoding: base64\u2019 que incluyen espacios en blanco excesivos.\nSeries de Django anteriores no compatibles (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n podr\u00edan verse afectadas.\nDjango desea agradecer a Seokchan Yoon por informar sobre este problema."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
       ]
     },
     {
@@ -1612,32 +1636,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2023-30608:sqlparse:0.3.1",
-      "cve": "CVE-2023-30608",
-      "package": "sqlparse",
-      "ecosystem": "PyPI",
-      "installed_version": "0.3.1",
-      "fixed_version": "0.4.4",
-      "app": "pygoat",
-      "cvss": 5.5,
-      "epss": 0.0098,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 14,
-      "priority_label": "low",
-      "summary": {
-        "en": "sqlparse is a non-validating SQL parser module for Python. In affected versions the SQL parser contains a regular expression that is vulnerable to ReDoS (Regular Expression Denial of Service). This issue was introduced by commit `e75e358`. The vulnerability may lead to Denial of Service (DoS). This issues has been fixed in sqlparse 0.4.4 by commit `c457abd5f`. Users are advised to upgrade. There are no known workarounds for this issue."
-      },
-      "references": [
-        "https://github.com/andialbrecht/sqlparse/commit/c457abd5f097dd13fb21543381e7cfafe7d31cfb",
-        "https://github.com/andialbrecht/sqlparse/commit/e75e35869473832a1eb67772b1adfee2db11b85a",
-        "https://github.com/andialbrecht/sqlparse/security/advisories/GHSA-rrm6-wvj7-cwh2",
-        "https://lists.debian.org/debian-lts-announce/2023/05/msg00017.html",
-        "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS",
-        "https://lists.debian.org/debian-lts-announce/2024/12/msg00022.html"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-40192:pillow:12.1.0",
       "cve": "CVE-2026-40192",
       "package": "pillow",
@@ -1694,6 +1692,32 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2023-30608:sqlparse:0.3.1",
+      "cve": "CVE-2023-30608",
+      "package": "sqlparse",
+      "ecosystem": "PyPI",
+      "installed_version": "0.3.1",
+      "fixed_version": "0.4.4",
+      "app": "pygoat",
+      "cvss": 5.5,
+      "epss": 0.0098,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 14,
+      "priority_label": "low",
+      "summary": {
+        "en": "sqlparse is a non-validating SQL parser module for Python. In affected versions the SQL parser contains a regular expression that is vulnerable to ReDoS (Regular Expression Denial of Service). This issue was introduced by commit `e75e358`. The vulnerability may lead to Denial of Service (DoS). This issues has been fixed in sqlparse 0.4.4 by commit `c457abd5f`. Users are advised to upgrade. There are no known workarounds for this issue."
+      },
+      "references": [
+        "https://github.com/andialbrecht/sqlparse/commit/c457abd5f097dd13fb21543381e7cfafe7d31cfb",
+        "https://github.com/andialbrecht/sqlparse/commit/e75e35869473832a1eb67772b1adfee2db11b85a",
+        "https://github.com/andialbrecht/sqlparse/security/advisories/GHSA-rrm6-wvj7-cwh2",
+        "https://lists.debian.org/debian-lts-announce/2023/05/msg00017.html",
+        "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS",
+        "https://lists.debian.org/debian-lts-announce/2024/12/msg00022.html"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-32274:black:26.1.0",
       "cve": "CVE-2026-32274",
       "package": "black",
@@ -1725,30 +1749,6 @@
         "https://github.com/psf/black/security/advisories/GHSA-3936-cmfr-pm3m",
         "https://github.com/pypa/advisory-database/tree/main/vulns/black/PYSEC-2026-2121.yaml",
         "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-32274.json"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2026-33033:django:4.2",
-      "cve": "CVE-2026-33033",
-      "package": "django",
-      "ecosystem": "PyPI",
-      "installed_version": "4.2",
-      "fixed_version": "4.2.30",
-      "app": "pygoat",
-      "cvss": 6.5,
-      "epss": 0.00933,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 17,
-      "priority_label": "low",
-      "summary": {
-        "en": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\n`MultiPartParser` allows remote attackers to degrade performance by submitting multipart uploads with `Content-Transfer-Encoding: base64` including excessive whitespace.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Seokchan Yoon for reporting this issue.",
-        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.4, 5.2 anterior a 5.2.13 y 4.2 anterior a 4.2.30.\n\u2019MultiPartParser\u2019 permite a atacantes remotos degradar el rendimiento mediante el env\u00edo de cargas multipart con \u2019Content-Transfer-Encoding: base64\u2019 que incluyen espacios en blanco excesivos.\nSeries de Django anteriores no compatibles (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n podr\u00edan verse afectadas.\nDjango desea agradecer a Seokchan Yoon por informar sobre este problema."
-      },
-      "references": [
-        "https://docs.djangoproject.com/en/dev/releases/security/",
-        "https://groups.google.com/g/django-announce",
-        "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
       ]
     },
     {
@@ -1905,8 +1905,8 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112402:pillow:12.1.0",
-      "cve": "CVE-2026-112402",
+      "id": "pygoat:CVE-2026-112894:pillow:12.1.0",
+      "cve": "CVE-2026-112894",
       "package": "pillow",
       "ecosystem": "PyPI",
       "installed_version": "12.1.0",
@@ -1919,12 +1919,12 @@
       "priority_score": 19,
       "priority_label": "low",
       "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow can double free image memory when ImagingScaleAffine encounters a selective allocation failure. The affected fast path handles Transform.EXTENT or pure scale-and-translate Transform.AFFINE operations with the default NEAREST resampling. The output image allocation must succeed while the additional per-column lookup allocation fails, after which the error path deletes image storage that later cleanup releases again. An attacker who can drive such a large Image.transform() operation under memory pressure may trigger the failure. This can crash the process and may corrupt memory. This issue is fixed in version 13.0.0."
+        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow takes quadratic time to reserve PDF object identifiers when saving many frames with save_all enabled. PdfParser.next_object_id() repeatedly rebuilds and scans all previously reserved identifiers for every object. An attacker can supply a multi-frame image, including a small APNG with a large declared frame count, to an application that converts it to a multipage PDF. This can consume excessive CPU and deny service. This issue is fixed in version 13.0.0."
       },
       "references": [
-        "https://github.com/python-pillow/Pillow/commit/aafa6c75f7cdabb9f409a8aac7c780bea31d08d9",
+        "https://github.com/python-pillow/Pillow/commit/f6a852555f1a1bdff7781abf25f1a3b8bd6ce6cb",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-7mwm-ghpf-9vrm"
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jg86-v3jv-hrpm"
       ]
     },
     {
@@ -1951,8 +1951,8 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112894:pillow:12.1.0",
-      "cve": "CVE-2026-112894",
+      "id": "pygoat:CVE-2026-112402:pillow:12.1.0",
+      "cve": "CVE-2026-112402",
       "package": "pillow",
       "ecosystem": "PyPI",
       "installed_version": "12.1.0",
@@ -1965,12 +1965,12 @@
       "priority_score": 19,
       "priority_label": "low",
       "summary": {
-        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow takes quadratic time to reserve PDF object identifiers when saving many frames with save_all enabled. PdfParser.next_object_id() repeatedly rebuilds and scans all previously reserved identifiers for every object. An attacker can supply a multi-frame image, including a small APNG with a large declared frame count, to an application that converts it to a multipage PDF. This can consume excessive CPU and deny service. This issue is fixed in version 13.0.0."
+        "en": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow can double free image memory when ImagingScaleAffine encounters a selective allocation failure. The affected fast path handles Transform.EXTENT or pure scale-and-translate Transform.AFFINE operations with the default NEAREST resampling. The output image allocation must succeed while the additional per-column lookup allocation fails, after which the error path deletes image storage that later cleanup releases again. An attacker who can drive such a large Image.transform() operation under memory pressure may trigger the failure. This can crash the process and may corrupt memory. This issue is fixed in version 13.0.0."
       },
       "references": [
-        "https://github.com/python-pillow/Pillow/commit/f6a852555f1a1bdff7781abf25f1a3b8bd6ce6cb",
+        "https://github.com/python-pillow/Pillow/commit/aafa6c75f7cdabb9f409a8aac7c780bea31d08d9",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jg86-v3jv-hrpm"
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-7mwm-ghpf-9vrm"
       ]
     },
     {
@@ -2126,29 +2126,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112406:pillow:12.1.0",
-      "cve": "CVE-2026-112406",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00573,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow can enter an infinite loop while rewriting PDF pages. PdfParser.rewrite_pages() follows Parent relationships without detecting a cycle in the page tree. An attacker can supply a cyclic PDF to an application that appends an image to that PDF. This can hold the worker at full CPU and deny service. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/b3ebf20c694f2f12537a629c30229a1d5a53f777",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-f2g6-542v-9j58"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-112399:pillow:12.1.0",
       "cve": "CVE-2026-112399",
       "package": "pillow",
@@ -2169,6 +2146,29 @@
         "https://github.com/python-pillow/Pillow/commit/f1acfc54c53502948d0d14121872061df931db48",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-5xm2-6676-qcp9"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-112406:pillow:12.1.0",
+      "cve": "CVE-2026-112406",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00573,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow can enter an infinite loop while rewriting PDF pages. PdfParser.rewrite_pages() follows Parent relationships without detecting a cycle in the page tree. An attacker can supply a cyclic PDF to an application that appends an image to that PDF. This can hold the worker at full CPU and deny service. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/b3ebf20c694f2f12537a629c30229a1d5a53f777",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-f2g6-542v-9j58"
       ]
     },
     {
@@ -2697,6 +2697,30 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-3902:django:4.2",
+      "cve": "CVE-2026-3902",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "4.2.30",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00485,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\n`ASGIRequest` allows a remote attacker to spoof headers by exploiting an ambiguous mapping of two header variants (with hyphens or with underscores) to a single version with underscores.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Tarek Nakkouch for reporting this issue.",
+        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.4, 5.2 anterior a 5.2.13 y 4.2 anterior a 4.2.30.\nASGIRequest permite a un atacante remoto suplantar encabezados al explotar un mapeo ambiguo de dos variantes de encabezado (con guiones o con guiones bajos) a una \u00fanica versi\u00f3n con guiones bajos.\nSeries de Django anteriores y no compatibles (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n pueden verse afectadas.\nDjango desea agradecer a Tarek Nakkouch por informar sobre este problema."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2025-48432:django:4.2",
       "cve": "CVE-2025-48432",
       "package": "django",
@@ -2795,30 +2819,6 @@
         "https://github.com/python-pillow/Pillow/pull/9695",
         "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-xj96-63gp-2gmr"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2026-3902:django:4.2",
-      "cve": "CVE-2026-3902",
-      "package": "django",
-      "ecosystem": "PyPI",
-      "installed_version": "4.2",
-      "fixed_version": "4.2.30",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00453,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\n`ASGIRequest` allows a remote attacker to spoof headers by exploiting an ambiguous mapping of two header variants (with hyphens or with underscores) to a single version with underscores.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Tarek Nakkouch for reporting this issue.",
-        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.4, 5.2 anterior a 5.2.13 y 4.2 anterior a 4.2.30.\nASGIRequest permite a un atacante remoto suplantar encabezados al explotar un mapeo ambiguo de dos variantes de encabezado (con guiones o con guiones bajos) a una \u00fanica versi\u00f3n con guiones bajos.\nSeries de Django anteriores y no compatibles (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n pueden verse afectadas.\nDjango desea agradecer a Tarek Nakkouch por informar sobre este problema."
-      },
-      "references": [
-        "https://docs.djangoproject.com/en/dev/releases/security/",
-        "https://groups.google.com/g/django-announce",
-        "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
       ]
     },
     {
@@ -3318,31 +3318,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-59200:pillow:12.1.0",
-      "cve": "CVE-2026-59200",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "12.3.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00385,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 5.1.0 until 12.3.0, PdfParser.PdfStream.decode() in PIL/PdfParser.py calls zlib.decompress() with bufsize set to the PDF stream Length field without bounding the decompressed output size, allowing a crafted FlateDecode PDF stream to exhaust memory from a small file. This issue is fixed in version 12.3.0.",
-        "es": "Pillow es una biblioteca de im\u00e1genes de Python. Desde la versi\u00f3n 5.1.0 hasta la 12.3.0, PdfParser.PdfStream.decode() en PIL/PdfParser.py llama a zlib.decompress() con bufsize establecido al campo Length del flujo PDF sin limitar el tama\u00f1o de salida descomprimido, permitiendo que un flujo PDF FlateDecode manipulado agote la memoria desde un archivo peque\u00f1o. Este problema est\u00e1 solucionado en la versi\u00f3n 12.3.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/f7a31ea75e460e108c37126da1f47812f21f6b09",
-        "https://github.com/python-pillow/Pillow/pull/9718",
-        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jjj6-mw9f-p565"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
       "cve": "CVE-2026-59205",
       "package": "pillow",
@@ -3365,6 +3340,31 @@
         "https://github.com/python-pillow/Pillow/pull/9715",
         "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-59200:pillow:12.1.0",
+      "cve": "CVE-2026-59200",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "12.3.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00385,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 5.1.0 until 12.3.0, PdfParser.PdfStream.decode() in PIL/PdfParser.py calls zlib.decompress() with bufsize set to the PDF stream Length field without bounding the decompressed output size, allowing a crafted FlateDecode PDF stream to exhaust memory from a small file. This issue is fixed in version 12.3.0.",
+        "es": "Pillow es una biblioteca de im\u00e1genes de Python. Desde la versi\u00f3n 5.1.0 hasta la 12.3.0, PdfParser.PdfStream.decode() en PIL/PdfParser.py llama a zlib.decompress() con bufsize establecido al campo Length del flujo PDF sin limitar el tama\u00f1o de salida descomprimido, permitiendo que un flujo PDF FlateDecode manipulado agote la memoria desde un archivo peque\u00f1o. Este problema est\u00e1 solucionado en la versi\u00f3n 12.3.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/f7a31ea75e460e108c37126da1f47812f21f6b09",
+        "https://github.com/python-pillow/Pillow/pull/9718",
+        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jjj6-mw9f-p565"
       ]
     },
     {
@@ -4162,6 +4162,30 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-4277:django:4.2",
+      "cve": "CVE-2026-4277",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "4.2.30",
+      "app": "pygoat",
+      "cvss": 9.8,
+      "epss": 0.0051,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 25,
+      "priority_label": "medium",
+      "summary": {
+        "en": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\nAdd permissions on inline model instances were not validated on submission of\r\nforged `POST` data in `GenericInlineModelAdmin`.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank N05ec@LZU-DSLab for reporting this issue.",
+        "es": "Se descubri\u00f3 un problema en 6.0 antes de 6.0.4, 5.2 antes de 5.2.13 y 4.2 antes de 4.2.30.\nLos permisos de adici\u00f3n en instancias de modelos en l\u00ednea no se validaron al enviar datos \u2019POST\u2019 falsificados en \u2019GenericInlineModelAdmin\u2019.\nSeries de Django anteriores no soportadas (como 5.0.x, 4.1.x y 3.2.x) no se evaluaron y tambi\u00e9n pueden estar afectadas.\nDjango desea agradecer a N05ec@LZU-DSLab por informar de este problema."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-48524:pyjwt:2.4.0",
       "cve": "CVE-2026-48524",
       "package": "pyjwt",
@@ -4205,30 +4229,6 @@
         "https://github.com/oauthlib/oauthlib/pull/951",
         "https://github.com/oauthlib/oauthlib/releases/tag/v4.0.0",
         "https://github.com/oauthlib/oauthlib/security/advisories/GHSA-hj66-6f7g-4r5v"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2026-4277:django:4.2",
-      "cve": "CVE-2026-4277",
-      "package": "django",
-      "ecosystem": "PyPI",
-      "installed_version": "4.2",
-      "fixed_version": "4.2.30",
-      "app": "pygoat",
-      "cvss": 9.8,
-      "epss": 0.00477,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 25,
-      "priority_label": "medium",
-      "summary": {
-        "en": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\nAdd permissions on inline model instances were not validated on submission of\r\nforged `POST` data in `GenericInlineModelAdmin`.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank N05ec@LZU-DSLab for reporting this issue.",
-        "es": "Se descubri\u00f3 un problema en 6.0 antes de 6.0.4, 5.2 antes de 5.2.13 y 4.2 antes de 4.2.30.\nLos permisos de adici\u00f3n en instancias de modelos en l\u00ednea no se validaron al enviar datos \u2019POST\u2019 falsificados en \u2019GenericInlineModelAdmin\u2019.\nSeries de Django anteriores no soportadas (como 5.0.x, 4.1.x y 3.2.x) no se evaluaron y tambi\u00e9n pueden estar afectadas.\nDjango desea agradecer a N05ec@LZU-DSLab por informar de este problema."
-      },
-      "references": [
-        "https://docs.djangoproject.com/en/dev/releases/security/",
-        "https://groups.google.com/g/django-announce",
-        "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
       ]
     },
     {
@@ -4490,6 +4490,30 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-4292:django:4.2",
+      "cve": "CVE-2026-4292",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "4.2.30",
+      "app": "pygoat",
+      "cvss": 2.7,
+      "epss": 0.00331,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 7,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\nAdmin changelist forms using `ModelAdmin.list_editable` incorrectly allowed new\r\ninstances to be created via forged `POST` data.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Cantina for reporting this issue.",
+        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.4, 5.2 anterior a 5.2.13 y 4.2 anterior a 4.2.30.\nLos formularios de lista de cambios de administraci\u00f3n que utilizan \u2019ModelAdmin.list_editable\u2019 permitieron de forma incorrecta la creaci\u00f3n de nuevas instancias mediante datos \u2019POST\u2019 falsificados.\nSeries de Django anteriores no compatibles (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n podr\u00edan verse afectadas.\nDjango desea agradecer a Cantina por reportar este problema."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-55798:pillow:12.1.0",
       "cve": "CVE-2026-55798",
       "package": "pillow",
@@ -4562,28 +4586,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2025-65431:django-allauth:0.52.0",
-      "cve": "CVE-2025-65431",
-      "package": "django-allauth",
-      "ecosystem": "PyPI",
-      "installed_version": "0.52.0",
-      "fixed_version": "65.13.0",
-      "app": "pygoat",
-      "cvss": 5.4,
-      "epss": 0.00175,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 14,
-      "priority_label": "low",
-      "summary": {
-        "en": "An issue was discovered in allauth-django before 65.13.0. Both Okta and NetIQ were using preferred_username as the identifier for third-party provider accounts. That value may be mutable and should therefore be avoided for authorization decisions. The providers are now using sub instead.",
-        "es": "Se descubri\u00f3 un problema en allauth-django antes de la versi\u00f3n 65.13.0. Tanto Okta como NetIQ estaban utilizando preferred_username como identificador para las cuentas de proveedores de terceros. Ese valor puede ser mutable y, por lo tanto, deber\u00eda evitarse para las decisiones de autorizaci\u00f3n. Los proveedores ahora est\u00e1n utilizando sub en su lugar."
-      },
-      "references": [
-        "https://allauth.org/news/2025/10/django-allauth-65.13.0-released/"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2025-65430:django-allauth:0.52.0",
       "cve": "CVE-2025-65430",
       "package": "django-allauth",
@@ -4606,27 +4608,25 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-4292:django:4.2",
-      "cve": "CVE-2026-4292",
-      "package": "django",
+      "id": "pygoat:CVE-2025-65431:django-allauth:0.52.0",
+      "cve": "CVE-2025-65431",
+      "package": "django-allauth",
       "ecosystem": "PyPI",
-      "installed_version": "4.2",
-      "fixed_version": "4.2.30",
+      "installed_version": "0.52.0",
+      "fixed_version": "65.13.0",
       "app": "pygoat",
-      "cvss": 2.7,
-      "epss": 0.00312,
+      "cvss": 5.4,
+      "epss": 0.00175,
       "in_kev": false,
       "kev_date_added": null,
-      "priority_score": 7,
+      "priority_score": 14,
       "priority_label": "low",
       "summary": {
-        "en": "An issue was discovered in 6.0 before 6.0.4, 5.2 before 5.2.13, and 4.2 before 4.2.30.\nAdmin changelist forms using `ModelAdmin.list_editable` incorrectly allowed new\r\ninstances to be created via forged `POST` data.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Cantina for reporting this issue.",
-        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.4, 5.2 anterior a 5.2.13 y 4.2 anterior a 4.2.30.\nLos formularios de lista de cambios de administraci\u00f3n que utilizan \u2019ModelAdmin.list_editable\u2019 permitieron de forma incorrecta la creaci\u00f3n de nuevas instancias mediante datos \u2019POST\u2019 falsificados.\nSeries de Django anteriores no compatibles (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n podr\u00edan verse afectadas.\nDjango desea agradecer a Cantina por reportar este problema."
+        "en": "An issue was discovered in allauth-django before 65.13.0. Both Okta and NetIQ were using preferred_username as the identifier for third-party provider accounts. That value may be mutable and should therefore be avoided for authorization decisions. The providers are now using sub instead.",
+        "es": "Se descubri\u00f3 un problema en allauth-django antes de la versi\u00f3n 65.13.0. Tanto Okta como NetIQ estaban utilizando preferred_username como identificador para las cuentas de proveedores de terceros. Ese valor puede ser mutable y, por lo tanto, deber\u00eda evitarse para las decisiones de autorizaci\u00f3n. Los proveedores ahora est\u00e1n utilizando sub en su lugar."
       },
       "references": [
-        "https://docs.djangoproject.com/en/dev/releases/security/",
-        "https://groups.google.com/g/django-announce",
-        "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
+        "https://allauth.org/news/2025/10/django-allauth-65.13.0-released/"
       ]
     },
     {
@@ -4768,6 +4768,30 @@
       "references": [
         "https://github.com/python-pillow/Pillow/releases/tag/12.2.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-wjx4-4jcj-g98j"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-144304:certifi:2022.12.7",
+      "cve": "CVE-2026-144304",
+      "package": "certifi",
+      "ecosystem": "PyPI",
+      "installed_version": "2022.12.7",
+      "fixed_version": "2026.10.18",
+      "app": "pygoat",
+      "cvss": null,
+      "epss": null,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 0,
+      "priority_label": "low",
+      "summary": {
+        "en": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From 2019.03.09 until 2026.10.18, the certifi root certificate store included emSign root certificates with intermediates revoked after key compromise. An attacker able to intercept network traffic and present a certificate chaining through the compromised hierarchy could impersonate a trusted TLS host, exposing or altering protected communications. This issue is fixed in version 2026.10.18."
+      },
+      "references": [
+        "https://github.com/certifi/python-certifi/commit/5cb238caeeb6c30ec1a7309ad3e16a5aa7b10ce8",
+        "https://github.com/certifi/python-certifi/pull/437",
+        "https://github.com/certifi/python-certifi/releases/tag/2026.10.18",
+        "https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2"
       ]
     },
     {
@@ -8304,6 +8328,62 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2026-137199:cross-spawn:4.0.2",
+      "cve": "CVE-2026-137199",
+      "package": "cross-spawn",
+      "ecosystem": "npm",
+      "installed_version": "4.0.2",
+      "fixed_version": "6.0.7",
+      "app": "nodejs-goof",
+      "cvss": null,
+      "epss": 0.01091,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 1,
+      "priority_label": "low",
+      "summary": {
+        "en": "cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.7 and 7.1.0, Windows applications that pass untrusted arguments to commands routed through cmd.exe can be vulnerable because cross-spawn did not account for the second cmd.exe parse performed when a batch file outside node_modules/.bin forwards its arguments. A crafted argument could break out of its quotes and execute arbitrary commands through npm.cmd, globally installed package shims, or user batch files. Trailing dots or spaces could bypass batch-file detection. A percent-delimited variable in an argument could be expanded when an environment variable with the same name followed by a caret existed, and an exclamation-delimited variable could be expanded when delayed expansion was enabled in the registry. Other platforms and the intentionally unescaped options.shell mode are not affected. This issue is fixed in versions 6.0.7 and 7.1.0."
+      },
+      "references": [
+        "https://github.com/moxystudio/node-cross-spawn/commit/1b71aa519a2e4f97d1f3ee27f0e2fc24ba17cf1a",
+        "https://github.com/moxystudio/node-cross-spawn/commit/244ffeaa8473de0080c93ebbf779bb953b94114b",
+        "https://github.com/moxystudio/node-cross-spawn/issues/171",
+        "https://github.com/moxystudio/node-cross-spawn/pull/191",
+        "https://github.com/moxystudio/node-cross-spawn/pull/192",
+        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v6.0.7",
+        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v7.1.0",
+        "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-ghv9-86vm-4v8m"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2026-137199:cross-spawn:5.1.0",
+      "cve": "CVE-2026-137199",
+      "package": "cross-spawn",
+      "ecosystem": "npm",
+      "installed_version": "5.1.0",
+      "fixed_version": "6.0.7",
+      "app": "nodejs-goof",
+      "cvss": null,
+      "epss": 0.01091,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 1,
+      "priority_label": "low",
+      "summary": {
+        "en": "cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.7 and 7.1.0, Windows applications that pass untrusted arguments to commands routed through cmd.exe can be vulnerable because cross-spawn did not account for the second cmd.exe parse performed when a batch file outside node_modules/.bin forwards its arguments. A crafted argument could break out of its quotes and execute arbitrary commands through npm.cmd, globally installed package shims, or user batch files. Trailing dots or spaces could bypass batch-file detection. A percent-delimited variable in an argument could be expanded when an environment variable with the same name followed by a caret existed, and an exclamation-delimited variable could be expanded when delayed expansion was enabled in the registry. Other platforms and the intentionally unescaped options.shell mode are not affected. This issue is fixed in versions 6.0.7 and 7.1.0."
+      },
+      "references": [
+        "https://github.com/moxystudio/node-cross-spawn/commit/1b71aa519a2e4f97d1f3ee27f0e2fc24ba17cf1a",
+        "https://github.com/moxystudio/node-cross-spawn/commit/244ffeaa8473de0080c93ebbf779bb953b94114b",
+        "https://github.com/moxystudio/node-cross-spawn/issues/171",
+        "https://github.com/moxystudio/node-cross-spawn/pull/191",
+        "https://github.com/moxystudio/node-cross-spawn/pull/192",
+        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v6.0.7",
+        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v7.1.0",
+        "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-ghv9-86vm-4v8m"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2021-4264:dustjs-linkedin:2.5.0",
       "cve": "CVE-2021-4264",
       "package": "dustjs-linkedin",
@@ -8403,62 +8483,6 @@
       "references": [
         "https://github.com/validatorjs/validator.js/commit/496fc8b2a7f5997acaaec33cc44d0b8dba5fb5e1",
         "https://huntr.dev/bounties/c37e975c-21a3-4c5f-9b57-04d63b28cfc9"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2026-137199:cross-spawn:4.0.2",
-      "cve": "CVE-2026-137199",
-      "package": "cross-spawn",
-      "ecosystem": "npm",
-      "installed_version": "4.0.2",
-      "fixed_version": "6.0.7",
-      "app": "nodejs-goof",
-      "cvss": null,
-      "epss": 0.01091,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 1,
-      "priority_label": "low",
-      "summary": {
-        "en": "cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.7 and 7.1.0, Windows applications that pass untrusted arguments to commands routed through cmd.exe can be vulnerable because cross-spawn did not account for the second cmd.exe parse performed when a batch file outside node_modules/.bin forwards its arguments. A crafted argument could break out of its quotes and execute arbitrary commands through npm.cmd, globally installed package shims, or user batch files. Trailing dots or spaces could bypass batch-file detection. A percent-delimited variable in an argument could be expanded when an environment variable with the same name followed by a caret existed, and an exclamation-delimited variable could be expanded when delayed expansion was enabled in the registry. Other platforms and the intentionally unescaped options.shell mode are not affected. This issue is fixed in versions 6.0.7 and 7.1.0."
-      },
-      "references": [
-        "https://github.com/moxystudio/node-cross-spawn/commit/1b71aa519a2e4f97d1f3ee27f0e2fc24ba17cf1a",
-        "https://github.com/moxystudio/node-cross-spawn/commit/244ffeaa8473de0080c93ebbf779bb953b94114b",
-        "https://github.com/moxystudio/node-cross-spawn/issues/171",
-        "https://github.com/moxystudio/node-cross-spawn/pull/191",
-        "https://github.com/moxystudio/node-cross-spawn/pull/192",
-        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v6.0.7",
-        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v7.1.0",
-        "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-ghv9-86vm-4v8m"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2026-137199:cross-spawn:5.1.0",
-      "cve": "CVE-2026-137199",
-      "package": "cross-spawn",
-      "ecosystem": "npm",
-      "installed_version": "5.1.0",
-      "fixed_version": "6.0.7",
-      "app": "nodejs-goof",
-      "cvss": null,
-      "epss": 0.01091,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 1,
-      "priority_label": "low",
-      "summary": {
-        "en": "cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.7 and 7.1.0, Windows applications that pass untrusted arguments to commands routed through cmd.exe can be vulnerable because cross-spawn did not account for the second cmd.exe parse performed when a batch file outside node_modules/.bin forwards its arguments. A crafted argument could break out of its quotes and execute arbitrary commands through npm.cmd, globally installed package shims, or user batch files. Trailing dots or spaces could bypass batch-file detection. A percent-delimited variable in an argument could be expanded when an environment variable with the same name followed by a caret existed, and an exclamation-delimited variable could be expanded when delayed expansion was enabled in the registry. Other platforms and the intentionally unescaped options.shell mode are not affected. This issue is fixed in versions 6.0.7 and 7.1.0."
-      },
-      "references": [
-        "https://github.com/moxystudio/node-cross-spawn/commit/1b71aa519a2e4f97d1f3ee27f0e2fc24ba17cf1a",
-        "https://github.com/moxystudio/node-cross-spawn/commit/244ffeaa8473de0080c93ebbf779bb953b94114b",
-        "https://github.com/moxystudio/node-cross-spawn/issues/171",
-        "https://github.com/moxystudio/node-cross-spawn/pull/191",
-        "https://github.com/moxystudio/node-cross-spawn/pull/192",
-        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v6.0.7",
-        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v7.1.0",
-        "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-ghv9-86vm-4v8m"
       ]
     },
     {
@@ -9896,6 +9920,34 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2026-142595:mongoose:4.2.4",
+      "cve": "CVE-2026-142595",
+      "package": "mongoose",
+      "ecosystem": "npm",
+      "installed_version": "4.2.4",
+      "fixed_version": "6.13.13",
+      "app": "nodejs-goof",
+      "cvss": 6.5,
+      "epss": 0.00562,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.0.0 until 6.13.13, 7.8.14, 8.24.10, and 9.12.2, Mongoose's sanitizeFilter rejects only a small named set of top-level operators and does not recursively inspect undocumented operators such as $_internalSchemaXor and $_internalSchemaCond. Applications that pass attacker-controlled filter keys to queries while relying on sanitizeFilter can therefore accept nested selectors such as $ne or $regex, allowing authentication bypass, disclosure of protected values through boolean queries, or unintended updates and deletions. Applications that construct filters from individual primitive values are not affected by this bypass. This issue is fixed in versions 6.13.13, 7.8.14, 8.24.10, and 9.12.2."
+      },
+      "references": [
+        "https://github.com/Automattic/mongoose/commit/34e76947cc8a9ceb916c233aec01aea060bc3dba",
+        "https://github.com/Automattic/mongoose/commit/3e5f4c8b30ef42db1ab9f2794dc77c95f21d3835",
+        "https://github.com/Automattic/mongoose/commit/4627d2fc572a943ee7afe26a1bcebe493dbd2508",
+        "https://github.com/Automattic/mongoose/commit/c6a4c95f9b15d81a352f2934c91b64ece583c2db",
+        "https://github.com/Automattic/mongoose/releases/tag/7.8.14",
+        "https://github.com/Automattic/mongoose/releases/tag/8.24.10",
+        "https://github.com/Automattic/mongoose/releases/tag/9.12.2",
+        "https://github.com/Automattic/mongoose/security/advisories/GHSA-25v4-hrwm-qj9f"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2024-33883:ejs:0.8.8",
       "cve": "CVE-2024-33883",
       "package": "ejs",
@@ -11020,15 +11072,33 @@
         "https://github.com/urllib3/urllib3/releases/tag/2.8.0",
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-gh4c-6fx4-qh6g"
       ]
+    },
+    {
+      "id": "vulnbeat:CVE-2026-144304:certifi:2026.7.22",
+      "cve": "CVE-2026-144304",
+      "package": "certifi",
+      "ecosystem": "PyPI",
+      "installed_version": "2026.7.22",
+      "fixed_version": "2026.10.18",
+      "app": "vulnbeat",
+      "cvss": null,
+      "epss": null,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 0,
+      "priority_label": "low",
+      "summary": {
+        "en": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From 2019.03.09 until 2026.10.18, the certifi root certificate store included emSign root certificates with intermediates revoked after key compromise. An attacker able to intercept network traffic and present a certificate chaining through the compromised hierarchy could impersonate a trusted TLS host, exposing or altering protected communications. This issue is fixed in version 2026.10.18."
+      },
+      "references": [
+        "https://github.com/certifi/python-certifi/commit/5cb238caeeb6c30ec1a7309ad3e16a5aa7b10ce8",
+        "https://github.com/certifi/python-certifi/pull/437",
+        "https://github.com/certifi/python-certifi/releases/tag/2026.10.18",
+        "https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2"
+      ]
     }
   ],
   "history": [
-    {
-      "date": "2026-10-30",
-      "findings_total": 387,
-      "critical": 3,
-      "high": 3
-    },
     {
       "date": "2026-10-31",
       "findings_total": 389,
@@ -11200,6 +11270,12 @@
     {
       "date": "2026-12-03",
       "findings_total": 396,
+      "critical": 3,
+      "high": 3
+    },
+    {
+      "date": "2026-12-04",
+      "findings_total": 399,
       "critical": 3,
       "high": 3
     }

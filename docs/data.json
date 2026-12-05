@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:35:17.415625+00:00",
+  "generated_at": "2026-12-05T15:26:51.357365+00:00",
   "sources": {
     "kev": {
       "fetched": true,
@@ -7,11 +7,11 @@
     },
     "epss": {
       "fetched": true,
-      "entries": 336
+      "entries": 339
     },
     "nvd": {
       "fetched": true,
-      "entries": 338
+      "entries": 340
     }
   },
   "apps": [
@@ -1109,7 +1109,7 @@
       "fixed_version": "42.0.0",
       "app": "pygoat",
       "cvss": 7.5,
-      "epss": 0.01109,
+      "epss": 0.01118,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 20,
@@ -1905,8 +1905,8 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112894:pillow:12.1.0",
-      "cve": "CVE-2026-112894",
+      "id": "pygoat:CVE-2026-112895:pillow:12.1.0",
+      "cve": "CVE-2026-112895",
       "package": "pillow",
       "ecosystem": "PyPI",
       "installed_version": "12.1.0",
@@ -1919,12 +1919,12 @@
       "priority_score": 19,
       "priority_label": "low",
       "summary": {
-        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow takes quadratic time to reserve PDF object identifiers when saving many frames with save_all enabled. PdfParser.next_object_id() repeatedly rebuilds and scans all previously reserved identifiers for every object. An attacker can supply a multi-frame image, including a small APNG with a large declared frame count, to an application that converts it to a multipage PDF. This can consume excessive CPU and deny service. This issue is fixed in version 13.0.0."
+        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow can exhaust resources while parsing an existing PDF during an append operation. PdfParser follows page-tree child references without cycle or duplication tracking and follows previous-trailer chains with only an exact repeated-offset guard, so deep or cyclic page trees and long chains of unique trailer offsets can exhaust the Python stack. Repeated non-cyclic /Kids references can also cause super-linear CPU and memory use. An attacker can supply such a PDF to an application that calls Image.save with PDF append enabled. This can raise an uncaught RecursionError or consume excessive CPU and memory before output is written, causing denial of service. This issue is fixed in version 13.0.0."
       },
       "references": [
-        "https://github.com/python-pillow/Pillow/commit/f6a852555f1a1bdff7781abf25f1a3b8bd6ce6cb",
+        "https://github.com/python-pillow/Pillow/commit/e2ae7eacad6de68c37eb28b633a97bebacf2c5bf",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jg86-v3jv-hrpm"
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p4wg-p73j-c528"
       ]
     },
     {
@@ -1974,8 +1974,8 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112895:pillow:12.1.0",
-      "cve": "CVE-2026-112895",
+      "id": "pygoat:CVE-2026-112894:pillow:12.1.0",
+      "cve": "CVE-2026-112894",
       "package": "pillow",
       "ecosystem": "PyPI",
       "installed_version": "12.1.0",
@@ -1988,12 +1988,12 @@
       "priority_score": 19,
       "priority_label": "low",
       "summary": {
-        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow can exhaust resources while parsing an existing PDF during an append operation. PdfParser follows page-tree child references without cycle or duplication tracking and follows previous-trailer chains with only an exact repeated-offset guard, so deep or cyclic page trees and long chains of unique trailer offsets can exhaust the Python stack. Repeated non-cyclic /Kids references can also cause super-linear CPU and memory use. An attacker can supply such a PDF to an application that calls Image.save with PDF append enabled. This can raise an uncaught RecursionError or consume excessive CPU and memory before output is written, causing denial of service. This issue is fixed in version 13.0.0."
+        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow takes quadratic time to reserve PDF object identifiers when saving many frames with save_all enabled. PdfParser.next_object_id() repeatedly rebuilds and scans all previously reserved identifiers for every object. An attacker can supply a multi-frame image, including a small APNG with a large declared frame count, to an application that converts it to a multipage PDF. This can consume excessive CPU and deny service. This issue is fixed in version 13.0.0."
       },
       "references": [
-        "https://github.com/python-pillow/Pillow/commit/e2ae7eacad6de68c37eb28b633a97bebacf2c5bf",
+        "https://github.com/python-pillow/Pillow/commit/f6a852555f1a1bdff7781abf25f1a3b8bd6ce6cb",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p4wg-p73j-c528"
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jg86-v3jv-hrpm"
       ]
     },
     {
@@ -3023,6 +3023,30 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-144304:certifi:2022.12.7",
+      "cve": "CVE-2026-144304",
+      "package": "certifi",
+      "ecosystem": "PyPI",
+      "installed_version": "2022.12.7",
+      "fixed_version": "2026.10.18",
+      "app": "pygoat",
+      "cvss": null,
+      "epss": 0.0035,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 0,
+      "priority_label": "low",
+      "summary": {
+        "en": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From 2019.03.09 until 2026.10.18, the certifi root certificate store included emSign root certificates with intermediates revoked after key compromise. An attacker able to intercept network traffic and present a certificate chaining through the compromised hierarchy could impersonate a trusted TLS host, exposing or altering protected communications. This issue is fixed in version 2026.10.18."
+      },
+      "references": [
+        "https://github.com/certifi/python-certifi/commit/5cb238caeeb6c30ec1a7309ad3e16a5aa7b10ce8",
+        "https://github.com/certifi/python-certifi/pull/437",
+        "https://github.com/certifi/python-certifi/releases/tag/2026.10.18",
+        "https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2024-39689:certifi:2022.12.7",
       "cve": "CVE-2024-39689",
       "package": "certifi",
@@ -3293,31 +3317,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-59199:pillow:12.1.0",
-      "cve": "CVE-2026-59199",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "12.3.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00385,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow public image coordinate APIs can trigger a native heap out-of-bounds write when given coordinates near the signed 32-bit integer limits in Image.paste(), Image.crop(), or Image.alpha_composite(). This issue is fixed in version 12.3.0.",
-        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, las API p\u00fablicas de coordenadas de imagen de Pillow pueden desencadenar una escritura fuera de l\u00edmites en el heap nativo cuando se les dan coordenadas cercanas a los l\u00edmites de enteros con signo de 32 bits en Image.paste(), Image.crop() o Image.alpha_composite(). Este problema est\u00e1 solucionado en la versi\u00f3n 12.3.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/ceefc348eb3c3844c7f9796ef2cc3a7dd5fbba7b",
-        "https://github.com/python-pillow/Pillow/pull/9703",
-        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-6r8x-57c9-28j4"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
       "cve": "CVE-2026-59205",
       "package": "pillow",
@@ -3340,6 +3339,31 @@
         "https://github.com/python-pillow/Pillow/pull/9715",
         "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-59199:pillow:12.1.0",
+      "cve": "CVE-2026-59199",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "12.3.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00385,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow public image coordinate APIs can trigger a native heap out-of-bounds write when given coordinates near the signed 32-bit integer limits in Image.paste(), Image.crop(), or Image.alpha_composite(). This issue is fixed in version 12.3.0.",
+        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, las API p\u00fablicas de coordenadas de imagen de Pillow pueden desencadenar una escritura fuera de l\u00edmites en el heap nativo cuando se les dan coordenadas cercanas a los l\u00edmites de enteros con signo de 32 bits en Image.paste(), Image.crop() o Image.alpha_composite(). Este problema est\u00e1 solucionado en la versi\u00f3n 12.3.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/ceefc348eb3c3844c7f9796ef2cc3a7dd5fbba7b",
+        "https://github.com/python-pillow/Pillow/pull/9703",
+        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-6r8x-57c9-28j4"
       ]
     },
     {
@@ -3799,30 +3823,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-96636:pillow:12.1.0",
-      "cve": "CVE-2026-96636",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 6.5,
-      "epss": 0.00364,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 17,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 13.0.0, MpoImageFile.seek() and DcxImageFile.seek() reparse later MPO or DCX frames and replace self._size without rerunning Image._decompression_bomb_check(). A crafted multi-frame image can use a tiny first frame to pass Image.open() and then declare an over-limit later frame. Normal frame iteration through seek(), load(), or ImageSequence.Iterator can decode that frame and commit hundreds of megabytes or more, causing memory-exhaustion denial of service. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/f1acfc54c53502948d0d14121872061df931db48",
-        "https://github.com/python-pillow/Pillow/pull/10011",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p8hx-v2p6-rp84"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-96638:pillow:12.1.0",
       "cve": "CVE-2026-96638",
       "package": "pillow",
@@ -3868,6 +3868,30 @@
         "https://github.com/python-pillow/Pillow/pull/10010",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-4rm8-3hmm-39fg"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-96636:pillow:12.1.0",
+      "cve": "CVE-2026-96636",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 6.5,
+      "epss": 0.00364,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 13.0.0, MpoImageFile.seek() and DcxImageFile.seek() reparse later MPO or DCX frames and replace self._size without rerunning Image._decompression_bomb_check(). A crafted multi-frame image can use a tiny first frame to pass Image.open() and then declare an over-limit later frame. Normal frame iteration through seek(), load(), or ImageSequence.Iterator can decode that frame and commit hundreds of megabytes or more, causing memory-exhaustion denial of service. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/f1acfc54c53502948d0d14121872061df931db48",
+        "https://github.com/python-pillow/Pillow/pull/10011",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p8hx-v2p6-rp84"
       ]
     },
     {
@@ -4586,28 +4610,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2025-65430:django-allauth:0.52.0",
-      "cve": "CVE-2025-65430",
-      "package": "django-allauth",
-      "ecosystem": "PyPI",
-      "installed_version": "0.52.0",
-      "fixed_version": "65.13.0",
-      "app": "pygoat",
-      "cvss": 5.4,
-      "epss": 0.00175,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 14,
-      "priority_label": "low",
-      "summary": {
-        "en": "An issue was discovered in allauth-django before 65.13.0. IdP: marking a user as is_active=False after having handed tokens for that user while the account was still active had no effect. Fixed the access/refresh tokens are now rejected.",
-        "es": "Se descubri\u00f3 un problema en allauth-django antes de 65.13.0. IdP: marcar a un usuario como is_active=False despu\u00e9s de haber emitido tokens para ese usuario mientras la cuenta a\u00fan estaba activa no surt\u00eda efecto. Se corrigi\u00f3 que los tokens de acceso/actualizaci\u00f3n ahora son rechazados."
-      },
-      "references": [
-        "https://allauth.org/news/2025/10/django-allauth-65.13.0-released/"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2025-65431:django-allauth:0.52.0",
       "cve": "CVE-2025-65431",
       "package": "django-allauth",
@@ -4624,6 +4626,28 @@
       "summary": {
         "en": "An issue was discovered in allauth-django before 65.13.0. Both Okta and NetIQ were using preferred_username as the identifier for third-party provider accounts. That value may be mutable and should therefore be avoided for authorization decisions. The providers are now using sub instead.",
         "es": "Se descubri\u00f3 un problema en allauth-django antes de la versi\u00f3n 65.13.0. Tanto Okta como NetIQ estaban utilizando preferred_username como identificador para las cuentas de proveedores de terceros. Ese valor puede ser mutable y, por lo tanto, deber\u00eda evitarse para las decisiones de autorizaci\u00f3n. Los proveedores ahora est\u00e1n utilizando sub en su lugar."
+      },
+      "references": [
+        "https://allauth.org/news/2025/10/django-allauth-65.13.0-released/"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2025-65430:django-allauth:0.52.0",
+      "cve": "CVE-2025-65430",
+      "package": "django-allauth",
+      "ecosystem": "PyPI",
+      "installed_version": "0.52.0",
+      "fixed_version": "65.13.0",
+      "app": "pygoat",
+      "cvss": 5.4,
+      "epss": 0.00175,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 14,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in allauth-django before 65.13.0. IdP: marking a user as is_active=False after having handed tokens for that user while the account was still active had no effect. Fixed the access/refresh tokens are now rejected.",
+        "es": "Se descubri\u00f3 un problema en allauth-django antes de 65.13.0. IdP: marcar a un usuario como is_active=False despu\u00e9s de haber emitido tokens para ese usuario mientras la cuenta a\u00fan estaba activa no surt\u00eda efecto. Se corrigi\u00f3 que los tokens de acceso/actualizaci\u00f3n ahora son rechazados."
       },
       "references": [
         "https://allauth.org/news/2025/10/django-allauth-65.13.0-released/"
@@ -4768,30 +4792,6 @@
       "references": [
         "https://github.com/python-pillow/Pillow/releases/tag/12.2.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-wjx4-4jcj-g98j"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2026-144304:certifi:2022.12.7",
-      "cve": "CVE-2026-144304",
-      "package": "certifi",
-      "ecosystem": "PyPI",
-      "installed_version": "2022.12.7",
-      "fixed_version": "2026.10.18",
-      "app": "pygoat",
-      "cvss": null,
-      "epss": null,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 0,
-      "priority_label": "low",
-      "summary": {
-        "en": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From 2019.03.09 until 2026.10.18, the certifi root certificate store included emSign root certificates with intermediates revoked after key compromise. An attacker able to intercept network traffic and present a certificate chaining through the compromised hierarchy could impersonate a trusted TLS host, exposing or altering protected communications. This issue is fixed in version 2026.10.18."
-      },
-      "references": [
-        "https://github.com/certifi/python-certifi/commit/5cb238caeeb6c30ec1a7309ad3e16a5aa7b10ce8",
-        "https://github.com/certifi/python-certifi/pull/437",
-        "https://github.com/certifi/python-certifi/releases/tag/2026.10.18",
-        "https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2"
       ]
     },
     {
@@ -8932,6 +8932,60 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2026-137197:cross-spawn:4.0.2",
+      "cve": "CVE-2026-137197",
+      "package": "cross-spawn",
+      "ecosystem": "npm",
+      "installed_version": "4.0.2",
+      "fixed_version": "6.0.8",
+      "app": "nodejs-goof",
+      "cvss": 8.1,
+      "epss": 0.00824,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 21,
+      "priority_label": "medium",
+      "summary": {
+        "en": "cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.8 and 7.1.1, applications running on Windows that pass untrusted arguments can be vulnerable when a command sent through cmd.exe is not written as a plain program name or path. Commands containing quotes, command-name delimiters, trailing whitespace, or a child-specific PATHEXT could cause cross-spawn to miss that cmd.exe would resolve a batch file. The arguments were then escaped as though the target were a regular program, allowing command metacharacters in an argument to be interpreted by cmd.exe and execute arbitrary commands. Applications are affected only when they use one of these command forms and pass untrusted input as arguments. This issue is fixed in versions 6.0.8 and 7.1.1."
+      },
+      "references": [
+        "https://github.com/moxystudio/node-cross-spawn/commit/4a15965b05415e9f817315206771b25558804b16",
+        "https://github.com/moxystudio/node-cross-spawn/commit/d0ead352a7380492cbb0f6548fa86f19448323c9",
+        "https://github.com/moxystudio/node-cross-spawn/pull/196",
+        "https://github.com/moxystudio/node-cross-spawn/pull/197",
+        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v6.0.8",
+        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v7.1.1",
+        "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-w3gc-668g-rf8f"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2026-137197:cross-spawn:5.1.0",
+      "cve": "CVE-2026-137197",
+      "package": "cross-spawn",
+      "ecosystem": "npm",
+      "installed_version": "5.1.0",
+      "fixed_version": "6.0.8",
+      "app": "nodejs-goof",
+      "cvss": 8.1,
+      "epss": 0.00824,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 21,
+      "priority_label": "medium",
+      "summary": {
+        "en": "cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.8 and 7.1.1, applications running on Windows that pass untrusted arguments can be vulnerable when a command sent through cmd.exe is not written as a plain program name or path. Commands containing quotes, command-name delimiters, trailing whitespace, or a child-specific PATHEXT could cause cross-spawn to miss that cmd.exe would resolve a batch file. The arguments were then escaped as though the target were a regular program, allowing command metacharacters in an argument to be interpreted by cmd.exe and execute arbitrary commands. Applications are affected only when they use one of these command forms and pass untrusted input as arguments. This issue is fixed in versions 6.0.8 and 7.1.1."
+      },
+      "references": [
+        "https://github.com/moxystudio/node-cross-spawn/commit/4a15965b05415e9f817315206771b25558804b16",
+        "https://github.com/moxystudio/node-cross-spawn/commit/d0ead352a7380492cbb0f6548fa86f19448323c9",
+        "https://github.com/moxystudio/node-cross-spawn/pull/196",
+        "https://github.com/moxystudio/node-cross-spawn/pull/197",
+        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v6.0.8",
+        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v7.1.1",
+        "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-w3gc-668g-rf8f"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2025-12758:validator:13.5.2",
       "cve": "CVE-2025-12758",
       "package": "validator",
@@ -9352,6 +9406,52 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2026-144291:glob:7.1.2",
+      "cve": "CVE-2026-144291",
+      "package": "glob",
+      "ecosystem": "npm",
+      "installed_version": "7.1.2",
+      "fixed_version": "14.0.6",
+      "app": "nodejs-goof",
+      "cvss": null,
+      "epss": 0.00904,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 1,
+      "priority_label": "low",
+      "summary": {
+        "en": "Glob matches files using patterns the shell uses. Prior to 14.0.6, the glob ignore option composes absolute ignore patterns by inserting an escaped root/cwd path into a new glob string in src/ignore.ts, but the escape operation does not preserve braces as literal characters. When an affected application uses an absolute ignore rule and processes a brace-containing root/cwd path, the path is brace-expanded during re-parsing, the ignore matcher no longer matches the real literal path, and files intended to be excluded can be returned to the caller. This issue is fixed in version 14.0.6."
+      },
+      "references": [
+        "https://github.com/isaacs/node-glob/commit/17cb20749bc65a64ec44d40de2736cc587564866",
+        "https://github.com/isaacs/node-glob/releases/tag/v14.0.6",
+        "https://github.com/isaacs/node-glob/security/advisories/GHSA-c6wh-w8c3-cv3g"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2026-144291:glob:7.1.3",
+      "cve": "CVE-2026-144291",
+      "package": "glob",
+      "ecosystem": "npm",
+      "installed_version": "7.1.3",
+      "fixed_version": "14.0.6",
+      "app": "nodejs-goof",
+      "cvss": null,
+      "epss": 0.00904,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 1,
+      "priority_label": "low",
+      "summary": {
+        "en": "Glob matches files using patterns the shell uses. Prior to 14.0.6, the glob ignore option composes absolute ignore patterns by inserting an escaped root/cwd path into a new glob string in src/ignore.ts, but the escape operation does not preserve braces as literal characters. When an affected application uses an absolute ignore rule and processes a brace-containing root/cwd path, the path is brace-expanded during re-parsing, the ignore matcher no longer matches the real literal path, and files intended to be excluded can be returned to the caller. This issue is fixed in version 14.0.6."
+      },
+      "references": [
+        "https://github.com/isaacs/node-glob/commit/17cb20749bc65a64ec44d40de2736cc587564866",
+        "https://github.com/isaacs/node-glob/releases/tag/v14.0.6",
+        "https://github.com/isaacs/node-glob/security/advisories/GHSA-c6wh-w8c3-cv3g"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2026-33939:handlebars:4.0.11",
       "cve": "CVE-2026-33939",
       "package": "handlebars",
@@ -9459,6 +9559,34 @@
         "https://github.com/babel/babel/security/advisories/GHSA-67hx-6x53-jw92",
         "https://lists.debian.org/debian-lts-announce/2023/10/msg00026.html",
         "https://www.debian.org/security/2023/dsa-5528"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2026-142595:mongoose:4.2.4",
+      "cve": "CVE-2026-142595",
+      "package": "mongoose",
+      "ecosystem": "npm",
+      "installed_version": "4.2.4",
+      "fixed_version": "6.13.13",
+      "app": "nodejs-goof",
+      "cvss": 6.5,
+      "epss": 0.00835,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.0.0 until 6.13.13, 7.8.14, 8.24.10, and 9.12.2, Mongoose's sanitizeFilter rejects only a small named set of top-level operators and does not recursively inspect undocumented operators such as $_internalSchemaXor and $_internalSchemaCond. Applications that pass attacker-controlled filter keys to queries while relying on sanitizeFilter can therefore accept nested selectors such as $ne or $regex, allowing authentication bypass, disclosure of protected values through boolean queries, or unintended updates and deletions. Applications that construct filters from individual primitive values are not affected by this bypass. This issue is fixed in versions 6.13.13, 7.8.14, 8.24.10, and 9.12.2."
+      },
+      "references": [
+        "https://github.com/Automattic/mongoose/commit/34e76947cc8a9ceb916c233aec01aea060bc3dba",
+        "https://github.com/Automattic/mongoose/commit/3e5f4c8b30ef42db1ab9f2794dc77c95f21d3835",
+        "https://github.com/Automattic/mongoose/commit/4627d2fc572a943ee7afe26a1bcebe493dbd2508",
+        "https://github.com/Automattic/mongoose/commit/c6a4c95f9b15d81a352f2934c91b64ece583c2db",
+        "https://github.com/Automattic/mongoose/releases/tag/7.8.14",
+        "https://github.com/Automattic/mongoose/releases/tag/8.24.10",
+        "https://github.com/Automattic/mongoose/releases/tag/9.12.2",
+        "https://github.com/Automattic/mongoose/security/advisories/GHSA-25v4-hrwm-qj9f"
       ]
     },
     {
@@ -9917,34 +10045,6 @@
         "https://github.com/SamVerschueren/decode-uri-component/commit/fad01d65b93bd3f2f0dc32dfd8d57a38b57bc608",
         "https://github.com/SamVerschueren/decode-uri-component/releases/tag/v0.5.1",
         "https://github.com/SamVerschueren/decode-uri-component/security/advisories/GHSA-qr28-fpjm-wq7f"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2026-142595:mongoose:4.2.4",
-      "cve": "CVE-2026-142595",
-      "package": "mongoose",
-      "ecosystem": "npm",
-      "installed_version": "4.2.4",
-      "fixed_version": "6.13.13",
-      "app": "nodejs-goof",
-      "cvss": 6.5,
-      "epss": 0.00562,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 17,
-      "priority_label": "low",
-      "summary": {
-        "en": "Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.0.0 until 6.13.13, 7.8.14, 8.24.10, and 9.12.2, Mongoose's sanitizeFilter rejects only a small named set of top-level operators and does not recursively inspect undocumented operators such as $_internalSchemaXor and $_internalSchemaCond. Applications that pass attacker-controlled filter keys to queries while relying on sanitizeFilter can therefore accept nested selectors such as $ne or $regex, allowing authentication bypass, disclosure of protected values through boolean queries, or unintended updates and deletions. Applications that construct filters from individual primitive values are not affected by this bypass. This issue is fixed in versions 6.13.13, 7.8.14, 8.24.10, and 9.12.2."
-      },
-      "references": [
-        "https://github.com/Automattic/mongoose/commit/34e76947cc8a9ceb916c233aec01aea060bc3dba",
-        "https://github.com/Automattic/mongoose/commit/3e5f4c8b30ef42db1ab9f2794dc77c95f21d3835",
-        "https://github.com/Automattic/mongoose/commit/4627d2fc572a943ee7afe26a1bcebe493dbd2508",
-        "https://github.com/Automattic/mongoose/commit/c6a4c95f9b15d81a352f2934c91b64ece583c2db",
-        "https://github.com/Automattic/mongoose/releases/tag/7.8.14",
-        "https://github.com/Automattic/mongoose/releases/tag/8.24.10",
-        "https://github.com/Automattic/mongoose/releases/tag/9.12.2",
-        "https://github.com/Automattic/mongoose/security/advisories/GHSA-25v4-hrwm-qj9f"
       ]
     },
     {
@@ -11026,6 +11126,30 @@
       ]
     },
     {
+      "id": "vulnbeat:CVE-2026-144304:certifi:2026.7.22",
+      "cve": "CVE-2026-144304",
+      "package": "certifi",
+      "ecosystem": "PyPI",
+      "installed_version": "2026.7.22",
+      "fixed_version": "2026.10.18",
+      "app": "vulnbeat",
+      "cvss": null,
+      "epss": 0.0035,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 0,
+      "priority_label": "low",
+      "summary": {
+        "en": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From 2019.03.09 until 2026.10.18, the certifi root certificate store included emSign root certificates with intermediates revoked after key compromise. An attacker able to intercept network traffic and present a certificate chaining through the compromised hierarchy could impersonate a trusted TLS host, exposing or altering protected communications. This issue is fixed in version 2026.10.18."
+      },
+      "references": [
+        "https://github.com/certifi/python-certifi/commit/5cb238caeeb6c30ec1a7309ad3e16a5aa7b10ce8",
+        "https://github.com/certifi/python-certifi/pull/437",
+        "https://github.com/certifi/python-certifi/releases/tag/2026.10.18",
+        "https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2"
+      ]
+    },
+    {
       "id": "vulnbeat:CVE-2026-97687:urllib3:2.7.0",
       "cve": "CVE-2026-97687",
       "package": "urllib3",
@@ -11072,39 +11196,9 @@
         "https://github.com/urllib3/urllib3/releases/tag/2.8.0",
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-gh4c-6fx4-qh6g"
       ]
-    },
-    {
-      "id": "vulnbeat:CVE-2026-144304:certifi:2026.7.22",
-      "cve": "CVE-2026-144304",
-      "package": "certifi",
-      "ecosystem": "PyPI",
-      "installed_version": "2026.7.22",
-      "fixed_version": "2026.10.18",
-      "app": "vulnbeat",
-      "cvss": null,
-      "epss": null,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 0,
-      "priority_label": "low",
-      "summary": {
-        "en": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From 2019.03.09 until 2026.10.18, the certifi root certificate store included emSign root certificates with intermediates revoked after key compromise. An attacker able to intercept network traffic and present a certificate chaining through the compromised hierarchy could impersonate a trusted TLS host, exposing or altering protected communications. This issue is fixed in version 2026.10.18."
-      },
-      "references": [
-        "https://github.com/certifi/python-certifi/commit/5cb238caeeb6c30ec1a7309ad3e16a5aa7b10ce8",
-        "https://github.com/certifi/python-certifi/pull/437",
-        "https://github.com/certifi/python-certifi/releases/tag/2026.10.18",
-        "https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2"
-      ]
     }
   ],
   "history": [
-    {
-      "date": "2026-10-31",
-      "findings_total": 389,
-      "critical": 3,
-      "high": 3
-    },
     {
       "date": "2026-11-01",
       "findings_total": 389,
@@ -11276,6 +11370,12 @@
     {
       "date": "2026-12-04",
       "findings_total": 399,
+      "critical": 3,
+      "high": 3
+    },
+    {
+      "date": "2026-12-05",
+      "findings_total": 403,
       "critical": 3,
       "high": 3
     }

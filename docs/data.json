@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:29:27.085444+00:00",
+  "generated_at": "2026-12-07T18:52:21.893642+00:00",
   "sources": {
     "kev": {
       "fetched": true,
@@ -97,10 +97,10 @@
       "fixed_version": "4.2.24",
       "app": "pygoat",
       "cvss": 7.1,
-      "epss": 0.27058,
+      "epss": 0.23679,
       "in_kev": false,
       "kev_date_added": null,
-      "priority_score": 38,
+      "priority_score": 36,
       "priority_label": "medium",
       "summary": {
         "en": "An issue was discovered in Django 4.2 before 4.2.24, 5.1 before 5.1.12, and 5.2 before 5.2.6. FilteredRelation is subject to SQL injection in column aliases, using a suitably crafted dictionary, with dictionary expansion, as the **kwargs passed QuerySet.annotate() or QuerySet.alias()."
@@ -172,10 +172,10 @@
       "fixed_version": "4.2.28",
       "app": "pygoat",
       "cvss": 5.4,
-      "epss": 0.12819,
+      "epss": 0.14175,
       "in_kev": false,
       "kev_date_added": null,
-      "priority_score": 23,
+      "priority_score": 24,
       "priority_label": "medium",
       "summary": {
         "en": "An issue was discovered in 6.0 before 6.0.2, 5.2 before 5.2.11, and 4.2 before 4.2.28.\nRaster lookups on ``RasterField`` (only implemented on PostGIS) allows remote attackers to inject SQL via the band index parameter.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Tarek Nakkouch for reporting this issue.",
@@ -1718,40 +1718,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-32274:black:26.1.0",
-      "cve": "CVE-2026-32274",
-      "package": "black",
-      "ecosystem": "PyPI",
-      "installed_version": "26.1.0",
-      "fixed_version": "26.3.1",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00691,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Black is the uncompromising Python code formatter. Starting in version 24.3.0 and prior to version 26.3.1, Black writes a cache file, the name of which is computed from various formatting options. The value of the --python-cell-magics option was placed in the filename without sanitization, which allowed an attacker who controls the value of this argument to write cache files to arbitrary file system locations. Fixed in Black 26.3.1.",
-        "es": "Black es el formateador de c\u00f3digo Python intransigente. Antes de la versi\u00f3n 26.3.1, Black escribe un archivo de cach\u00e9, cuyo nombre se calcula a partir de varias opciones de formato. El valor de la opci\u00f3n --python-cell-magics se colocaba en el nombre del archivo sin sanitizaci\u00f3n, lo que permit\u00eda a un atacante que controla el valor de este argumento escribir archivos de cach\u00e9 en ubicaciones arbitrarias del sistema de archivos. Corregido en Black 26.3.1."
-      },
-      "references": [
-        "https://access.redhat.com/errata/RHSA-2026:10184",
-        "https://access.redhat.com/errata/RHSA-2026:13545",
-        "https://access.redhat.com/errata/RHSA-2026:13553",
-        "https://access.redhat.com/security/cve/CVE-2026-32274",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2447111",
-        "https://github.com/psf/black/commit/4937fe6cf241139ddbfc16b0bdbb5b422798909d",
-        "https://github.com/psf/black/commit/ed770ba4dd50c419148a0fca2b43937a7447e1f9",
-        "https://github.com/psf/black/pull/4176",
-        "https://github.com/psf/black/pull/5038",
-        "https://github.com/psf/black/releases/tag/26.3.1",
-        "https://github.com/psf/black/security/advisories/GHSA-3936-cmfr-pm3m",
-        "https://github.com/pypa/advisory-database/tree/main/vulns/black/PYSEC-2026-2121.yaml",
-        "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-32274.json"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2024-37891:urllib3:1.26.9",
       "cve": "CVE-2024-37891",
       "package": "urllib3",
@@ -1786,7 +1752,7 @@
       "fixed_version": "4.2.28",
       "app": "pygoat",
       "cvss": 5.4,
-      "epss": 0.00897,
+      "epss": 0.01022,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 14,
@@ -1811,6 +1777,40 @@
         "https://access.redhat.com/security/cve/CVE-2026-1312",
         "https://bugzilla.redhat.com/show_bug.cgi?id=2436342",
         "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-1312.json"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-32274:black:26.1.0",
+      "cve": "CVE-2026-32274",
+      "package": "black",
+      "ecosystem": "PyPI",
+      "installed_version": "26.1.0",
+      "fixed_version": "26.3.1",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.0068,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Black is the uncompromising Python code formatter. Starting in version 24.3.0 and prior to version 26.3.1, Black writes a cache file, the name of which is computed from various formatting options. The value of the --python-cell-magics option was placed in the filename without sanitization, which allowed an attacker who controls the value of this argument to write cache files to arbitrary file system locations. Fixed in Black 26.3.1.",
+        "es": "Black es el formateador de c\u00f3digo Python intransigente. Antes de la versi\u00f3n 26.3.1, Black escribe un archivo de cach\u00e9, cuyo nombre se calcula a partir de varias opciones de formato. El valor de la opci\u00f3n --python-cell-magics se colocaba en el nombre del archivo sin sanitizaci\u00f3n, lo que permit\u00eda a un atacante que controla el valor de este argumento escribir archivos de cach\u00e9 en ubicaciones arbitrarias del sistema de archivos. Corregido en Black 26.3.1."
+      },
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:10184",
+        "https://access.redhat.com/errata/RHSA-2026:13545",
+        "https://access.redhat.com/errata/RHSA-2026:13553",
+        "https://access.redhat.com/security/cve/CVE-2026-32274",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2447111",
+        "https://github.com/psf/black/commit/4937fe6cf241139ddbfc16b0bdbb5b422798909d",
+        "https://github.com/psf/black/commit/ed770ba4dd50c419148a0fca2b43937a7447e1f9",
+        "https://github.com/psf/black/pull/4176",
+        "https://github.com/psf/black/pull/5038",
+        "https://github.com/psf/black/releases/tag/26.3.1",
+        "https://github.com/psf/black/security/advisories/GHSA-3936-cmfr-pm3m",
+        "https://github.com/pypa/advisory-database/tree/main/vulns/black/PYSEC-2026-2121.yaml",
+        "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-32274.json"
       ]
     },
     {
@@ -1964,8 +1964,8 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112894:pillow:12.1.0",
-      "cve": "CVE-2026-112894",
+      "id": "pygoat:CVE-2026-112402:pillow:12.1.0",
+      "cve": "CVE-2026-112402",
       "package": "pillow",
       "ecosystem": "PyPI",
       "installed_version": "12.1.0",
@@ -1978,12 +1978,12 @@
       "priority_score": 19,
       "priority_label": "low",
       "summary": {
-        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow takes quadratic time to reserve PDF object identifiers when saving many frames with save_all enabled. PdfParser.next_object_id() repeatedly rebuilds and scans all previously reserved identifiers for every object. An attacker can supply a multi-frame image, including a small APNG with a large declared frame count, to an application that converts it to a multipage PDF. This can consume excessive CPU and deny service. This issue is fixed in version 13.0.0."
+        "en": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow can double free image memory when ImagingScaleAffine encounters a selective allocation failure. The affected fast path handles Transform.EXTENT or pure scale-and-translate Transform.AFFINE operations with the default NEAREST resampling. The output image allocation must succeed while the additional per-column lookup allocation fails, after which the error path deletes image storage that later cleanup releases again. An attacker who can drive such a large Image.transform() operation under memory pressure may trigger the failure. This can crash the process and may corrupt memory. This issue is fixed in version 13.0.0."
       },
       "references": [
-        "https://github.com/python-pillow/Pillow/commit/f6a852555f1a1bdff7781abf25f1a3b8bd6ce6cb",
+        "https://github.com/python-pillow/Pillow/commit/aafa6c75f7cdabb9f409a8aac7c780bea31d08d9",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jg86-v3jv-hrpm"
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-7mwm-ghpf-9vrm"
       ]
     },
     {
@@ -2010,8 +2010,8 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112402:pillow:12.1.0",
-      "cve": "CVE-2026-112402",
+      "id": "pygoat:CVE-2026-112894:pillow:12.1.0",
+      "cve": "CVE-2026-112894",
       "package": "pillow",
       "ecosystem": "PyPI",
       "installed_version": "12.1.0",
@@ -2024,12 +2024,12 @@
       "priority_score": 19,
       "priority_label": "low",
       "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow can double free image memory when ImagingScaleAffine encounters a selective allocation failure. The affected fast path handles Transform.EXTENT or pure scale-and-translate Transform.AFFINE operations with the default NEAREST resampling. The output image allocation must succeed while the additional per-column lookup allocation fails, after which the error path deletes image storage that later cleanup releases again. An attacker who can drive such a large Image.transform() operation under memory pressure may trigger the failure. This can crash the process and may corrupt memory. This issue is fixed in version 13.0.0."
+        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow takes quadratic time to reserve PDF object identifiers when saving many frames with save_all enabled. PdfParser.next_object_id() repeatedly rebuilds and scans all previously reserved identifiers for every object. An attacker can supply a multi-frame image, including a small APNG with a large declared frame count, to an application that converts it to a multipage PDF. This can consume excessive CPU and deny service. This issue is fixed in version 13.0.0."
       },
       "references": [
-        "https://github.com/python-pillow/Pillow/commit/aafa6c75f7cdabb9f409a8aac7c780bea31d08d9",
+        "https://github.com/python-pillow/Pillow/commit/f6a852555f1a1bdff7781abf25f1a3b8bd6ce6cb",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-7mwm-ghpf-9vrm"
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jg86-v3jv-hrpm"
       ]
     },
     {
@@ -2432,6 +2432,35 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2025-48432:django:4.2",
+      "cve": "CVE-2025-48432",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "4.2.23",
+      "app": "pygoat",
+      "cvss": 4.0,
+      "epss": 0.00822,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 11,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in Django 5.2 before 5.2.3, 5.1 before 5.1.11, and 4.2 before 4.2.23. Internal HTTP response logging does not escape request.path, which allows remote attackers to potentially manipulate log output via crafted URLs. This may lead to log injection or forgery when logs are viewed in terminals or processed by external systems.",
+        "es": "Se descubri\u00f3 un problema en Django 5.2 (anterior a la 5.2.2), 5.1 (anterior a la 5.1.10) y 4.2 (anterior a la 4.2.22). El registro interno de respuestas HTTP no escapa a request.path, lo que permite a atacantes remotos manipular la salida del registro mediante URL manipuladas. Esto puede provocar la inyecci\u00f3n o falsificaci\u00f3n de registros cuando estos se visualizan en terminales o son procesados por sistemas externos."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2025/jun/04/security-releases/",
+        "https://www.djangoproject.com/weblog/2025/jun/10/bugfix-releases/",
+        "http://www.openwall.com/lists/oss-security/2025/06/04/5",
+        "http://www.openwall.com/lists/oss-security/2025/06/10/2",
+        "http://www.openwall.com/lists/oss-security/2025/06/10/3",
+        "http://www.openwall.com/lists/oss-security/2025/06/10/4"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-128066:pillow:12.1.0",
       "cve": "CVE-2026-128066",
       "package": "pillow",
@@ -2524,35 +2553,6 @@
         "https://github.com/python-pillow/Pillow/commit/2852a3e3d568997ddec745fc800991f138878f4b",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-xgh8-jp6q-p5x8"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2025-48432:django:4.2",
-      "cve": "CVE-2025-48432",
-      "package": "django",
-      "ecosystem": "PyPI",
-      "installed_version": "4.2",
-      "fixed_version": "4.2.23",
-      "app": "pygoat",
-      "cvss": 4.0,
-      "epss": 0.00807,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 11,
-      "priority_label": "low",
-      "summary": {
-        "en": "An issue was discovered in Django 5.2 before 5.2.3, 5.1 before 5.1.11, and 4.2 before 4.2.23. Internal HTTP response logging does not escape request.path, which allows remote attackers to potentially manipulate log output via crafted URLs. This may lead to log injection or forgery when logs are viewed in terminals or processed by external systems.",
-        "es": "Se descubri\u00f3 un problema en Django 5.2 (anterior a la 5.2.2), 5.1 (anterior a la 5.1.10) y 4.2 (anterior a la 4.2.22). El registro interno de respuestas HTTP no escapa a request.path, lo que permite a atacantes remotos manipular la salida del registro mediante URL manipuladas. Esto puede provocar la inyecci\u00f3n o falsificaci\u00f3n de registros cuando estos se visualizan en terminales o son procesados por sistemas externos."
-      },
-      "references": [
-        "https://docs.djangoproject.com/en/dev/releases/security/",
-        "https://groups.google.com/g/django-announce",
-        "https://www.djangoproject.com/weblog/2025/jun/04/security-releases/",
-        "https://www.djangoproject.com/weblog/2025/jun/10/bugfix-releases/",
-        "http://www.openwall.com/lists/oss-security/2025/06/04/5",
-        "http://www.openwall.com/lists/oss-security/2025/06/10/2",
-        "http://www.openwall.com/lists/oss-security/2025/06/10/3",
-        "http://www.openwall.com/lists/oss-security/2025/06/10/4"
       ]
     },
     {
@@ -2697,6 +2697,35 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2025-48432:django:4.2",
+      "cve": "CVE-2025-48432",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "4.2.22",
+      "app": "pygoat",
+      "cvss": 4.0,
+      "epss": 0.00822,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 11,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in Django 5.2 before 5.2.3, 5.1 before 5.1.11, and 4.2 before 4.2.23. Internal HTTP response logging does not escape request.path, which allows remote attackers to potentially manipulate log output via crafted URLs. This may lead to log injection or forgery when logs are viewed in terminals or processed by external systems.",
+        "es": "Se descubri\u00f3 un problema en Django 5.2 (anterior a la 5.2.2), 5.1 (anterior a la 5.1.10) y 4.2 (anterior a la 4.2.22). El registro interno de respuestas HTTP no escapa a request.path, lo que permite a atacantes remotos manipular la salida del registro mediante URL manipuladas. Esto puede provocar la inyecci\u00f3n o falsificaci\u00f3n de registros cuando estos se visualizan en terminales o son procesados por sistemas externos."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2025/jun/04/security-releases/",
+        "https://www.djangoproject.com/weblog/2025/jun/10/bugfix-releases/",
+        "http://www.openwall.com/lists/oss-security/2025/06/04/5",
+        "http://www.openwall.com/lists/oss-security/2025/06/10/2",
+        "http://www.openwall.com/lists/oss-security/2025/06/10/3",
+        "http://www.openwall.com/lists/oss-security/2025/06/10/4"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-3902:django:4.2",
       "cve": "CVE-2026-3902",
       "package": "django",
@@ -2718,35 +2747,6 @@
         "https://docs.djangoproject.com/en/dev/releases/security/",
         "https://groups.google.com/g/django-announce",
         "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2025-48432:django:4.2",
-      "cve": "CVE-2025-48432",
-      "package": "django",
-      "ecosystem": "PyPI",
-      "installed_version": "4.2",
-      "fixed_version": "4.2.22",
-      "app": "pygoat",
-      "cvss": 4.0,
-      "epss": 0.00807,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 11,
-      "priority_label": "low",
-      "summary": {
-        "en": "An issue was discovered in Django 5.2 before 5.2.3, 5.1 before 5.1.11, and 4.2 before 4.2.23. Internal HTTP response logging does not escape request.path, which allows remote attackers to potentially manipulate log output via crafted URLs. This may lead to log injection or forgery when logs are viewed in terminals or processed by external systems.",
-        "es": "Se descubri\u00f3 un problema en Django 5.2 (anterior a la 5.2.2), 5.1 (anterior a la 5.1.10) y 4.2 (anterior a la 4.2.22). El registro interno de respuestas HTTP no escapa a request.path, lo que permite a atacantes remotos manipular la salida del registro mediante URL manipuladas. Esto puede provocar la inyecci\u00f3n o falsificaci\u00f3n de registros cuando estos se visualizan en terminales o son procesados por sistemas externos."
-      },
-      "references": [
-        "https://docs.djangoproject.com/en/dev/releases/security/",
-        "https://groups.google.com/g/django-announce",
-        "https://www.djangoproject.com/weblog/2025/jun/04/security-releases/",
-        "https://www.djangoproject.com/weblog/2025/jun/10/bugfix-releases/",
-        "http://www.openwall.com/lists/oss-security/2025/06/04/5",
-        "http://www.openwall.com/lists/oss-security/2025/06/10/2",
-        "http://www.openwall.com/lists/oss-security/2025/06/10/3",
-        "http://www.openwall.com/lists/oss-security/2025/06/10/4"
       ]
     },
     {
@@ -3317,31 +3317,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-59200:pillow:12.1.0",
-      "cve": "CVE-2026-59200",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "12.3.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00385,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 5.1.0 until 12.3.0, PdfParser.PdfStream.decode() in PIL/PdfParser.py calls zlib.decompress() with bufsize set to the PDF stream Length field without bounding the decompressed output size, allowing a crafted FlateDecode PDF stream to exhaust memory from a small file. This issue is fixed in version 12.3.0.",
-        "es": "Pillow es una biblioteca de im\u00e1genes de Python. Desde la versi\u00f3n 5.1.0 hasta la 12.3.0, PdfParser.PdfStream.decode() en PIL/PdfParser.py llama a zlib.decompress() con bufsize establecido al campo Length del flujo PDF sin limitar el tama\u00f1o de salida descomprimido, permitiendo que un flujo PDF FlateDecode manipulado agote la memoria desde un archivo peque\u00f1o. Este problema est\u00e1 solucionado en la versi\u00f3n 12.3.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/f7a31ea75e460e108c37126da1f47812f21f6b09",
-        "https://github.com/python-pillow/Pillow/pull/9718",
-        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jjj6-mw9f-p565"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-59199:pillow:12.1.0",
       "cve": "CVE-2026-59199",
       "package": "pillow",
@@ -3364,6 +3339,31 @@
         "https://github.com/python-pillow/Pillow/pull/9703",
         "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-6r8x-57c9-28j4"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-59200:pillow:12.1.0",
+      "cve": "CVE-2026-59200",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "12.3.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00385,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 5.1.0 until 12.3.0, PdfParser.PdfStream.decode() in PIL/PdfParser.py calls zlib.decompress() with bufsize set to the PDF stream Length field without bounding the decompressed output size, allowing a crafted FlateDecode PDF stream to exhaust memory from a small file. This issue is fixed in version 12.3.0.",
+        "es": "Pillow es una biblioteca de im\u00e1genes de Python. Desde la versi\u00f3n 5.1.0 hasta la 12.3.0, PdfParser.PdfStream.decode() en PIL/PdfParser.py llama a zlib.decompress() con bufsize establecido al campo Length del flujo PDF sin limitar el tama\u00f1o de salida descomprimido, permitiendo que un flujo PDF FlateDecode manipulado agote la memoria desde un archivo peque\u00f1o. Este problema est\u00e1 solucionado en la versi\u00f3n 12.3.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/f7a31ea75e460e108c37126da1f47812f21f6b09",
+        "https://github.com/python-pillow/Pillow/pull/9718",
+        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jjj6-mw9f-p565"
       ]
     },
     {
@@ -3462,30 +3462,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-96637:pillow:12.1.0",
-      "cve": "CVE-2026-96637",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 6.5,
-      "epss": 0.00373,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 17,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 13.0.0, SpiderImageFile.seek() in src/PIL/SpiderImagePlugin.py reparses a later SPIDER stack frame and replaces self._size without rerunning Image._decompression_bomb_check(). A tiny file can use a safe first frame to pass Image.open() and then declare very large dimensions in a later mode F frame. Loading that frame allocates approximately four bytes per attacker-declared pixel and can consume multiple gigabytes of memory. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/7cb0e02389d8aac2a60896a490f572db0b07b841",
-        "https://github.com/python-pillow/Pillow/pull/10076",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-g842-9rc4-69pw"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-96643:pillow:12.1.0",
       "cve": "CVE-2026-96643",
       "package": "pillow",
@@ -3507,6 +3483,30 @@
         "https://github.com/python-pillow/Pillow/pull/10073",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-g4qv-2jxx-769h"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-96637:pillow:12.1.0",
+      "cve": "CVE-2026-96637",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 6.5,
+      "epss": 0.00373,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 13.0.0, SpiderImageFile.seek() in src/PIL/SpiderImagePlugin.py reparses a later SPIDER stack frame and replaces self._size without rerunning Image._decompression_bomb_check(). A tiny file can use a safe first frame to pass Image.open() and then declare very large dimensions in a later mode F frame. Loading that frame allocates approximately four bytes per attacker-declared pixel and can consume multiple gigabytes of memory. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/7cb0e02389d8aac2a60896a490f572db0b07b841",
+        "https://github.com/python-pillow/Pillow/pull/10076",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-g842-9rc4-69pw"
       ]
     },
     {
@@ -3729,7 +3729,7 @@
       "fixed_version": "2.12.0",
       "app": "pygoat",
       "cvss": 7.5,
-      "epss": 0.00299,
+      "epss": 0.00294,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 19,
@@ -4288,7 +4288,7 @@
       "fixed_version": "12.2.0",
       "app": "pygoat",
       "cvss": 7.8,
-      "epss": 0.0015,
+      "epss": 0.00152,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 20,
@@ -4662,7 +4662,7 @@
       "fixed_version": "12.2.0",
       "app": "pygoat",
       "cvss": 5.5,
-      "epss": 0.00171,
+      "epss": 0.00174,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 14,
@@ -4757,7 +4757,7 @@
       "fixed_version": "12.2.0",
       "app": "pygoat",
       "cvss": 5.5,
-      "epss": 0.00133,
+      "epss": 0.00135,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 14,
@@ -4780,7 +4780,7 @@
       "fixed_version": "12.2.0",
       "app": "pygoat",
       "cvss": 5.5,
-      "epss": 0.00114,
+      "epss": 0.00116,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 14,
@@ -7430,7 +7430,7 @@
       "fixed_version": "1.4.1",
       "app": "nodejs-goof",
       "cvss": 7.5,
-      "epss": 0.0208,
+      "epss": 0.02138,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 20,
@@ -7453,7 +7453,7 @@
       "fixed_version": "1.4.1",
       "app": "nodejs-goof",
       "cvss": 7.5,
-      "epss": 0.0208,
+      "epss": 0.02138,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 20,
@@ -9740,7 +9740,7 @@
       "fixed_version": "1.20.9",
       "app": "nodejs-goof",
       "cvss": 7.5,
-      "epss": 0.00473,
+      "epss": 0.00552,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 19,
@@ -11200,12 +11200,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-02",
-      "findings_total": 389,
-      "critical": 3,
-      "high": 3
-    },
-    {
       "date": "2026-11-03",
       "findings_total": 389,
       "critical": 3,
@@ -11375,6 +11369,12 @@
     },
     {
       "date": "2026-12-06",
+      "findings_total": 403,
+      "critical": 3,
+      "high": 3
+    },
+    {
+      "date": "2026-12-07",
       "findings_total": 403,
       "critical": 3,
       "high": 3

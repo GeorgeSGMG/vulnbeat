@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:18:20.679862+00:00",
+  "generated_at": "2026-12-10T22:18:29.573081+00:00",
   "sources": {
     "kev": {
       "fetched": true,
@@ -7,11 +7,11 @@
     },
     "epss": {
       "fetched": true,
-      "entries": 340
+      "entries": 341
     },
     "nvd": {
       "fetched": true,
-      "entries": 341
+      "entries": 342
     }
   },
   "apps": [
@@ -695,7 +695,7 @@
       "fixed_version": "4.2.1",
       "app": "pygoat",
       "cvss": 9.8,
-      "epss": 0.01391,
+      "epss": 0.0138,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 26,
@@ -829,7 +829,7 @@
       "fixed_version": "4.2.6",
       "app": "pygoat",
       "cvss": 7.5,
-      "epss": 0.01462,
+      "epss": 0.0145,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 20,
@@ -1133,7 +1133,7 @@
       "fixed_version": "4.2.5",
       "app": "pygoat",
       "cvss": 7.5,
-      "epss": 0.01519,
+      "epss": 0.01506,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 20,
@@ -1215,7 +1215,7 @@
       "fixed_version": "4.2.14",
       "app": "pygoat",
       "cvss": 4.3,
-      "epss": 0.01008,
+      "epss": 0.01,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 12,
@@ -1822,7 +1822,7 @@
       "fixed_version": "4.2.15",
       "app": "pygoat",
       "cvss": 7.5,
-      "epss": 0.00954,
+      "epss": 0.00946,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 19,
@@ -1847,7 +1847,7 @@
       "fixed_version": "2.32.4",
       "app": "pygoat",
       "cvss": 5.3,
-      "epss": 0.01022,
+      "epss": 0.0104,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 14,
@@ -1941,6 +1941,29 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-112400:pillow:12.1.0",
+      "cve": "CVE-2026-112400",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00594,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 9.2.0 until 13.0.0, Pillow can retain a rejected GIF frame size after a decompression-bomb exception. In GifImageFile._seek, a crafted GIF can leave rejected dimensions stored after Image.DecompressionBombError; if an application catches that exception and continues processing the same image object, later seek or load operations allocate according to those dimensions and can exhaust memory, denying service. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/6faed707cfb760a4cbd726ddc8406f576cf35bf7",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-65qm-jvmh-6pqg"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-112402:pillow:12.1.0",
       "cve": "CVE-2026-112402",
       "package": "pillow",
@@ -2007,29 +2030,6 @@
         "https://github.com/python-pillow/Pillow/commit/e2ae7eacad6de68c37eb28b633a97bebacf2c5bf",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p4wg-p73j-c528"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2026-112400:pillow:12.1.0",
-      "cve": "CVE-2026-112400",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00594,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 9.2.0 until 13.0.0, Pillow can retain a rejected GIF frame size after a decompression-bomb exception. In GifImageFile._seek, a crafted GIF can leave rejected dimensions stored after Image.DecompressionBombError; if an application catches that exception and continues processing the same image object, later seek or load operations allocate according to those dimensions and can exhaust memory, denying service. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/6faed707cfb760a4cbd726ddc8406f576cf35bf7",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-65qm-jvmh-6pqg"
       ]
     },
     {
@@ -2220,29 +2220,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112397:pillow:12.1.0",
-      "cve": "CVE-2026-112397",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00532,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's ImageMorph.MorphOp.apply() can access memory before a row buffer for a zero-width image. PPM and PGM input can create an image with width zero, and the native morphology routine indexes outrow[width - 1] without rejecting that geometry. An attacker can supply such an image to an application that applies a morphology operation. This can crash the process. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/18f7c0dfee93063c51db6ed0ca8c4da2999dcb64",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-58r4-6rv3-gfh8"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-112405:pillow:12.1.0",
       "cve": "CVE-2026-112405",
       "package": "pillow",
@@ -2263,6 +2240,29 @@
         "https://github.com/python-pillow/Pillow/commit/b6ee66e8b2c2c0932bdf65f963268d9f2927ef86",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-cp9v-662q-vvx9"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-112397:pillow:12.1.0",
+      "cve": "CVE-2026-112397",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00532,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's ImageMorph.MorphOp.apply() can access memory before a row buffer for a zero-width image. PPM and PGM input can create an image with width zero, and the native morphology routine indexes outrow[width - 1] without rejecting that geometry. An attacker can supply such an image to an application that applies a morphology operation. This can crash the process. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/18f7c0dfee93063c51db6ed0ca8c4da2999dcb64",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-58r4-6rv3-gfh8"
       ]
     },
     {
@@ -2493,7 +2493,7 @@
       "fixed_version": "4.2.16",
       "app": "pygoat",
       "cvss": 5.3,
-      "epss": 0.00788,
+      "epss": 0.00781,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 14,
@@ -3317,31 +3317,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
-      "cve": "CVE-2026-59205",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "12.3.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00385,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image whose mode does not match the transform's declared output mode. This issue is fixed in version 12.3.0.",
-        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, la API ImageCms.ImageCmsTransform.apply(im, imOut) de Pillow puede desencadenar una corrupci\u00f3n controlada del heap nativo cuando el llamador suministra una imagen de salida cuyo modo no coincide con el modo de salida declarado de la transformaci\u00f3n. Este problema se ha corregido en la versi\u00f3n 12.3.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/a9ffc42bedf4fc0a7ef8d6486e7f9e81e3397721",
-        "https://github.com/python-pillow/Pillow/pull/9715",
-        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-59199:pillow:12.1.0",
       "cve": "CVE-2026-59199",
       "package": "pillow",
@@ -3364,6 +3339,31 @@
         "https://github.com/python-pillow/Pillow/pull/9703",
         "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-6r8x-57c9-28j4"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
+      "cve": "CVE-2026-59205",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "12.3.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00385,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image whose mode does not match the transform's declared output mode. This issue is fixed in version 12.3.0.",
+        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, la API ImageCms.ImageCmsTransform.apply(im, imOut) de Pillow puede desencadenar una corrupci\u00f3n controlada del heap nativo cuando el llamador suministra una imagen de salida cuyo modo no coincide con el modo de salida declarado de la transformaci\u00f3n. Este problema se ha corregido en la versi\u00f3n 12.3.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/a9ffc42bedf4fc0a7ef8d6486e7f9e81e3397721",
+        "https://github.com/python-pillow/Pillow/pull/9715",
+        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
       ]
     },
     {
@@ -3424,7 +3424,7 @@
       "fixed_version": "2.7.0",
       "app": "pygoat",
       "cvss": 5.3,
-      "epss": 0.00396,
+      "epss": 0.00403,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 14,
@@ -3436,6 +3436,29 @@
       "references": [
         "https://github.com/urllib3/urllib3/security/advisories/GHSA-qccp-gfcp-xxvc",
         "https://lists.debian.org/debian-lts-announce/2026/06/msg00040.html"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-21860:werkzeug:2.1.2",
+      "cve": "CVE-2026-21860",
+      "package": "werkzeug",
+      "ecosystem": "PyPI",
+      "installed_version": "2.1.2",
+      "fixed_version": "3.1.5",
+      "app": "pygoat",
+      "cvss": 5.3,
+      "epss": 0.00509,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 14,
+      "priority_label": "low",
+      "summary": {
+        "en": "Werkzeug is a comprehensive WSGI web application library. Prior to version 3.1.5, Werkzeug's safe_join function allows path segments with Windows device names that have file extensions or trailing spaces. On Windows, there are special device names such as CON, AUX, etc that are implicitly present and readable in every directory. Windows still accepts them with any file extension, such as CON.txt, or trailing spaces such as CON. This issue has been patched in version 3.1.5.",
+        "es": "Werkzeug es una completa biblioteca de aplicaciones web WSGI. Antes de la versi\u00f3n 3.1.5, la funci\u00f3n safe_join de Werkzeug permite segmentos de ruta con nombres de dispositivos de Windows que tienen extensiones de archivo o espacios finales. En Windows, existen nombres de dispositivos especiales como CON, AUX, etc. que est\u00e1n impl\u00edcitamente presentes y son legibles en cada directorio. Windows a\u00fan los acepta con cualquier extensi\u00f3n de archivo, como CON.txt, o espacios finales como CON. Este problema ha sido parcheado en la versi\u00f3n 3.1.5."
+      },
+      "references": [
+        "https://github.com/pallets/werkzeug/commit/7ae1d254e04a0c33e241ac1cca4783ce6c875ca3",
+        "https://github.com/pallets/werkzeug/security/advisories/GHSA-87hc-h4r5-73f7"
       ]
     },
     {
@@ -3530,29 +3553,6 @@
       "references": [
         "https://github.com/andialbrecht/sqlparse/commit/939b129e24c0ad5d51368b1aa72fffcaca76f06f",
         "https://github.com/andialbrecht/sqlparse/security/advisories/GHSA-pwgv-4x5q-6m9f"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2026-21860:werkzeug:2.1.2",
-      "cve": "CVE-2026-21860",
-      "package": "werkzeug",
-      "ecosystem": "PyPI",
-      "installed_version": "2.1.2",
-      "fixed_version": "3.1.5",
-      "app": "pygoat",
-      "cvss": 5.3,
-      "epss": 0.00509,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 14,
-      "priority_label": "low",
-      "summary": {
-        "en": "Werkzeug is a comprehensive WSGI web application library. Prior to version 3.1.5, Werkzeug's safe_join function allows path segments with Windows device names that have file extensions or trailing spaces. On Windows, there are special device names such as CON, AUX, etc that are implicitly present and readable in every directory. Windows still accepts them with any file extension, such as CON.txt, or trailing spaces such as CON. This issue has been patched in version 3.1.5.",
-        "es": "Werkzeug es una completa biblioteca de aplicaciones web WSGI. Antes de la versi\u00f3n 3.1.5, la funci\u00f3n safe_join de Werkzeug permite segmentos de ruta con nombres de dispositivos de Windows que tienen extensiones de archivo o espacios finales. En Windows, existen nombres de dispositivos especiales como CON, AUX, etc. que est\u00e1n impl\u00edcitamente presentes y son legibles en cada directorio. Windows a\u00fan los acepta con cualquier extensi\u00f3n de archivo, como CON.txt, o espacios finales como CON. Este problema ha sido parcheado en la versi\u00f3n 3.1.5."
-      },
-      "references": [
-        "https://github.com/pallets/werkzeug/commit/7ae1d254e04a0c33e241ac1cca4783ce6c875ca3",
-        "https://github.com/pallets/werkzeug/security/advisories/GHSA-87hc-h4r5-73f7"
       ]
     },
     {
@@ -3823,30 +3823,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-96638:pillow:12.1.0",
-      "cve": "CVE-2026-96638",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 6.5,
-      "epss": 0.00364,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 17,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 9.1.0 until 13.0.0, BmpRleDecoder.decode() in src/PIL/BmpImagePlugin.py permits crafted RLE BMP delta escapes and absolute-mode runs to append beyond the remaining dest_length without a per-branch cap. A delta can add roughly 255 image rows in one iteration, so a kilobyte-sized file with a large but permitted width can expand the data bytearray to hundreds of megabytes or more, causing memory-exhaustion denial of service. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/e7794835e323ff2691d9b3a974cade1a44301b9a",
-        "https://github.com/python-pillow/Pillow/pull/10015",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-24rc-8hj2-v98c"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-96636:pillow:12.1.0",
       "cve": "CVE-2026-96636",
       "package": "pillow",
@@ -3868,6 +3844,30 @@
         "https://github.com/python-pillow/Pillow/pull/10011",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p8hx-v2p6-rp84"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-96638:pillow:12.1.0",
+      "cve": "CVE-2026-96638",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 6.5,
+      "epss": 0.00364,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 9.1.0 until 13.0.0, BmpRleDecoder.decode() in src/PIL/BmpImagePlugin.py permits crafted RLE BMP delta escapes and absolute-mode runs to append beyond the remaining dest_length without a per-branch cap. A delta can add roughly 255 image rows in one iteration, so a kilobyte-sized file with a large but permitted width can expand the data bytearray to hundreds of megabytes or more, causing memory-exhaustion denial of service. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/e7794835e323ff2691d9b3a974cade1a44301b9a",
+        "https://github.com/python-pillow/Pillow/pull/10015",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-24rc-8hj2-v98c"
       ]
     },
     {
@@ -9657,6 +9657,31 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2026-142597:mongoose:4.2.4",
+      "cve": "CVE-2026-142597",
+      "package": "mongoose",
+      "ecosystem": "npm",
+      "installed_version": "4.2.4",
+      "fixed_version": null,
+      "app": "nodejs-goof",
+      "cvss": 6.5,
+      "epss": 0.00774,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. Prior to 6.13.14, 7.8.14, 8.24.10, and 9.12.2, applications that pass user-controlled projections to select(), find(filter, projection), or query projection options can expose fields when sanitizeProjection converts only strings and passes object or array expressions through to MongoDB. Expressions can copy protected field values under another key, including through nested objects and $slice, or reveal index and sort keys through $meta. A $function expression can execute server-side JavaScript and consume CPU when MongoDB permits it. Separately, an $elemMatch projection cast error can cause the entire projection to be dropped, returning fields excluded by select: false even when sanitizeProjection is not enabled. The vulnerability is fixed in versions 6.13.14, 7.8.14, 8.24.10, and 9.12.2."
+      },
+      "references": [
+        "https://github.com/Automattic/mongoose/commit/27c94b3f0cb9b6e9f8653f610d91da58d6ae1fb0",
+        "https://github.com/Automattic/mongoose/commit/c369da407ee8bea907bb5af7bb94ce5deeb3e0e4",
+        "https://github.com/Automattic/mongoose/commit/c5483b71438ececde3a272feef65e14666614093",
+        "https://github.com/Automattic/mongoose/commit/e68fc77a51cb5981ef107b823a19120bcd083404",
+        "https://github.com/Automattic/mongoose/security/advisories/GHSA-5554-xpxf-j3jr"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2021-32822:hbs:4.0.4",
       "cve": "CVE-2021-32822",
       "package": "hbs",
@@ -10395,17 +10420,21 @@
       "fixed_version": "6.14.1",
       "app": "nodejs-goof",
       "cvss": 3.7,
-      "epss": 0.00466,
+      "epss": 0.00599,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 10,
       "priority_label": "low",
       "summary": {
-        "en": "Improper Input Validation vulnerability in qs (parse modules) allows HTTP DoS.\n\nThis issue affects qs: < 6.14.1.\n\n\nSummary\n\n\n\n\n\nThe arrayLimit\u00a0option in qs did not enforce limits for bracket notation (a[]=1&a[]=2), only for indexed notation (a[0]=1). This is a consistency bug; arrayLimit\u00a0should apply uniformly across all array notations.\n\n\n\nNote:\u00a0The default parameterLimit\u00a0of 1000 effectively mitigates the DoS scenario originally described. With default options, bracket notation cannot produce arrays larger than parameterLimit\u00a0regardless of arrayLimit, because each a[]=valueconsumes one parameter slot. The severity has been reduced accordingly.\n\nDetails\n\n\n\n\n\nThe arrayLimit\u00a0option only checked limits for indexed notation (a[0]=1&a[1]=2) but did not enforce it for bracket notation (a[]=1&a[]=2).\n\n\n\nVulnerable code\u00a0(lib/parse.js:159-162):\n\n\n\nif (root === '[]' && options.parseArrays) {\n    obj = utils.combine([], leaf);  // No arrayLimit check\n}\n\n\n\n\n\n\n\nWorking code\u00a0(lib/parse.js:175):\n\n\n\nelse if (index <= options.arrayLimit) {  // Limit checked here\n    obj = [];\n    obj[index] = leaf;\n}\n\n\n\n\n\n\n\nThe bracket notation handler at line 159 uses utils.combine([], leaf)\u00a0without validating against options.arrayLimit, while indexed notation at line 175 checks index <= options.arrayLimit\u00a0before creating arrays.\n\n\n\n\n\nPoC\n\n\n\n\n\nconst qs = require('qs');\nconst result = qs.parse('a[]=1&a[]=2&a[]=3&a[]=4&a[]=5&a[]=6', { arrayLimit: 5 });\nconsole.log(result.a.length);  // Output: 6 (should be max 5)\n\n\n\n\n\n\n\nNote on parameterLimit interaction:\u00a0The original advisory's \"DoS demonstration\" claimed a length of 10,000, but parameterLimit\u00a0(default: 1000) caps parsing to 1,000 parameters. With default options, the actual output is 1,000, not 10,000.\n\nImpact\n\n\n\nConsistency bug in arrayLimit\u00a0enforcement. With default parameterLimit, the practical DoS risk is negligible since parameterLimit\u00a0already caps the total number of parsed parameters (and thus array elements from bracket notation). The risk increases only when parameterLimit\u00a0is explicitly set to a very high value.",
+        "en": "Improper Input Validation vulnerability in qs (parse modules) allows HTTP DoS.\n\nThis issue affects qs: < 6.10.8, >= 6.11.0 < 6.11.5, >= 6.12.0 < 6.12.7, >= 6.13.0 < 6.13.5, and >= 6.14.0 < 6.14.1.\n\n\nSummary\n\n\n\n\n\nThe arrayLimit\u00a0option in qs did not enforce limits for bracket notation (a[]=1&a[]=2), only for indexed notation (a[0]=1). This is a consistency bug; arrayLimit\u00a0should apply uniformly across all array notations.\n\n\n\nNote:\u00a0The default parameterLimit\u00a0of 1000 effectively mitigates the DoS scenario originally described. With default options, bracket notation cannot produce arrays larger than parameterLimit\u00a0regardless of arrayLimit, because each a[]=valueconsumes one parameter slot. The severity has been reduced accordingly.\n\nDetails\n\n\n\n\n\nThe arrayLimit\u00a0option only checked limits for indexed notation (a[0]=1&a[1]=2) but did not enforce it for bracket notation (a[]=1&a[]=2).\n\n\n\nVulnerable code\u00a0(lib/parse.js:159-162):\n\n\n\nif (root === '[]' && options.parseArrays) {\n    obj = utils.combine([], leaf);  // No arrayLimit check\n}\n\n\n\n\n\n\n\nWorking code\u00a0(lib/parse.js:175):\n\n\n\nelse if (index <= options.arrayLimit) {  // Limit checked here\n    obj = [];\n    obj[index] = leaf;\n}\n\n\n\n\n\n\n\nThe bracket notation handler at line 159 uses utils.combine([], leaf)\u00a0without validating against options.arrayLimit, while indexed notation at line 175 checks index <= options.arrayLimit\u00a0before creating arrays.\n\n\n\n\n\nPoC\n\n\n\n\n\nconst qs = require('qs');\nconst result = qs.parse('a[]=1&a[]=2&a[]=3&a[]=4&a[]=5&a[]=6', { arrayLimit: 5 });\nconsole.log(result.a.length);  // Output: 6 (should be max 5)\n\n\n\n\n\n\n\nNote on parameterLimit interaction:\u00a0The original advisory's \"DoS demonstration\" claimed a length of 10,000, but parameterLimit\u00a0(default: 1000) caps parsing to 1,000 parameters. With default options, the actual output is 1,000, not 10,000.\n\nAffected versions\n\nThe fix (3086902) was released as v6.14.1, and backported to v6.13.5, v6.12.7, v6.11.5, and v6.10.8.\n\n\n\n`<6.10.8 || >=6.11.0 <6.11.5 || >=6.12.0 <6.12.7 || >=6.13.0 <6.13.5 || >=6.14.0 <6.14.1`, fixed in v6.10.8, v6.11.5, v6.12.7, v6.13.5, and v6.14.1. Release lines before 6.10 (including 6.0 through 6.9) have no fixed release, so users on them should upgrade to v6.10.8 or later.\n\n\n\nv6.14.1 and later are not affected.\n\nImpact\n\n\n\nConsistency bug in arrayLimit\u00a0enforcement. With default parameterLimit, the practical DoS risk is negligible since parameterLimit\u00a0already caps the total number of parsed parameters (and thus array elements from bracket notation). The risk increases only when parameterLimit\u00a0is explicitly set to a very high value.",
         "es": "Vulnerabilidad de validaci\u00f3n de entrada incorrecta en qs (m\u00f3dulos de an\u00e1lisis) permite DoS HTTP. Este problema afecta a qs: < 6.14.1.\n\nResumen\nLa opci\u00f3n arrayLimit en qs no aplica l\u00edmites para la notaci\u00f3n de corchetes (a[]=1&a[]=2), permitiendo a los atacantes causar denegaci\u00f3n de servicio mediante el agotamiento de la memoria. Las aplicaciones que utilizan arrayLimit para la protecci\u00f3n contra DoS son vulnerables.\n\nDetalles\nLa opci\u00f3n arrayLimit solo verifica los l\u00edmites para la notaci\u00f3n indexada (a[0]=1&a[1]=2) pero la omite completamente para la notaci\u00f3n de corchetes (a[]=1&a[]=2).\n\nC\u00f3digo vulnerable (lib/parse.js:159-162):\n\nif (root === '[]' && options.parseArrays) {\n    obj = utils.combine([], leaf);  // Sin verificaci\u00f3n de arrayLimit\n}\n\nC\u00f3digo funcional (lib/parse.js:175):\n\nelse if (index <= options.arrayLimit) {  // L\u00edmite verificado aqu\u00ed\n    obj = [];\n    obj[index] = leaf;\n}\n\nEl manejador de notaci\u00f3n de corchetes en la l\u00ednea 159 utiliza utils.combine([], leaf) sin validar contra options.arrayLimit, mientras que la notaci\u00f3n indexada en la l\u00ednea 175 verifica index <= options.arrayLimit antes de crear arreglos.\n\nPoC\nPrueba 1 - Omisi\u00f3n b\u00e1sica:\n\nnpm install qs\n\nconst qs = require('qs');\nconst result = qs.parse('a[]=1&a[]=2&a[]=3&a[]=4&a[]=5&a[]=6', { arrayLimit: 5 });\nconsole.log(result.a.length);  // Salida: 6 (deber\u00eda ser m\u00e1ximo 5)\n\nPrueba 2 - Demostraci\u00f3n de DoS:\n\nconst qs = require('qs');\nconst attack = 'a[]=' + Array(10000).fill('x').join('&a[]=');\nconst result = qs.parse(attack, { arrayLimit: 100 });\nconsole.log(result.a.length);  // Salida: 10000 (deber\u00eda ser m\u00e1ximo 100)\n\nConfiguraci\u00f3n:\n\n  *  arrayLimit: 5 (prueba 1) o arrayLimit: 100 (prueba 2)\n  *  Usar notaci\u00f3n de corchetes: a[]=value (no indexada a[0]=value)\n\nImpacto\nDenegaci\u00f3n de servicio mediante agotamiento de memoria. Afecta a las aplicaciones que utilizan qs.parse() con entrada controlada por el usuario y arrayLimit para protecci\u00f3n.\n\nEscenario de ataque:\n\n  *  El atacante env\u00eda una solicitud HTTP: GET /api/search?filters[]=x&filters[]=x&...&filters[]=x (m\u00e1s de 100,000 veces)\n  *  La aplicaci\u00f3n analiza con qs.parse(query, { arrayLimit: 100 })\n  *  qs ignora el l\u00edmite, analiza los 100,000 elementos en un arreglo\n  *  Memoria del servidor agotada ? la aplicaci\u00f3n falla o deja de responder\n  *  Servicio no disponible para todos los usuarios\nImpacto en el mundo real:\n\n  *  Una \u00fanica solicitud maliciosa puede colapsar el servidor\n  *  No se requiere autenticaci\u00f3n\n  *  F\u00e1cil de automatizar y escalar\n  *  Afecta a cualquier endpoint que analice cadenas de consulta con notaci\u00f3n de corchetes"
       },
       "references": [
         "https://github.com/ljharb/qs/commit/3086902ecf7f088d0d1803887643ac6c03d415b9",
+        "https://github.com/ljharb/qs/commit/62500c775e591730288dfa760a3ff3bdf0c66b0a",
+        "https://github.com/ljharb/qs/commit/84da91eba01e9593b7a798dca767f53c3d818e75",
+        "https://github.com/ljharb/qs/commit/a893e13a4574e6bf50a40bf9c3cb493781f528fd",
+        "https://github.com/ljharb/qs/commit/ce821688cc111c0b0064184f0d54bb6017532b98",
         "https://github.com/ljharb/qs/security/advisories/GHSA-6rw7-vpxm-498p"
       ]
     },
@@ -10418,17 +10447,21 @@
       "fixed_version": "6.14.1",
       "app": "nodejs-goof",
       "cvss": 3.7,
-      "epss": 0.00466,
+      "epss": 0.00599,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 10,
       "priority_label": "low",
       "summary": {
-        "en": "Improper Input Validation vulnerability in qs (parse modules) allows HTTP DoS.\n\nThis issue affects qs: < 6.14.1.\n\n\nSummary\n\n\n\n\n\nThe arrayLimit\u00a0option in qs did not enforce limits for bracket notation (a[]=1&a[]=2), only for indexed notation (a[0]=1). This is a consistency bug; arrayLimit\u00a0should apply uniformly across all array notations.\n\n\n\nNote:\u00a0The default parameterLimit\u00a0of 1000 effectively mitigates the DoS scenario originally described. With default options, bracket notation cannot produce arrays larger than parameterLimit\u00a0regardless of arrayLimit, because each a[]=valueconsumes one parameter slot. The severity has been reduced accordingly.\n\nDetails\n\n\n\n\n\nThe arrayLimit\u00a0option only checked limits for indexed notation (a[0]=1&a[1]=2) but did not enforce it for bracket notation (a[]=1&a[]=2).\n\n\n\nVulnerable code\u00a0(lib/parse.js:159-162):\n\n\n\nif (root === '[]' && options.parseArrays) {\n    obj = utils.combine([], leaf);  // No arrayLimit check\n}\n\n\n\n\n\n\n\nWorking code\u00a0(lib/parse.js:175):\n\n\n\nelse if (index <= options.arrayLimit) {  // Limit checked here\n    obj = [];\n    obj[index] = leaf;\n}\n\n\n\n\n\n\n\nThe bracket notation handler at line 159 uses utils.combine([], leaf)\u00a0without validating against options.arrayLimit, while indexed notation at line 175 checks index <= options.arrayLimit\u00a0before creating arrays.\n\n\n\n\n\nPoC\n\n\n\n\n\nconst qs = require('qs');\nconst result = qs.parse('a[]=1&a[]=2&a[]=3&a[]=4&a[]=5&a[]=6', { arrayLimit: 5 });\nconsole.log(result.a.length);  // Output: 6 (should be max 5)\n\n\n\n\n\n\n\nNote on parameterLimit interaction:\u00a0The original advisory's \"DoS demonstration\" claimed a length of 10,000, but parameterLimit\u00a0(default: 1000) caps parsing to 1,000 parameters. With default options, the actual output is 1,000, not 10,000.\n\nImpact\n\n\n\nConsistency bug in arrayLimit\u00a0enforcement. With default parameterLimit, the practical DoS risk is negligible since parameterLimit\u00a0already caps the total number of parsed parameters (and thus array elements from bracket notation). The risk increases only when parameterLimit\u00a0is explicitly set to a very high value.",
+        "en": "Improper Input Validation vulnerability in qs (parse modules) allows HTTP DoS.\n\nThis issue affects qs: < 6.10.8, >= 6.11.0 < 6.11.5, >= 6.12.0 < 6.12.7, >= 6.13.0 < 6.13.5, and >= 6.14.0 < 6.14.1.\n\n\nSummary\n\n\n\n\n\nThe arrayLimit\u00a0option in qs did not enforce limits for bracket notation (a[]=1&a[]=2), only for indexed notation (a[0]=1). This is a consistency bug; arrayLimit\u00a0should apply uniformly across all array notations.\n\n\n\nNote:\u00a0The default parameterLimit\u00a0of 1000 effectively mitigates the DoS scenario originally described. With default options, bracket notation cannot produce arrays larger than parameterLimit\u00a0regardless of arrayLimit, because each a[]=valueconsumes one parameter slot. The severity has been reduced accordingly.\n\nDetails\n\n\n\n\n\nThe arrayLimit\u00a0option only checked limits for indexed notation (a[0]=1&a[1]=2) but did not enforce it for bracket notation (a[]=1&a[]=2).\n\n\n\nVulnerable code\u00a0(lib/parse.js:159-162):\n\n\n\nif (root === '[]' && options.parseArrays) {\n    obj = utils.combine([], leaf);  // No arrayLimit check\n}\n\n\n\n\n\n\n\nWorking code\u00a0(lib/parse.js:175):\n\n\n\nelse if (index <= options.arrayLimit) {  // Limit checked here\n    obj = [];\n    obj[index] = leaf;\n}\n\n\n\n\n\n\n\nThe bracket notation handler at line 159 uses utils.combine([], leaf)\u00a0without validating against options.arrayLimit, while indexed notation at line 175 checks index <= options.arrayLimit\u00a0before creating arrays.\n\n\n\n\n\nPoC\n\n\n\n\n\nconst qs = require('qs');\nconst result = qs.parse('a[]=1&a[]=2&a[]=3&a[]=4&a[]=5&a[]=6', { arrayLimit: 5 });\nconsole.log(result.a.length);  // Output: 6 (should be max 5)\n\n\n\n\n\n\n\nNote on parameterLimit interaction:\u00a0The original advisory's \"DoS demonstration\" claimed a length of 10,000, but parameterLimit\u00a0(default: 1000) caps parsing to 1,000 parameters. With default options, the actual output is 1,000, not 10,000.\n\nAffected versions\n\nThe fix (3086902) was released as v6.14.1, and backported to v6.13.5, v6.12.7, v6.11.5, and v6.10.8.\n\n\n\n`<6.10.8 || >=6.11.0 <6.11.5 || >=6.12.0 <6.12.7 || >=6.13.0 <6.13.5 || >=6.14.0 <6.14.1`, fixed in v6.10.8, v6.11.5, v6.12.7, v6.13.5, and v6.14.1. Release lines before 6.10 (including 6.0 through 6.9) have no fixed release, so users on them should upgrade to v6.10.8 or later.\n\n\n\nv6.14.1 and later are not affected.\n\nImpact\n\n\n\nConsistency bug in arrayLimit\u00a0enforcement. With default parameterLimit, the practical DoS risk is negligible since parameterLimit\u00a0already caps the total number of parsed parameters (and thus array elements from bracket notation). The risk increases only when parameterLimit\u00a0is explicitly set to a very high value.",
         "es": "Vulnerabilidad de validaci\u00f3n de entrada incorrecta en qs (m\u00f3dulos de an\u00e1lisis) permite DoS HTTP. Este problema afecta a qs: < 6.14.1.\n\nResumen\nLa opci\u00f3n arrayLimit en qs no aplica l\u00edmites para la notaci\u00f3n de corchetes (a[]=1&a[]=2), permitiendo a los atacantes causar denegaci\u00f3n de servicio mediante el agotamiento de la memoria. Las aplicaciones que utilizan arrayLimit para la protecci\u00f3n contra DoS son vulnerables.\n\nDetalles\nLa opci\u00f3n arrayLimit solo verifica los l\u00edmites para la notaci\u00f3n indexada (a[0]=1&a[1]=2) pero la omite completamente para la notaci\u00f3n de corchetes (a[]=1&a[]=2).\n\nC\u00f3digo vulnerable (lib/parse.js:159-162):\n\nif (root === '[]' && options.parseArrays) {\n    obj = utils.combine([], leaf);  // Sin verificaci\u00f3n de arrayLimit\n}\n\nC\u00f3digo funcional (lib/parse.js:175):\n\nelse if (index <= options.arrayLimit) {  // L\u00edmite verificado aqu\u00ed\n    obj = [];\n    obj[index] = leaf;\n}\n\nEl manejador de notaci\u00f3n de corchetes en la l\u00ednea 159 utiliza utils.combine([], leaf) sin validar contra options.arrayLimit, mientras que la notaci\u00f3n indexada en la l\u00ednea 175 verifica index <= options.arrayLimit antes de crear arreglos.\n\nPoC\nPrueba 1 - Omisi\u00f3n b\u00e1sica:\n\nnpm install qs\n\nconst qs = require('qs');\nconst result = qs.parse('a[]=1&a[]=2&a[]=3&a[]=4&a[]=5&a[]=6', { arrayLimit: 5 });\nconsole.log(result.a.length);  // Salida: 6 (deber\u00eda ser m\u00e1ximo 5)\n\nPrueba 2 - Demostraci\u00f3n de DoS:\n\nconst qs = require('qs');\nconst attack = 'a[]=' + Array(10000).fill('x').join('&a[]=');\nconst result = qs.parse(attack, { arrayLimit: 100 });\nconsole.log(result.a.length);  // Salida: 10000 (deber\u00eda ser m\u00e1ximo 100)\n\nConfiguraci\u00f3n:\n\n  *  arrayLimit: 5 (prueba 1) o arrayLimit: 100 (prueba 2)\n  *  Usar notaci\u00f3n de corchetes: a[]=value (no indexada a[0]=value)\n\nImpacto\nDenegaci\u00f3n de servicio mediante agotamiento de memoria. Afecta a las aplicaciones que utilizan qs.parse() con entrada controlada por el usuario y arrayLimit para protecci\u00f3n.\n\nEscenario de ataque:\n\n  *  El atacante env\u00eda una solicitud HTTP: GET /api/search?filters[]=x&filters[]=x&...&filters[]=x (m\u00e1s de 100,000 veces)\n  *  La aplicaci\u00f3n analiza con qs.parse(query, { arrayLimit: 100 })\n  *  qs ignora el l\u00edmite, analiza los 100,000 elementos en un arreglo\n  *  Memoria del servidor agotada ? la aplicaci\u00f3n falla o deja de responder\n  *  Servicio no disponible para todos los usuarios\nImpacto en el mundo real:\n\n  *  Una \u00fanica solicitud maliciosa puede colapsar el servidor\n  *  No se requiere autenticaci\u00f3n\n  *  F\u00e1cil de automatizar y escalar\n  *  Afecta a cualquier endpoint que analice cadenas de consulta con notaci\u00f3n de corchetes"
       },
       "references": [
         "https://github.com/ljharb/qs/commit/3086902ecf7f088d0d1803887643ac6c03d415b9",
+        "https://github.com/ljharb/qs/commit/62500c775e591730288dfa760a3ff3bdf0c66b0a",
+        "https://github.com/ljharb/qs/commit/84da91eba01e9593b7a798dca767f53c3d818e75",
+        "https://github.com/ljharb/qs/commit/a893e13a4574e6bf50a40bf9c3cb493781f528fd",
+        "https://github.com/ljharb/qs/commit/ce821688cc111c0b0064184f0d54bb6017532b98",
         "https://github.com/ljharb/qs/security/advisories/GHSA-6rw7-vpxm-498p"
       ]
     },
@@ -10441,17 +10474,21 @@
       "fixed_version": "6.14.1",
       "app": "nodejs-goof",
       "cvss": 3.7,
-      "epss": 0.00466,
+      "epss": 0.00599,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 10,
       "priority_label": "low",
       "summary": {
-        "en": "Improper Input Validation vulnerability in qs (parse modules) allows HTTP DoS.\n\nThis issue affects qs: < 6.14.1.\n\n\nSummary\n\n\n\n\n\nThe arrayLimit\u00a0option in qs did not enforce limits for bracket notation (a[]=1&a[]=2), only for indexed notation (a[0]=1). This is a consistency bug; arrayLimit\u00a0should apply uniformly across all array notations.\n\n\n\nNote:\u00a0The default parameterLimit\u00a0of 1000 effectively mitigates the DoS scenario originally described. With default options, bracket notation cannot produce arrays larger than parameterLimit\u00a0regardless of arrayLimit, because each a[]=valueconsumes one parameter slot. The severity has been reduced accordingly.\n\nDetails\n\n\n\n\n\nThe arrayLimit\u00a0option only checked limits for indexed notation (a[0]=1&a[1]=2) but did not enforce it for bracket notation (a[]=1&a[]=2).\n\n\n\nVulnerable code\u00a0(lib/parse.js:159-162):\n\n\n\nif (root === '[]' && options.parseArrays) {\n    obj = utils.combine([], leaf);  // No arrayLimit check\n}\n\n\n\n\n\n\n\nWorking code\u00a0(lib/parse.js:175):\n\n\n\nelse if (index <= options.arrayLimit) {  // Limit checked here\n    obj = [];\n    obj[index] = leaf;\n}\n\n\n\n\n\n\n\nThe bracket notation handler at line 159 uses utils.combine([], leaf)\u00a0without validating against options.arrayLimit, while indexed notation at line 175 checks index <= options.arrayLimit\u00a0before creating arrays.\n\n\n\n\n\nPoC\n\n\n\n\n\nconst qs = require('qs');\nconst result = qs.parse('a[]=1&a[]=2&a[]=3&a[]=4&a[]=5&a[]=6', { arrayLimit: 5 });\nconsole.log(result.a.length);  // Output: 6 (should be max 5)\n\n\n\n\n\n\n\nNote on parameterLimit interaction:\u00a0The original advisory's \"DoS demonstration\" claimed a length of 10,000, but parameterLimit\u00a0(default: 1000) caps parsing to 1,000 parameters. With default options, the actual output is 1,000, not 10,000.\n\nImpact\n\n\n\nConsistency bug in arrayLimit\u00a0enforcement. With default parameterLimit, the practical DoS risk is negligible since parameterLimit\u00a0already caps the total number of parsed parameters (and thus array elements from bracket notation). The risk increases only when parameterLimit\u00a0is explicitly set to a very high value.",
+        "en": "Improper Input Validation vulnerability in qs (parse modules) allows HTTP DoS.\n\nThis issue affects qs: < 6.10.8, >= 6.11.0 < 6.11.5, >= 6.12.0 < 6.12.7, >= 6.13.0 < 6.13.5, and >= 6.14.0 < 6.14.1.\n\n\nSummary\n\n\n\n\n\nThe arrayLimit\u00a0option in qs did not enforce limits for bracket notation (a[]=1&a[]=2), only for indexed notation (a[0]=1). This is a consistency bug; arrayLimit\u00a0should apply uniformly across all array notations.\n\n\n\nNote:\u00a0The default parameterLimit\u00a0of 1000 effectively mitigates the DoS scenario originally described. With default options, bracket notation cannot produce arrays larger than parameterLimit\u00a0regardless of arrayLimit, because each a[]=valueconsumes one parameter slot. The severity has been reduced accordingly.\n\nDetails\n\n\n\n\n\nThe arrayLimit\u00a0option only checked limits for indexed notation (a[0]=1&a[1]=2) but did not enforce it for bracket notation (a[]=1&a[]=2).\n\n\n\nVulnerable code\u00a0(lib/parse.js:159-162):\n\n\n\nif (root === '[]' && options.parseArrays) {\n    obj = utils.combine([], leaf);  // No arrayLimit check\n}\n\n\n\n\n\n\n\nWorking code\u00a0(lib/parse.js:175):\n\n\n\nelse if (index <= options.arrayLimit) {  // Limit checked here\n    obj = [];\n    obj[index] = leaf;\n}\n\n\n\n\n\n\n\nThe bracket notation handler at line 159 uses utils.combine([], leaf)\u00a0without validating against options.arrayLimit, while indexed notation at line 175 checks index <= options.arrayLimit\u00a0before creating arrays.\n\n\n\n\n\nPoC\n\n\n\n\n\nconst qs = require('qs');\nconst result = qs.parse('a[]=1&a[]=2&a[]=3&a[]=4&a[]=5&a[]=6', { arrayLimit: 5 });\nconsole.log(result.a.length);  // Output: 6 (should be max 5)\n\n\n\n\n\n\n\nNote on parameterLimit interaction:\u00a0The original advisory's \"DoS demonstration\" claimed a length of 10,000, but parameterLimit\u00a0(default: 1000) caps parsing to 1,000 parameters. With default options, the actual output is 1,000, not 10,000.\n\nAffected versions\n\nThe fix (3086902) was released as v6.14.1, and backported to v6.13.5, v6.12.7, v6.11.5, and v6.10.8.\n\n\n\n`<6.10.8 || >=6.11.0 <6.11.5 || >=6.12.0 <6.12.7 || >=6.13.0 <6.13.5 || >=6.14.0 <6.14.1`, fixed in v6.10.8, v6.11.5, v6.12.7, v6.13.5, and v6.14.1. Release lines before 6.10 (including 6.0 through 6.9) have no fixed release, so users on them should upgrade to v6.10.8 or later.\n\n\n\nv6.14.1 and later are not affected.\n\nImpact\n\n\n\nConsistency bug in arrayLimit\u00a0enforcement. With default parameterLimit, the practical DoS risk is negligible since parameterLimit\u00a0already caps the total number of parsed parameters (and thus array elements from bracket notation). The risk increases only when parameterLimit\u00a0is explicitly set to a very high value.",
         "es": "Vulnerabilidad de validaci\u00f3n de entrada incorrecta en qs (m\u00f3dulos de an\u00e1lisis) permite DoS HTTP. Este problema afecta a qs: < 6.14.1.\n\nResumen\nLa opci\u00f3n arrayLimit en qs no aplica l\u00edmites para la notaci\u00f3n de corchetes (a[]=1&a[]=2), permitiendo a los atacantes causar denegaci\u00f3n de servicio mediante el agotamiento de la memoria. Las aplicaciones que utilizan arrayLimit para la protecci\u00f3n contra DoS son vulnerables.\n\nDetalles\nLa opci\u00f3n arrayLimit solo verifica los l\u00edmites para la notaci\u00f3n indexada (a[0]=1&a[1]=2) pero la omite completamente para la notaci\u00f3n de corchetes (a[]=1&a[]=2).\n\nC\u00f3digo vulnerable (lib/parse.js:159-162):\n\nif (root === '[]' && options.parseArrays) {\n    obj = utils.combine([], leaf);  // Sin verificaci\u00f3n de arrayLimit\n}\n\nC\u00f3digo funcional (lib/parse.js:175):\n\nelse if (index <= options.arrayLimit) {  // L\u00edmite verificado aqu\u00ed\n    obj = [];\n    obj[index] = leaf;\n}\n\nEl manejador de notaci\u00f3n de corchetes en la l\u00ednea 159 utiliza utils.combine([], leaf) sin validar contra options.arrayLimit, mientras que la notaci\u00f3n indexada en la l\u00ednea 175 verifica index <= options.arrayLimit antes de crear arreglos.\n\nPoC\nPrueba 1 - Omisi\u00f3n b\u00e1sica:\n\nnpm install qs\n\nconst qs = require('qs');\nconst result = qs.parse('a[]=1&a[]=2&a[]=3&a[]=4&a[]=5&a[]=6', { arrayLimit: 5 });\nconsole.log(result.a.length);  // Salida: 6 (deber\u00eda ser m\u00e1ximo 5)\n\nPrueba 2 - Demostraci\u00f3n de DoS:\n\nconst qs = require('qs');\nconst attack = 'a[]=' + Array(10000).fill('x').join('&a[]=');\nconst result = qs.parse(attack, { arrayLimit: 100 });\nconsole.log(result.a.length);  // Salida: 10000 (deber\u00eda ser m\u00e1ximo 100)\n\nConfiguraci\u00f3n:\n\n  *  arrayLimit: 5 (prueba 1) o arrayLimit: 100 (prueba 2)\n  *  Usar notaci\u00f3n de corchetes: a[]=value (no indexada a[0]=value)\n\nImpacto\nDenegaci\u00f3n de servicio mediante agotamiento de memoria. Afecta a las aplicaciones que utilizan qs.parse() con entrada controlada por el usuario y arrayLimit para protecci\u00f3n.\n\nEscenario de ataque:\n\n  *  El atacante env\u00eda una solicitud HTTP: GET /api/search?filters[]=x&filters[]=x&...&filters[]=x (m\u00e1s de 100,000 veces)\n  *  La aplicaci\u00f3n analiza con qs.parse(query, { arrayLimit: 100 })\n  *  qs ignora el l\u00edmite, analiza los 100,000 elementos en un arreglo\n  *  Memoria del servidor agotada ? la aplicaci\u00f3n falla o deja de responder\n  *  Servicio no disponible para todos los usuarios\nImpacto en el mundo real:\n\n  *  Una \u00fanica solicitud maliciosa puede colapsar el servidor\n  *  No se requiere autenticaci\u00f3n\n  *  F\u00e1cil de automatizar y escalar\n  *  Afecta a cualquier endpoint que analice cadenas de consulta con notaci\u00f3n de corchetes"
       },
       "references": [
         "https://github.com/ljharb/qs/commit/3086902ecf7f088d0d1803887643ac6c03d415b9",
+        "https://github.com/ljharb/qs/commit/62500c775e591730288dfa760a3ff3bdf0c66b0a",
+        "https://github.com/ljharb/qs/commit/84da91eba01e9593b7a798dca767f53c3d818e75",
+        "https://github.com/ljharb/qs/commit/a893e13a4574e6bf50a40bf9c3cb493781f528fd",
+        "https://github.com/ljharb/qs/commit/ce821688cc111c0b0064184f0d54bb6017532b98",
         "https://github.com/ljharb/qs/security/advisories/GHSA-6rw7-vpxm-498p"
       ]
     },
@@ -10563,7 +10600,7 @@
       "fixed_version": "7.8.0",
       "app": "nodejs-goof",
       "cvss": 7.4,
-      "epss": 0.00239,
+      "epss": 0.00242,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 19,
@@ -10584,15 +10621,29 @@
       "fixed_version": "6.16.0",
       "app": "nodejs-goof",
       "cvss": 5.3,
-      "epss": 0.00396,
+      "epss": 0.00686,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 14,
       "priority_label": "low",
       "summary": {
-        "en": "### Summary\n\n\n\n`qs.stringify` throws a `TypeError` when it serializes an object whose own `constructor` property has a truthy, non-callable `isBuffer` member. `utils.isBuffer` duck-types buffers by calling `obj.constructor.isBuffer(obj)` after checking only that the property is truthy, so a value such as `{ constructor: { isBuffer: \"x\" } }` makes the call throw `TypeError: obj.constructor.isBuffer is not a function`.\n\n\n\n### Details\n\n\n\n`lib/stringify.js:127` calls `utils.isBuffer` on every non-primitive value it serializes. `utils.isBuffer` (`lib/utils.js:332`) reads `obj.constructor.isBuffer` and invokes it without verifying that it is a function. `constructor` and `isBuffer` are ordinary property names, so any object carrying them as own properties reaches the unchecked call.\n\n\n\nSuch an object can be built from untrusted input. `qs.parse(\"x[constructor][isBuffer]=y\", { plainObjects: true })` or `{ allowPrototypes: true }` keeps the `constructor` key as an own property (the default parse options drop it), and `JSON.parse(\"{\\\"a\\\":{\\\"constructor\\\":{\\\"isBuffer\\\":\\\"x\\\"}}}\")` produces the same shape with no qs option involved. Express 4 with its default `query parser` setting and body-parser with `extended: true` both call `qs.parse` with `allowPrototypes: true`, so on those stacks `req.query` and `req.body` can carry the shape directly.\n\n\n\n#### PoC\n\n\n\n```js\n\n\n\nvar qs = require(\"qs\");\n\n\n\nqs.stringify(qs.parse(\"x[constructor][isBuffer]=y\", { plainObjects: true }));\n\n\n\nqs.stringify(JSON.parse(\"{\\\"a\\\":{\\\"constructor\\\":{\\\"isBuffer\\\":\\\"x\\\"}}}\"));\n\n\n\n// TypeError: obj.constructor.isBuffer is not a function\n\n\n\n//     at Object.isBuffer (lib/utils.js:332:78)\n\n\n\n//     at stringify (lib/stringify.js:127:45)\n\n\n\n```\n\n\n\n#### Fix\n\n\n\n`lib/utils.js`, applied in e83d321 on `main` and released as v6.16.0:\n\n\n\n```diff\n\n\n\n- return !!(obj.constructor && obj.constructor.isBuffer && obj.constructor.isBuffer(obj));\n\n\n\n+ return !!(obj.constructor && typeof obj.constructor.isBuffer === \"function\" && obj.constructor.isBuffer(obj));\n\n\n\n```\n\n\n\nReal `Buffer`, `safer-buffer`, and browserify `buffer` polyfill instances serialize exactly as before; only the throw is removed.\n\n\n\n### Affected versions\n\n\n\n`>=2.2.5 <6.16.0`, fixed in v6.16.0.\n\n\n\nThe unguarded duck-type was introduced in 3768a75 and first shipped in v2.2.5 (September 2014). v2.2.4 and earlier used `Buffer.isBuffer` and are not affected. Every release from v2.2.5 through v6.15.3 contains the unguarded call.\n\n\n\n### Impact\n\n\n\nAn unauthenticated request can make any code path that re-serializes attacker-influenced data with `qs.stringify` (for example, rebuilding a query string from `req.query` for a redirect or an upstream request, or serializing a parsed JSON body) throw synchronously. In a typical Node.js HTTP framework the throw is caught by the framework error boundary and the affected request returns a 500; the process survives and other requests are unaffected. Where the call runs outside an error boundary, such as an `async` Express 4 handler (where the throw becomes an unhandled promise rejection) or a background job, the process exits, so the impact in that case depends on the application error handling rather than on qs."
+        "en": "### Summary\n\n\n\n`qs.stringify` throws a `TypeError` when it serializes an object whose own `constructor` property has a truthy, non-callable `isBuffer` member. `utils.isBuffer` duck-types buffers by calling `obj.constructor.isBuffer(obj)` after checking only that the property is truthy, so a value such as `{ constructor: { isBuffer: \"x\" } }` makes the call throw `TypeError: obj.constructor.isBuffer is not a function`.\n\n\n\n### Details\n\n\n\n`lib/stringify.js:127` calls `utils.isBuffer` on every non-primitive value it serializes. `utils.isBuffer` (`lib/utils.js:332`) reads `obj.constructor.isBuffer` and invokes it without verifying that it is a function. `constructor` and `isBuffer` are ordinary property names, so any object carrying them as own properties reaches the unchecked call.\n\n\n\nSuch an object can be built from untrusted input. `qs.parse(\"x[constructor][isBuffer]=y\", { plainObjects: true })` or `{ allowPrototypes: true }` keeps the `constructor` key as an own property (the default parse options drop it), and `JSON.parse(\"{\\\"a\\\":{\\\"constructor\\\":{\\\"isBuffer\\\":\\\"x\\\"}}}\")` produces the same shape with no qs option involved. Express 4 with its default `query parser` setting and body-parser with `extended: true` both call `qs.parse` with `allowPrototypes: true`, so on those stacks `req.query` and `req.body` can carry the shape directly.\n\n\n\n#### PoC\n\n\n\n```js\n\n\n\nvar qs = require(\"qs\");\n\n\n\nqs.stringify(qs.parse(\"x[constructor][isBuffer]=y\", { plainObjects: true }));\n\n\n\nqs.stringify(JSON.parse(\"{\\\"a\\\":{\\\"constructor\\\":{\\\"isBuffer\\\":\\\"x\\\"}}}\"));\n\n\n\n// TypeError: obj.constructor.isBuffer is not a function\n\n\n\n//     at Object.isBuffer (lib/utils.js:332:78)\n\n\n\n//     at stringify (lib/stringify.js:127:45)\n\n\n\n```\n\n\n\n#### Fix\n\n\n\n`lib/utils.js`, applied in e83d321 on `main` and released as v6.16.0, and backported to v6.15.5, v6.14.4, v6.13.5, v6.12.7, v6.11.5, v6.10.8, v6.9.10, v6.8.6, v6.7.6, v6.6.4, v6.5.6, v6.4.4, v6.3.6, and v6.2.7:\n\n\n\n```diff\n\n\n\n- return !!(obj.constructor && obj.constructor.isBuffer && obj.constructor.isBuffer(obj));\n\n\n\n+ return !!(obj.constructor && typeof obj.constructor.isBuffer === \"function\" && obj.constructor.isBuffer(obj));\n\n\n\n```\n\n\n\nReal `Buffer`, `safer-buffer`, and browserify `buffer` polyfill instances serialize exactly as before; only the throw is removed.\n\n\n\n### Affected versions\n\n\n\n`>=2.2.5 <6.2.7 || >=6.3.0 <6.3.6 || >=6.4.0 <6.4.4 || >=6.5.0 <6.5.6 || >=6.6.0 <6.6.4 || >=6.7.0 <6.7.6 || >=6.8.0 <6.8.6 || >=6.9.0 <6.9.10 || >=6.10.0 <6.10.8 || >=6.11.0 <6.11.5 || >=6.12.0 <6.12.7 || >=6.13.0 <6.13.5 || >=6.14.0 <6.14.4 || >=6.15.0 <6.15.5`, fixed in v6.2.7, v6.3.6, v6.4.4, v6.5.6, v6.6.4, v6.7.6, v6.8.6, v6.9.10, v6.10.8, v6.11.5, v6.12.7, v6.13.5, v6.14.4, and v6.15.5. Release lines before 6.2 (including the 6.0 and 6.1 lines) have no fixed release.\n\n\n\nv6.16.0 and later are not affected.\n\n\n\nThe unguarded duck-type was introduced in 3768a75 and first shipped in v2.2.5 (September 2014). v2.2.4 and earlier used `Buffer.isBuffer` and are not affected. Every release from v2.2.5 through v6.15.4 contains the unguarded call, except the fixed releases listed above.\n\n\n\n### Impact\n\n\n\nAn unauthenticated request can make any code path that re-serializes attacker-influenced data with `qs.stringify` (for example, rebuilding a query string from `req.query` for a redirect or an upstream request, or serializing a parsed JSON body) throw synchronously. In a typical Node.js HTTP framework the throw is caught by the framework error boundary and the affected request returns a 500; the process survives and other requests are unaffected. Where the call runs outside an error boundary, such as an `async` Express 4 handler (where the throw becomes an unhandled promise rejection) or a background job, the process exits, so the impact in that case depends on the application error handling rather than on qs."
       },
       "references": [
+        "https://github.com/ljharb/qs/commit/11859509fa5bc88bc9211f56b457910b86f2f728",
+        "https://github.com/ljharb/qs/commit/13a4e92c6c39fb25688c3f9fab9455efc1ce4749",
+        "https://github.com/ljharb/qs/commit/2d57faaa95e01690d134aad9838e787fbe90725b",
+        "https://github.com/ljharb/qs/commit/3220f034a9132078986a10eace1be05ba202d5df",
+        "https://github.com/ljharb/qs/commit/3de8b576864200ec7a6b5dd3f94d15ad04694251",
+        "https://github.com/ljharb/qs/commit/41042b86c89452d018962a8b4cfc15884de35d33",
+        "https://github.com/ljharb/qs/commit/46a6ec467eab137f117a5290f19b956fd157d88f",
+        "https://github.com/ljharb/qs/commit/5b7bdf7f16180377c0576d0d265592315a5b992c",
+        "https://github.com/ljharb/qs/commit/6976873c63418115bbdedabbd52518509248e6d0",
+        "https://github.com/ljharb/qs/commit/89accbb6dbf7c8ae67a938590f79c6eac1196845",
+        "https://github.com/ljharb/qs/commit/90a905c808da396586101e088089e6e5340ea9ff",
+        "https://github.com/ljharb/qs/commit/b160312399c2acec310ee05070f2e8247b3f309f",
+        "https://github.com/ljharb/qs/commit/e042b0e718b43312b1653cefc7eabf9fa420f5ad",
+        "https://github.com/ljharb/qs/commit/e65929f5b4360627be7ce9438dcf087a49e41ea4",
         "https://github.com/ljharb/qs/commit/e83d321ffafb38cf210683ac31714fce6ce1c6c6",
         "https://github.com/ljharb/qs/security/advisories/GHSA-4mjr-xmp4-gh2g"
       ]
@@ -10606,15 +10657,29 @@
       "fixed_version": "6.16.0",
       "app": "nodejs-goof",
       "cvss": 5.3,
-      "epss": 0.00396,
+      "epss": 0.00686,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 14,
       "priority_label": "low",
       "summary": {
-        "en": "### Summary\n\n\n\n`qs.stringify` throws a `TypeError` when it serializes an object whose own `constructor` property has a truthy, non-callable `isBuffer` member. `utils.isBuffer` duck-types buffers by calling `obj.constructor.isBuffer(obj)` after checking only that the property is truthy, so a value such as `{ constructor: { isBuffer: \"x\" } }` makes the call throw `TypeError: obj.constructor.isBuffer is not a function`.\n\n\n\n### Details\n\n\n\n`lib/stringify.js:127` calls `utils.isBuffer` on every non-primitive value it serializes. `utils.isBuffer` (`lib/utils.js:332`) reads `obj.constructor.isBuffer` and invokes it without verifying that it is a function. `constructor` and `isBuffer` are ordinary property names, so any object carrying them as own properties reaches the unchecked call.\n\n\n\nSuch an object can be built from untrusted input. `qs.parse(\"x[constructor][isBuffer]=y\", { plainObjects: true })` or `{ allowPrototypes: true }` keeps the `constructor` key as an own property (the default parse options drop it), and `JSON.parse(\"{\\\"a\\\":{\\\"constructor\\\":{\\\"isBuffer\\\":\\\"x\\\"}}}\")` produces the same shape with no qs option involved. Express 4 with its default `query parser` setting and body-parser with `extended: true` both call `qs.parse` with `allowPrototypes: true`, so on those stacks `req.query` and `req.body` can carry the shape directly.\n\n\n\n#### PoC\n\n\n\n```js\n\n\n\nvar qs = require(\"qs\");\n\n\n\nqs.stringify(qs.parse(\"x[constructor][isBuffer]=y\", { plainObjects: true }));\n\n\n\nqs.stringify(JSON.parse(\"{\\\"a\\\":{\\\"constructor\\\":{\\\"isBuffer\\\":\\\"x\\\"}}}\"));\n\n\n\n// TypeError: obj.constructor.isBuffer is not a function\n\n\n\n//     at Object.isBuffer (lib/utils.js:332:78)\n\n\n\n//     at stringify (lib/stringify.js:127:45)\n\n\n\n```\n\n\n\n#### Fix\n\n\n\n`lib/utils.js`, applied in e83d321 on `main` and released as v6.16.0:\n\n\n\n```diff\n\n\n\n- return !!(obj.constructor && obj.constructor.isBuffer && obj.constructor.isBuffer(obj));\n\n\n\n+ return !!(obj.constructor && typeof obj.constructor.isBuffer === \"function\" && obj.constructor.isBuffer(obj));\n\n\n\n```\n\n\n\nReal `Buffer`, `safer-buffer`, and browserify `buffer` polyfill instances serialize exactly as before; only the throw is removed.\n\n\n\n### Affected versions\n\n\n\n`>=2.2.5 <6.16.0`, fixed in v6.16.0.\n\n\n\nThe unguarded duck-type was introduced in 3768a75 and first shipped in v2.2.5 (September 2014). v2.2.4 and earlier used `Buffer.isBuffer` and are not affected. Every release from v2.2.5 through v6.15.3 contains the unguarded call.\n\n\n\n### Impact\n\n\n\nAn unauthenticated request can make any code path that re-serializes attacker-influenced data with `qs.stringify` (for example, rebuilding a query string from `req.query` for a redirect or an upstream request, or serializing a parsed JSON body) throw synchronously. In a typical Node.js HTTP framework the throw is caught by the framework error boundary and the affected request returns a 500; the process survives and other requests are unaffected. Where the call runs outside an error boundary, such as an `async` Express 4 handler (where the throw becomes an unhandled promise rejection) or a background job, the process exits, so the impact in that case depends on the application error handling rather than on qs."
+        "en": "### Summary\n\n\n\n`qs.stringify` throws a `TypeError` when it serializes an object whose own `constructor` property has a truthy, non-callable `isBuffer` member. `utils.isBuffer` duck-types buffers by calling `obj.constructor.isBuffer(obj)` after checking only that the property is truthy, so a value such as `{ constructor: { isBuffer: \"x\" } }` makes the call throw `TypeError: obj.constructor.isBuffer is not a function`.\n\n\n\n### Details\n\n\n\n`lib/stringify.js:127` calls `utils.isBuffer` on every non-primitive value it serializes. `utils.isBuffer` (`lib/utils.js:332`) reads `obj.constructor.isBuffer` and invokes it without verifying that it is a function. `constructor` and `isBuffer` are ordinary property names, so any object carrying them as own properties reaches the unchecked call.\n\n\n\nSuch an object can be built from untrusted input. `qs.parse(\"x[constructor][isBuffer]=y\", { plainObjects: true })` or `{ allowPrototypes: true }` keeps the `constructor` key as an own property (the default parse options drop it), and `JSON.parse(\"{\\\"a\\\":{\\\"constructor\\\":{\\\"isBuffer\\\":\\\"x\\\"}}}\")` produces the same shape with no qs option involved. Express 4 with its default `query parser` setting and body-parser with `extended: true` both call `qs.parse` with `allowPrototypes: true`, so on those stacks `req.query` and `req.body` can carry the shape directly.\n\n\n\n#### PoC\n\n\n\n```js\n\n\n\nvar qs = require(\"qs\");\n\n\n\nqs.stringify(qs.parse(\"x[constructor][isBuffer]=y\", { plainObjects: true }));\n\n\n\nqs.stringify(JSON.parse(\"{\\\"a\\\":{\\\"constructor\\\":{\\\"isBuffer\\\":\\\"x\\\"}}}\"));\n\n\n\n// TypeError: obj.constructor.isBuffer is not a function\n\n\n\n//     at Object.isBuffer (lib/utils.js:332:78)\n\n\n\n//     at stringify (lib/stringify.js:127:45)\n\n\n\n```\n\n\n\n#### Fix\n\n\n\n`lib/utils.js`, applied in e83d321 on `main` and released as v6.16.0, and backported to v6.15.5, v6.14.4, v6.13.5, v6.12.7, v6.11.5, v6.10.8, v6.9.10, v6.8.6, v6.7.6, v6.6.4, v6.5.6, v6.4.4, v6.3.6, and v6.2.7:\n\n\n\n```diff\n\n\n\n- return !!(obj.constructor && obj.constructor.isBuffer && obj.constructor.isBuffer(obj));\n\n\n\n+ return !!(obj.constructor && typeof obj.constructor.isBuffer === \"function\" && obj.constructor.isBuffer(obj));\n\n\n\n```\n\n\n\nReal `Buffer`, `safer-buffer`, and browserify `buffer` polyfill instances serialize exactly as before; only the throw is removed.\n\n\n\n### Affected versions\n\n\n\n`>=2.2.5 <6.2.7 || >=6.3.0 <6.3.6 || >=6.4.0 <6.4.4 || >=6.5.0 <6.5.6 || >=6.6.0 <6.6.4 || >=6.7.0 <6.7.6 || >=6.8.0 <6.8.6 || >=6.9.0 <6.9.10 || >=6.10.0 <6.10.8 || >=6.11.0 <6.11.5 || >=6.12.0 <6.12.7 || >=6.13.0 <6.13.5 || >=6.14.0 <6.14.4 || >=6.15.0 <6.15.5`, fixed in v6.2.7, v6.3.6, v6.4.4, v6.5.6, v6.6.4, v6.7.6, v6.8.6, v6.9.10, v6.10.8, v6.11.5, v6.12.7, v6.13.5, v6.14.4, and v6.15.5. Release lines before 6.2 (including the 6.0 and 6.1 lines) have no fixed release.\n\n\n\nv6.16.0 and later are not affected.\n\n\n\nThe unguarded duck-type was introduced in 3768a75 and first shipped in v2.2.5 (September 2014). v2.2.4 and earlier used `Buffer.isBuffer` and are not affected. Every release from v2.2.5 through v6.15.4 contains the unguarded call, except the fixed releases listed above.\n\n\n\n### Impact\n\n\n\nAn unauthenticated request can make any code path that re-serializes attacker-influenced data with `qs.stringify` (for example, rebuilding a query string from `req.query` for a redirect or an upstream request, or serializing a parsed JSON body) throw synchronously. In a typical Node.js HTTP framework the throw is caught by the framework error boundary and the affected request returns a 500; the process survives and other requests are unaffected. Where the call runs outside an error boundary, such as an `async` Express 4 handler (where the throw becomes an unhandled promise rejection) or a background job, the process exits, so the impact in that case depends on the application error handling rather than on qs."
       },
       "references": [
+        "https://github.com/ljharb/qs/commit/11859509fa5bc88bc9211f56b457910b86f2f728",
+        "https://github.com/ljharb/qs/commit/13a4e92c6c39fb25688c3f9fab9455efc1ce4749",
+        "https://github.com/ljharb/qs/commit/2d57faaa95e01690d134aad9838e787fbe90725b",
+        "https://github.com/ljharb/qs/commit/3220f034a9132078986a10eace1be05ba202d5df",
+        "https://github.com/ljharb/qs/commit/3de8b576864200ec7a6b5dd3f94d15ad04694251",
+        "https://github.com/ljharb/qs/commit/41042b86c89452d018962a8b4cfc15884de35d33",
+        "https://github.com/ljharb/qs/commit/46a6ec467eab137f117a5290f19b956fd157d88f",
+        "https://github.com/ljharb/qs/commit/5b7bdf7f16180377c0576d0d265592315a5b992c",
+        "https://github.com/ljharb/qs/commit/6976873c63418115bbdedabbd52518509248e6d0",
+        "https://github.com/ljharb/qs/commit/89accbb6dbf7c8ae67a938590f79c6eac1196845",
+        "https://github.com/ljharb/qs/commit/90a905c808da396586101e088089e6e5340ea9ff",
+        "https://github.com/ljharb/qs/commit/b160312399c2acec310ee05070f2e8247b3f309f",
+        "https://github.com/ljharb/qs/commit/e042b0e718b43312b1653cefc7eabf9fa420f5ad",
+        "https://github.com/ljharb/qs/commit/e65929f5b4360627be7ce9438dcf087a49e41ea4",
         "https://github.com/ljharb/qs/commit/e83d321ffafb38cf210683ac31714fce6ce1c6c6",
         "https://github.com/ljharb/qs/security/advisories/GHSA-4mjr-xmp4-gh2g"
       ]
@@ -10747,7 +10812,7 @@
       "fixed_version": "1.1.12",
       "app": "nodejs-goof",
       "cvss": 3.1,
-      "epss": 0.00764,
+      "epss": 0.00777,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 8,
@@ -11221,12 +11286,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-06",
-      "findings_total": 385,
-      "critical": 3,
-      "high": 3
-    },
-    {
       "date": "2026-11-07",
       "findings_total": 385,
       "critical": 3,
@@ -11397,6 +11456,12 @@
     {
       "date": "2026-12-09",
       "findings_total": 404,
+      "critical": 3,
+      "high": 3
+    },
+    {
+      "date": "2026-12-10",
+      "findings_total": 405,
       "critical": 3,
       "high": 3
     }

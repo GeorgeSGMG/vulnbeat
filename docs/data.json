@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:42:07.062102+00:00",
+  "generated_at": "2026-12-18T12:19:25.075999+00:00",
   "sources": {
     "kev": {
       "fetched": true,
@@ -7,11 +7,11 @@
     },
     "epss": {
       "fetched": true,
-      "entries": 342
+      "entries": 348
     },
     "nvd": {
       "fetched": true,
-      "entries": 343
+      "entries": 349
     }
   },
   "apps": [
@@ -936,7 +936,7 @@
       "package": "django",
       "ecosystem": "PyPI",
       "installed_version": "4.2",
-      "fixed_version": "3.2.25",
+      "fixed_version": "4.2.11",
       "app": "pygoat",
       "cvss": 5.3,
       "epss": 0.01854,
@@ -970,7 +970,7 @@
       "package": "django",
       "ecosystem": "PyPI",
       "installed_version": "4.2",
-      "fixed_version": "4.2.11",
+      "fixed_version": "3.2.25",
       "app": "pygoat",
       "cvss": 5.3,
       "epss": 0.01854,
@@ -1941,29 +1941,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112400:pillow:12.1.0",
-      "cve": "CVE-2026-112400",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00594,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 9.2.0 until 13.0.0, Pillow can retain a rejected GIF frame size after a decompression-bomb exception. In GifImageFile._seek, a crafted GIF can leave rejected dimensions stored after Image.DecompressionBombError; if an application catches that exception and continues processing the same image object, later seek or load operations allocate according to those dimensions and can exhaust memory, denying service. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/6faed707cfb760a4cbd726ddc8406f576cf35bf7",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-65qm-jvmh-6pqg"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-112402:pillow:12.1.0",
       "cve": "CVE-2026-112402",
       "package": "pillow",
@@ -2030,6 +2007,29 @@
         "https://github.com/python-pillow/Pillow/commit/e2ae7eacad6de68c37eb28b633a97bebacf2c5bf",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p4wg-p73j-c528"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-112400:pillow:12.1.0",
+      "cve": "CVE-2026-112400",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00594,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 9.2.0 until 13.0.0, Pillow can retain a rejected GIF frame size after a decompression-bomb exception. In GifImageFile._seek, a crafted GIF can leave rejected dimensions stored after Image.DecompressionBombError; if an application catches that exception and continues processing the same image object, later seek or load operations allocate according to those dimensions and can exhaust memory, denying service. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/6faed707cfb760a4cbd726ddc8406f576cf35bf7",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-65qm-jvmh-6pqg"
       ]
     },
     {
@@ -2975,30 +2975,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-1285:django:4.2",
-      "cve": "CVE-2026-1285",
-      "package": "django",
-      "ecosystem": "PyPI",
-      "installed_version": "4.2",
-      "fixed_version": "4.2.28",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.01112,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 20,
-      "priority_label": "medium",
-      "summary": {
-        "en": "An issue was discovered in 6.0 before 6.0.2, 5.2 before 5.2.11, and 4.2 before 4.2.28.\n`django.utils.text.Truncator.chars()` and `Truncator.words()` methods (with `html=True`) and the `truncatechars_html` and `truncatewords_html` template filters allow a remote attacker to cause a potential denial-of-service via crafted inputs containing a large number of unmatched HTML end tags.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Seokchan Yoon for reporting this issue.",
-        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.2, 5.2 anterior a 5.2.11 y 4.2 anterior a 4.2.28.\nLos m\u00e9todos 'django.utils.text.Truncator.chars()' y 'Truncator.words()' (con 'html=True') y los filtros de plantilla 'truncatechars_html' y 'truncatewords_html' permiten a un atacante remoto causar una potencial denegaci\u00f3n de servicio mediante entradas manipuladas que contienen un gran n\u00famero de etiquetas de cierre HTML no coincidentes.\nSeries de Django anteriores y sin soporte (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n pueden verse afectadas.\nDjango desea agradecer a Seokchan Yoon por informar de este problema."
-      },
-      "references": [
-        "https://docs.djangoproject.com/en/dev/releases/security/",
-        "https://groups.google.com/g/django-announce",
-        "https://www.djangoproject.com/weblog/2026/feb/03/security-releases/"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2025-14550:django:4.2",
       "cve": "CVE-2025-14550",
       "package": "django",
@@ -3015,6 +2991,30 @@
       "summary": {
         "en": "An issue was discovered in 6.0 before 6.0.2, 5.2 before 5.2.11, and 4.2 before 4.2.28.\n`ASGIRequest` allows a remote attacker to cause a potential denial-of-service via a crafted request with multiple duplicate headers.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Jiyong Yang for reporting this issue.",
         "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.2, 5.2 anterior a 5.2.11 y 4.2 anterior a 4.2.28.\n'ASGIRequest' permite a un atacante remoto causar una posible denegaci\u00f3n de servicio mediante una solicitud manipulada con m\u00faltiples encabezados duplicados.\nSeries de Django anteriores y no compatibles (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n podr\u00edan verse afectadas.\nDjango desea agradecer a Jiyong Yang por informar sobre este problema."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/feb/03/security-releases/"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-1285:django:4.2",
+      "cve": "CVE-2026-1285",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "4.2.28",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.01112,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 20,
+      "priority_label": "medium",
+      "summary": {
+        "en": "An issue was discovered in 6.0 before 6.0.2, 5.2 before 5.2.11, and 4.2 before 4.2.28.\n`django.utils.text.Truncator.chars()` and `Truncator.words()` methods (with `html=True`) and the `truncatechars_html` and `truncatewords_html` template filters allow a remote attacker to cause a potential denial-of-service via crafted inputs containing a large number of unmatched HTML end tags.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Seokchan Yoon for reporting this issue.",
+        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.2, 5.2 anterior a 5.2.11 y 4.2 anterior a 4.2.28.\nLos m\u00e9todos 'django.utils.text.Truncator.chars()' y 'Truncator.words()' (con 'html=True') y los filtros de plantilla 'truncatechars_html' y 'truncatewords_html' permiten a un atacante remoto causar una potencial denegaci\u00f3n de servicio mediante entradas manipuladas que contienen un gran n\u00famero de etiquetas de cierre HTML no coincidentes.\nSeries de Django anteriores y sin soporte (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n pueden verse afectadas.\nDjango desea agradecer a Seokchan Yoon por informar de este problema."
       },
       "references": [
         "https://docs.djangoproject.com/en/dev/releases/security/",
@@ -3342,31 +3342,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-59200:pillow:12.1.0",
-      "cve": "CVE-2026-59200",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "12.3.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00385,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 5.1.0 until 12.3.0, PdfParser.PdfStream.decode() in PIL/PdfParser.py calls zlib.decompress() with bufsize set to the PDF stream Length field without bounding the decompressed output size, allowing a crafted FlateDecode PDF stream to exhaust memory from a small file. This issue is fixed in version 12.3.0.",
-        "es": "Pillow es una biblioteca de im\u00e1genes de Python. Desde la versi\u00f3n 5.1.0 hasta la 12.3.0, PdfParser.PdfStream.decode() en PIL/PdfParser.py llama a zlib.decompress() con bufsize establecido al campo Length del flujo PDF sin limitar el tama\u00f1o de salida descomprimido, permitiendo que un flujo PDF FlateDecode manipulado agote la memoria desde un archivo peque\u00f1o. Este problema est\u00e1 solucionado en la versi\u00f3n 12.3.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/f7a31ea75e460e108c37126da1f47812f21f6b09",
-        "https://github.com/python-pillow/Pillow/pull/9718",
-        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jjj6-mw9f-p565"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
       "cve": "CVE-2026-59205",
       "package": "pillow",
@@ -3389,6 +3364,31 @@
         "https://github.com/python-pillow/Pillow/pull/9715",
         "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-59200:pillow:12.1.0",
+      "cve": "CVE-2026-59200",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "12.3.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00385,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 5.1.0 until 12.3.0, PdfParser.PdfStream.decode() in PIL/PdfParser.py calls zlib.decompress() with bufsize set to the PDF stream Length field without bounding the decompressed output size, allowing a crafted FlateDecode PDF stream to exhaust memory from a small file. This issue is fixed in version 12.3.0.",
+        "es": "Pillow es una biblioteca de im\u00e1genes de Python. Desde la versi\u00f3n 5.1.0 hasta la 12.3.0, PdfParser.PdfStream.decode() en PIL/PdfParser.py llama a zlib.decompress() con bufsize establecido al campo Length del flujo PDF sin limitar el tama\u00f1o de salida descomprimido, permitiendo que un flujo PDF FlateDecode manipulado agote la memoria desde un archivo peque\u00f1o. Este problema est\u00e1 solucionado en la versi\u00f3n 12.3.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/f7a31ea75e460e108c37126da1f47812f21f6b09",
+        "https://github.com/python-pillow/Pillow/pull/9718",
+        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jjj6-mw9f-p565"
       ]
     },
     {
@@ -3556,6 +3556,60 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-77050:django:4.2",
+      "cve": "CVE-2026-77050",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "5.2.18",
+      "app": "pygoat",
+      "cvss": 5.3,
+      "epss": 0.00483,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 14,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in Django 6.1 before 6.1.2, 6.0 before 6.0.9, and 5.2 before 5.2.18.\n`django.utils.translation.get_supported_language_variant()` is subject to\r\na potential denial-of-service attack when processing many distinct, very long\r\nlanguage codes, which are retained as keys in an in-memory cache and\r\nconsume process memory.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Gleb Lizunov for reporting this issue."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://github.com/django/django/commit/02a69e3791e3df23d45ea4ea7e7fc489f0eef2be",
+        "https://github.com/django/django/commit/3d32ee80ae52745d686bf94d3555000ddf073267",
+        "https://github.com/django/django/commit/7e878b0f8bd42260903e6a0d38996a93b0474a0b",
+        "https://github.com/django/django/commit/c88b304cc2d90fc37d3bd1f5f3829706fa6c13bc",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/oct/06/security-releases/"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-84429:django:4.2",
+      "cve": "CVE-2026-84429",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "5.2.18",
+      "app": "pygoat",
+      "cvss": 5.3,
+      "epss": 0.00483,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 14,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in Django 6.1 before 6.1.2, 6.0 before 6.0.9, and 5.2 before 5.2.18.\n`django.utils.http.parse_header_parameters()` was subject to a potential denial-of-service attack due to quadratic time complexity when parsing a value with many separators inside a quoted parameter. An unauthenticated request could reach this parsing through headers such as `Accept` or `Content-Type`, for instance via the content negotiation performed by `HttpRequest.accepts()`. The per-call length limit does not bound the combined size of repeated headers.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Jisung Chae for reporting this issue."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://github.com/django/django/commit/3d8f121695c21234aff3071de0d38b6bd38c3f52",
+        "https://github.com/django/django/commit/6ecd66e09a383be004a78a3a738ea9727ff07b0e",
+        "https://github.com/django/django/commit/7ff7fcc0508864a4bc39693128ace38b1e95a890",
+        "https://github.com/django/django/commit/de56deeabd4c48dfb5193f0001469d80102fb367",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/oct/06/security-releases/"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2025-50181:urllib3:1.26.9",
       "cve": "CVE-2025-50181",
       "package": "urllib3",
@@ -3648,6 +3702,33 @@
         "https://github.com/jpadilla/pyjwt/commit/8b4e233a22206b34ec1186e912e75c0b2396ac07",
         "https://github.com/jpadilla/pyjwt/releases/tag/2.14.0",
         "https://github.com/jpadilla/pyjwt/security/advisories/GHSA-ffc3-869f-jxw9"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-114582:django:4.2",
+      "cve": "CVE-2026-114582",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "5.2.19",
+      "app": "pygoat",
+      "cvss": 5.3,
+      "epss": 0.00414,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 14,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in Django 6.1 before 6.1.3, 6.0 before 6.0.10, and 5.2 before 5.2.19.\n`django.contrib.gis.gdal.SpatialReference` (and related `transform()` methods and `srs`/`srid` setters) do not restrict GDAL\u2019s file and network access when parsing string input, which allows attackers to trigger server-side requests or local file reads via crafted spatial reference strings.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Adraca for reporting this issue."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://github.com/django/django/commit/1c980729e53ef119d43a01d32ead30116c46cd36",
+        "https://github.com/django/django/commit/3a2ec4378b53c7b8ff5283ad7eba624ffa6f2b2f",
+        "https://github.com/django/django/commit/8bda4d0db15f28828d8db000287562efae5ce063",
+        "https://github.com/django/django/commit/a658355eb51feccbe90b5ca2e3b7f3543cd99e01",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/nov/03/security-releases/"
       ]
     },
     {
@@ -4065,6 +4146,33 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-87890:django:4.2",
+      "cve": "CVE-2026-87890",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "5.2.18",
+      "app": "pygoat",
+      "cvss": 5.3,
+      "epss": 0.00275,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 13,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in Django 6.1 before 6.1.2, 6.0 before 6.0.9, and 5.2 before 5.2.18.\nAn incomplete fix for CVE-2026-15307 in Django spatial lookups allows an attacker who can supply `bytes` values to cause the Django process to make network requests via a crafted VRT document referencing an external raster source.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank sicksec for reporting this issue."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://github.com/django/django/commit/4e77ef1e69c94780006b82795aa7db101996c3af",
+        "https://github.com/django/django/commit/a2347fe8234a1831d56c875acc0ea51e0742957c",
+        "https://github.com/django/django/commit/dd0558d1617619e0d66163675ef02135d0f54e5f",
+        "https://github.com/django/django/commit/ebcb13b327301f28cbc6cd5e4988a719f00575aa",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/oct/06/security-releases/"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2023-23934:werkzeug:2.1.2",
       "cve": "CVE-2023-23934",
       "package": "werkzeug",
@@ -4256,6 +4364,33 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-113593:django:4.2",
+      "cve": "CVE-2026-113593",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "5.2.19",
+      "app": "pygoat",
+      "cvss": 3.1,
+      "epss": 0.00441,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 8,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in Django 6.1 before 6.1.3, 6.0 before 6.0.10, and 5.2 before 5.2.19.\nThe `django.middleware.cache.UpdateCacheMiddleware` and the `django.views.decorators.cache.cache_page()` decorator generate identical cache keys for requests that omit a header listed in the response\u2019s `Vary` header and requests that include that header with an empty value, potentially allowing remote attackers to access private data cached for another request.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Andrew Gonzalez for reporting this issue."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://github.com/django/django/commit/2006a2b068766bf332f1afcc32b7614d8e5759a2",
+        "https://github.com/django/django/commit/55e2e009b4f3996e5c55af7b22a8c41eb826e892",
+        "https://github.com/django/django/commit/9007fecd3633cfd90b093ebe106af564347c8aee",
+        "https://github.com/django/django/commit/c0b7e5e4e4546e8ddc58262f1945938bb9d9ac2d",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/nov/03/security-releases/"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-25674:django:4.2",
       "cve": "CVE-2026-25674",
       "package": "django",
@@ -4325,6 +4460,33 @@
         "https://github.com/jpadilla/pyjwt/commit/0a795b8e1f6ef08f634aa7086fc41cc6d5ce3e56",
         "https://github.com/jpadilla/pyjwt/releases/tag/2.14.0",
         "https://github.com/jpadilla/pyjwt/security/advisories/GHSA-9v7f-9g4p-ffgj"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-87975:django:4.2",
+      "cve": "CVE-2026-87975",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "5.2.18",
+      "app": "pygoat",
+      "cvss": 4.3,
+      "epss": 0.00228,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 11,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in Django 6.1 before 6.1.2, 6.0 before 6.0.9, and 5.2 before 5.2.18.\n`django.forms.models.BaseModelFormSet.save_existing_objects()` used the presence of a primary key on a submitted form's instance as evidence that the instance belonged to the formset's limiting queryset. An object outside that queryset is represented by a newly constructed instance whose primary key can still be populated from submitted data when the model's primary key is a field accepted by the form, such as a `OneToOneField` or parent link used as the primary key of an inline formset's model, or a natural or UUID primary key included in the form's fields. This allows an authenticated user permitted to submit such a formset to delete rows outside the limiting queryset, without any permission on the targeted object, via forged management-form data marking an out-of-queryset object for deletion. Models using the default AutoField primary key are not affected.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Seonggwon Yoon for reporting this issue."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://github.com/django/django/commit/83cbd21be57483e6b3eb6e4688a561c841aff75e",
+        "https://github.com/django/django/commit/b83ab92bc5474558b083a840ea4628b3261b2cfe",
+        "https://github.com/django/django/commit/cce6c57ed30ea83725f9d6abb2fe5ee932bab107",
+        "https://github.com/django/django/commit/ff27883ca055aa9ab23015b50674a5b10dfe5a41",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/oct/06/security-releases/"
       ]
     },
     {
@@ -6313,54 +6475,6 @@
       ]
     },
     {
-      "id": "nodejs-goof:CVE-2020-7788:ini:1.1.0",
-      "cve": "CVE-2020-7788",
-      "package": "ini",
-      "ecosystem": "npm",
-      "installed_version": "1.1.0",
-      "fixed_version": "1.3.6",
-      "app": "nodejs-goof",
-      "cvss": 7.3,
-      "epss": 0.03655,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 21,
-      "priority_label": "medium",
-      "summary": {
-        "en": "This affects the package ini before 1.3.6. If an attacker submits a malicious INI file to an application that parses it with ini.parse, they will pollute the prototype on the application. This can be exploited further depending on the context.",
-        "es": "Esto afecta al paquete ini versiones anteriores a 1.3.6.&#xa0;Si un atacante env\u00eda un archivo INI malicioso a una aplicaci\u00f3n que lo analiza con ini.parse, contaminar\u00e1 el prototipo de la aplicaci\u00f3n.&#xa0;Esto puede ser explotado a\u00fan m\u00e1s dependiendo del contexto"
-      },
-      "references": [
-        "https://github.com/npm/ini/commit/56d2805e07ccd94e2ba0984ac9240ff02d44b6f1",
-        "https://lists.debian.org/debian-lts-announce/2020/12/msg00032.html",
-        "https://snyk.io/vuln/SNYK-JS-INI-1048974"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2020-7788:ini:1.3.5",
-      "cve": "CVE-2020-7788",
-      "package": "ini",
-      "ecosystem": "npm",
-      "installed_version": "1.3.5",
-      "fixed_version": "1.3.6",
-      "app": "nodejs-goof",
-      "cvss": 7.3,
-      "epss": 0.03655,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 21,
-      "priority_label": "medium",
-      "summary": {
-        "en": "This affects the package ini before 1.3.6. If an attacker submits a malicious INI file to an application that parses it with ini.parse, they will pollute the prototype on the application. This can be exploited further depending on the context.",
-        "es": "Esto afecta al paquete ini versiones anteriores a 1.3.6.&#xa0;Si un atacante env\u00eda un archivo INI malicioso a una aplicaci\u00f3n que lo analiza con ini.parse, contaminar\u00e1 el prototipo de la aplicaci\u00f3n.&#xa0;Esto puede ser explotado a\u00fan m\u00e1s dependiendo del contexto"
-      },
-      "references": [
-        "https://github.com/npm/ini/commit/56d2805e07ccd94e2ba0984ac9240ff02d44b6f1",
-        "https://lists.debian.org/debian-lts-announce/2020/12/msg00032.html",
-        "https://snyk.io/vuln/SNYK-JS-INI-1048974"
-      ]
-    },
-    {
       "id": "nodejs-goof:CVE-2021-3807:ansi-regex:3.0.0",
       "cve": "CVE-2021-3807",
       "package": "ansi-regex",
@@ -6433,6 +6547,54 @@
         "https://huntr.dev/bounties/5b3cf33b-ede0-4398-9974-800876dfd994",
         "https://security.netapp.com/advisory/ntap-20221014-0002/",
         "https://www.oracle.com/security-alerts/cpuapr2022.html"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2020-7788:ini:1.1.0",
+      "cve": "CVE-2020-7788",
+      "package": "ini",
+      "ecosystem": "npm",
+      "installed_version": "1.1.0",
+      "fixed_version": "1.3.6",
+      "app": "nodejs-goof",
+      "cvss": 7.3,
+      "epss": 0.03513,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 21,
+      "priority_label": "medium",
+      "summary": {
+        "en": "This affects the package ini before 1.3.6. If an attacker submits a malicious INI file to an application that parses it with ini.parse, they will pollute the prototype on the application. This can be exploited further depending on the context.",
+        "es": "Esto afecta al paquete ini versiones anteriores a 1.3.6.&#xa0;Si un atacante env\u00eda un archivo INI malicioso a una aplicaci\u00f3n que lo analiza con ini.parse, contaminar\u00e1 el prototipo de la aplicaci\u00f3n.&#xa0;Esto puede ser explotado a\u00fan m\u00e1s dependiendo del contexto"
+      },
+      "references": [
+        "https://github.com/npm/ini/commit/56d2805e07ccd94e2ba0984ac9240ff02d44b6f1",
+        "https://lists.debian.org/debian-lts-announce/2020/12/msg00032.html",
+        "https://snyk.io/vuln/SNYK-JS-INI-1048974"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2020-7788:ini:1.3.5",
+      "cve": "CVE-2020-7788",
+      "package": "ini",
+      "ecosystem": "npm",
+      "installed_version": "1.3.5",
+      "fixed_version": "1.3.6",
+      "app": "nodejs-goof",
+      "cvss": 7.3,
+      "epss": 0.03513,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 21,
+      "priority_label": "medium",
+      "summary": {
+        "en": "This affects the package ini before 1.3.6. If an attacker submits a malicious INI file to an application that parses it with ini.parse, they will pollute the prototype on the application. This can be exploited further depending on the context.",
+        "es": "Esto afecta al paquete ini versiones anteriores a 1.3.6.&#xa0;Si un atacante env\u00eda un archivo INI malicioso a una aplicaci\u00f3n que lo analiza con ini.parse, contaminar\u00e1 el prototipo de la aplicaci\u00f3n.&#xa0;Esto puede ser explotado a\u00fan m\u00e1s dependiendo del contexto"
+      },
+      "references": [
+        "https://github.com/npm/ini/commit/56d2805e07ccd94e2ba0984ac9240ff02d44b6f1",
+        "https://lists.debian.org/debian-lts-announce/2020/12/msg00032.html",
+        "https://snyk.io/vuln/SNYK-JS-INI-1048974"
       ]
     },
     {
@@ -7127,6 +7289,52 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2017-1000048:qs:2.2.4",
+      "cve": "CVE-2017-1000048",
+      "package": "qs",
+      "ecosystem": "npm",
+      "installed_version": "2.2.4",
+      "fixed_version": "6.0.4",
+      "app": "nodejs-goof",
+      "cvss": 7.5,
+      "epss": 0.02462,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 21,
+      "priority_label": "medium",
+      "summary": {
+        "en": "the web framework using ljharb's qs module older than v6.3.2, v6.2.3, v6.1.2, and v6.0.4 is vulnerable to a DoS. A malicious user can send a evil request to cause the web framework crash.",
+        "es": "El framework web utilizando el m\u00f3dulo qs anterior a las versiones v6.3.2, v6.2.3, v6.1.2 y v6.0.4 de ljharb, es vulnerable a una DoS. Un usuario malicioso puede enviar una petici\u00f3n malintencionada para causar un bloqueo del framework web."
+      },
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2017:2672",
+        "https://github.com/ljharb/qs/issues/200"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2017-1000048:qs:2.4.2",
+      "cve": "CVE-2017-1000048",
+      "package": "qs",
+      "ecosystem": "npm",
+      "installed_version": "2.4.2",
+      "fixed_version": "6.0.4",
+      "app": "nodejs-goof",
+      "cvss": 7.5,
+      "epss": 0.02462,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 21,
+      "priority_label": "medium",
+      "summary": {
+        "en": "the web framework using ljharb's qs module older than v6.3.2, v6.2.3, v6.1.2, and v6.0.4 is vulnerable to a DoS. A malicious user can send a evil request to cause the web framework crash.",
+        "es": "El framework web utilizando el m\u00f3dulo qs anterior a las versiones v6.3.2, v6.2.3, v6.1.2 y v6.0.4 de ljharb, es vulnerable a una DoS. Un usuario malicioso puede enviar una petici\u00f3n malintencionada para causar un bloqueo del framework web."
+      },
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2017:2672",
+        "https://github.com/ljharb/qs/issues/200"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2022-3517:minimatch:3.0.4",
       "cve": "CVE-2022-3517",
       "package": "minimatch",
@@ -7150,52 +7358,6 @@
         "https://lists.debian.org/debian-lts-announce/2023/01/msg00011.html",
         "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/MTEUUTNIEBHGKUKKLNUZSV7IEP6IP3Q3/",
         "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/UM6XJ73Q3NAM5KSGCOKJ2ZIA6GUWUJLK/"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2017-1000048:qs:2.2.4",
-      "cve": "CVE-2017-1000048",
-      "package": "qs",
-      "ecosystem": "npm",
-      "installed_version": "2.2.4",
-      "fixed_version": "6.0.4",
-      "app": "nodejs-goof",
-      "cvss": 7.5,
-      "epss": 0.02415,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 21,
-      "priority_label": "medium",
-      "summary": {
-        "en": "the web framework using ljharb's qs module older than v6.3.2, v6.2.3, v6.1.2, and v6.0.4 is vulnerable to a DoS. A malicious user can send a evil request to cause the web framework crash.",
-        "es": "El framework web utilizando el m\u00f3dulo qs anterior a las versiones v6.3.2, v6.2.3, v6.1.2 y v6.0.4 de ljharb, es vulnerable a una DoS. Un usuario malicioso puede enviar una petici\u00f3n malintencionada para causar un bloqueo del framework web."
-      },
-      "references": [
-        "https://access.redhat.com/errata/RHSA-2017:2672",
-        "https://github.com/ljharb/qs/issues/200"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2017-1000048:qs:2.4.2",
-      "cve": "CVE-2017-1000048",
-      "package": "qs",
-      "ecosystem": "npm",
-      "installed_version": "2.4.2",
-      "fixed_version": "6.0.4",
-      "app": "nodejs-goof",
-      "cvss": 7.5,
-      "epss": 0.02415,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 21,
-      "priority_label": "medium",
-      "summary": {
-        "en": "the web framework using ljharb's qs module older than v6.3.2, v6.2.3, v6.1.2, and v6.0.4 is vulnerable to a DoS. A malicious user can send a evil request to cause the web framework crash.",
-        "es": "El framework web utilizando el m\u00f3dulo qs anterior a las versiones v6.3.2, v6.2.3, v6.1.2 y v6.0.4 de ljharb, es vulnerable a una DoS. Un usuario malicioso puede enviar una petici\u00f3n malintencionada para causar un bloqueo del framework web."
-      },
-      "references": [
-        "https://access.redhat.com/errata/RHSA-2017:2672",
-        "https://github.com/ljharb/qs/issues/200"
       ]
     },
     {
@@ -9534,34 +9696,6 @@
       ]
     },
     {
-      "id": "nodejs-goof:CVE-2023-45133:babel-traverse:6.26.0",
-      "cve": "CVE-2023-45133",
-      "package": "babel-traverse",
-      "ecosystem": "npm",
-      "installed_version": "6.26.0",
-      "fixed_version": null,
-      "app": "nodejs-goof",
-      "cvss": 9.3,
-      "epss": 0.00525,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 24,
-      "priority_label": "medium",
-      "summary": {
-        "en": "Babel is a compiler for writingJavaScript. In `@babel/traverse` prior to versions 7.23.2 and 8.0.0-alpha.4 and all versions of `babel-traverse`, using Babel to compile code that was specifically crafted by an attacker can lead to arbitrary code execution during compilation, when using plugins that rely on the `path.evaluate()`or `path.evaluateTruthy()` internal Babel methods. Known affected plugins are `@babel/plugin-transform-runtime`; `@babel/preset-env` when using its `useBuiltIns` option; and any \"polyfill provider\" plugin that depends on `@babel/helper-define-polyfill-provider`, such as `babel-plugin-polyfill-corejs3`, `babel-plugin-polyfill-corejs2`, `babel-plugin-polyfill-es-shims`, `babel-plugin-polyfill-regenerator`. No other plugins under the `@babel/` namespace are impacted, but third-party plugins might be. Users that only compile trusted code are not impacted. The vulnerability has been fixed in `@babel/traverse@7.23.2` and `@babel/traverse@8.0.0-alpha.4`. Those who cannot upgrade `@babel/traverse` and are using one of the affected packages mentioned above should upgrade them to their latest version to avoid triggering the vulnerable code path in affected `@babel/traverse` versions: `@babel/plugin-transform-runtime` v7.23.2, `@babel/preset-env` v7.23.2, `@babel/helper-define-polyfill-provider` v0.4.3, `babel-plugin-polyfill-corejs2` v0.4.6, `babel-plugin-polyfill-corejs3` v0.8.5, `babel-plugin-polyfill-es-shims` v0.10.0, `babel-plugin-polyfill-regenerator` v0.5.3.",
-        "es": "Babel es un compilador para escribir JavaScript. En `@babel/traverse` anterior a las versiones 7.23.2 y 8.0.0-alpha.4 y en todas las versiones de `babel-traverse`, el uso de Babel para compilar c\u00f3digo manipulado espec\u00edficamente por un atacante puede provocar la ejecuci\u00f3n de c\u00f3digo arbitrario durante compilaci\u00f3n, cuando se utilizan complementos que se basan en los m\u00e9todos internos de Babel `path.evaluate()`o `path.evaluateTruthy()`. Los complementos afectados conocidos son `@babel/plugin-transform-runtime`; `@babel/preset-env` cuando se usa su opci\u00f3n `useBuiltIns`; y cualquier complemento de \"proveedor de polyfill\" que dependa de `@babel/helper-define-polyfill-provider`, como `babel-plugin-polyfill-corejs3`, `babel-plugin-polyfill-corejs2`, `babel-plugin- polyfill-es-shims`, `babel-plugin-polyfill-regenerator`. Ning\u00fan otro complemento bajo el espacio de nombres `@babel/` se ve afectado, pero los complementos de terceros podr\u00edan verse afectados. Los usuarios que solo compilan c\u00f3digo confiable no se ven afectados. La vulnerabilidad se ha solucionado en `@babel/traverse@7.23.2` y `@babel/traverse@8.0.0-alpha.4`. Aquellos que no puedan actualizar `@babel/traverse` y est\u00e9n usando uno de los paquetes afectados mencionados anteriormente deben actualizarlos a su \u00faltima versi\u00f3n para evitar activar la ruta de c\u00f3digo vulnerable en las versiones afectadas `@babel/traverse`: `@babel/plugin- transform-runtime` v7.23.2, `@babel/preset-env` v7.23.2, `@babel/helper-define-polyfill-provider` v0.4.3, `babel-plugin-polyfill-corejs2` v0.4.6, ` babel-plugin-polyfill-corejs3` v0.8.5, `babel-plugin-polyfill-es-shims` v0.10.0, `babel-plugin-polyfill-regenerator` v0.5.3."
-      },
-      "references": [
-        "https://github.com/babel/babel/commit/b13376b346946e3f62fc0848c1d2a23223314c82",
-        "https://github.com/babel/babel/pull/16033",
-        "https://github.com/babel/babel/releases/tag/v7.23.2",
-        "https://github.com/babel/babel/releases/tag/v8.0.0-alpha.4",
-        "https://github.com/babel/babel/security/advisories/GHSA-67hx-6x53-jw92",
-        "https://lists.debian.org/debian-lts-announce/2023/10/msg00026.html",
-        "https://www.debian.org/security/2023/dsa-5528"
-      ]
-    },
-    {
       "id": "nodejs-goof:CVE-2026-142595:mongoose:4.2.4",
       "cve": "CVE-2026-142595",
       "package": "mongoose",
@@ -9654,6 +9788,34 @@
       "references": [
         "https://github.com/isaacs/minimatch/commit/2e111f3a79abc00fa73110195de2c0f2351904f5",
         "https://github.com/isaacs/minimatch/security/advisories/GHSA-3ppc-4f35-3m26"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2023-45133:babel-traverse:6.26.0",
+      "cve": "CVE-2023-45133",
+      "package": "babel-traverse",
+      "ecosystem": "npm",
+      "installed_version": "6.26.0",
+      "fixed_version": null,
+      "app": "nodejs-goof",
+      "cvss": 9.3,
+      "epss": 0.00488,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 24,
+      "priority_label": "medium",
+      "summary": {
+        "en": "Babel is a compiler for writingJavaScript. In `@babel/traverse` prior to versions 7.23.2 and 8.0.0-alpha.4 and all versions of `babel-traverse`, using Babel to compile code that was specifically crafted by an attacker can lead to arbitrary code execution during compilation, when using plugins that rely on the `path.evaluate()`or `path.evaluateTruthy()` internal Babel methods. Known affected plugins are `@babel/plugin-transform-runtime`; `@babel/preset-env` when using its `useBuiltIns` option; and any \"polyfill provider\" plugin that depends on `@babel/helper-define-polyfill-provider`, such as `babel-plugin-polyfill-corejs3`, `babel-plugin-polyfill-corejs2`, `babel-plugin-polyfill-es-shims`, `babel-plugin-polyfill-regenerator`. No other plugins under the `@babel/` namespace are impacted, but third-party plugins might be. Users that only compile trusted code are not impacted. The vulnerability has been fixed in `@babel/traverse@7.23.2` and `@babel/traverse@8.0.0-alpha.4`. Those who cannot upgrade `@babel/traverse` and are using one of the affected packages mentioned above should upgrade them to their latest version to avoid triggering the vulnerable code path in affected `@babel/traverse` versions: `@babel/plugin-transform-runtime` v7.23.2, `@babel/preset-env` v7.23.2, `@babel/helper-define-polyfill-provider` v0.4.3, `babel-plugin-polyfill-corejs2` v0.4.6, `babel-plugin-polyfill-corejs3` v0.8.5, `babel-plugin-polyfill-es-shims` v0.10.0, `babel-plugin-polyfill-regenerator` v0.5.3.",
+        "es": "Babel es un compilador para escribir JavaScript. En `@babel/traverse` anterior a las versiones 7.23.2 y 8.0.0-alpha.4 y en todas las versiones de `babel-traverse`, el uso de Babel para compilar c\u00f3digo manipulado espec\u00edficamente por un atacante puede provocar la ejecuci\u00f3n de c\u00f3digo arbitrario durante compilaci\u00f3n, cuando se utilizan complementos que se basan en los m\u00e9todos internos de Babel `path.evaluate()`o `path.evaluateTruthy()`. Los complementos afectados conocidos son `@babel/plugin-transform-runtime`; `@babel/preset-env` cuando se usa su opci\u00f3n `useBuiltIns`; y cualquier complemento de \"proveedor de polyfill\" que dependa de `@babel/helper-define-polyfill-provider`, como `babel-plugin-polyfill-corejs3`, `babel-plugin-polyfill-corejs2`, `babel-plugin- polyfill-es-shims`, `babel-plugin-polyfill-regenerator`. Ning\u00fan otro complemento bajo el espacio de nombres `@babel/` se ve afectado, pero los complementos de terceros podr\u00edan verse afectados. Los usuarios que solo compilan c\u00f3digo confiable no se ven afectados. La vulnerabilidad se ha solucionado en `@babel/traverse@7.23.2` y `@babel/traverse@8.0.0-alpha.4`. Aquellos que no puedan actualizar `@babel/traverse` y est\u00e9n usando uno de los paquetes afectados mencionados anteriormente deben actualizarlos a su \u00faltima versi\u00f3n para evitar activar la ruta de c\u00f3digo vulnerable en las versiones afectadas `@babel/traverse`: `@babel/plugin- transform-runtime` v7.23.2, `@babel/preset-env` v7.23.2, `@babel/helper-define-polyfill-provider` v0.4.3, `babel-plugin-polyfill-corejs2` v0.4.6, ` babel-plugin-polyfill-corejs3` v0.8.5, `babel-plugin-polyfill-es-shims` v0.10.0, `babel-plugin-polyfill-regenerator` v0.5.3."
+      },
+      "references": [
+        "https://github.com/babel/babel/commit/b13376b346946e3f62fc0848c1d2a23223314c82",
+        "https://github.com/babel/babel/pull/16033",
+        "https://github.com/babel/babel/releases/tag/v7.23.2",
+        "https://github.com/babel/babel/releases/tag/v8.0.0-alpha.4",
+        "https://github.com/babel/babel/security/advisories/GHSA-67hx-6x53-jw92",
+        "https://lists.debian.org/debian-lts-announce/2023/10/msg00026.html",
+        "https://www.debian.org/security/2023/dsa-5528"
       ]
     },
     {
@@ -11358,12 +11520,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-16",
-      "findings_total": 394,
-      "critical": 3,
-      "high": 3
-    },
-    {
       "date": "2026-11-17",
       "findings_total": 394,
       "critical": 3,
@@ -11534,6 +11690,12 @@
     {
       "date": "2026-12-17",
       "findings_total": 408,
+      "critical": 3,
+      "high": 4
+    },
+    {
+      "date": "2026-12-18",
+      "findings_total": 414,
       "critical": 3,
       "high": 4
     }

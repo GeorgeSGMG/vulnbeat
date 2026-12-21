@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:53:21.723116+00:00",
+  "generated_at": "2026-12-21T14:40:30.745185+00:00",
   "sources": {
     "kev": {
       "fetched": true,
@@ -821,6 +821,30 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2023-50782:cryptography:39.0.1",
+      "cve": "CVE-2023-50782",
+      "package": "cryptography",
+      "ecosystem": "PyPI",
+      "installed_version": "39.0.1",
+      "fixed_version": "42.0.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.01478,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 20,
+      "priority_label": "medium",
+      "summary": {
+        "en": "A flaw was found in the python-cryptography package. This issue may allow a remote attacker to decrypt captured messages in TLS servers that use RSA key exchanges, which may lead to exposure of confidential or sensitive data.",
+        "es": "Se encontr\u00f3 una falla en el paquete python-cryptography. Este problema puede permitir que un atacante remoto descifre mensajes capturados en servidores TLS que utilizan intercambios de claves RSA, lo que puede provocar la exposici\u00f3n de datos confidenciales o sensibles."
+      },
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2023-50782",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2254432",
+        "https://www.couchbase.com/alerts/"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2023-25577:werkzeug:2.1.2",
       "cve": "CVE-2023-25577",
       "package": "werkzeug",
@@ -1098,30 +1122,6 @@
         "https://www.djangoproject.com/weblog/2025/jan/14/security-releases/",
         "http://www.openwall.com/lists/oss-security/2025/01/14/2",
         "https://lists.debian.org/debian-lts-announce/2025/01/msg00024.html"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2023-50782:cryptography:39.0.1",
-      "cve": "CVE-2023-50782",
-      "package": "cryptography",
-      "ecosystem": "PyPI",
-      "installed_version": "39.0.1",
-      "fixed_version": "42.0.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.01118,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 20,
-      "priority_label": "medium",
-      "summary": {
-        "en": "A flaw was found in the python-cryptography package. This issue may allow a remote attacker to decrypt captured messages in TLS servers that use RSA key exchanges, which may lead to exposure of confidential or sensitive data.",
-        "es": "Se encontr\u00f3 una falla en el paquete python-cryptography. Este problema puede permitir que un atacante remoto descifre mensajes capturados en servidores TLS que utilizan intercambios de claves RSA, lo que puede provocar la exposici\u00f3n de datos confidenciales o sensibles."
-      },
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2023-50782",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2254432",
-        "https://www.couchbase.com/alerts/"
       ]
     },
     {
@@ -1941,29 +1941,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112402:pillow:12.1.0",
-      "cve": "CVE-2026-112402",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00594,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow can double free image memory when ImagingScaleAffine encounters a selective allocation failure. The affected fast path handles Transform.EXTENT or pure scale-and-translate Transform.AFFINE operations with the default NEAREST resampling. The output image allocation must succeed while the additional per-column lookup allocation fails, after which the error path deletes image storage that later cleanup releases again. An attacker who can drive such a large Image.transform() operation under memory pressure may trigger the failure. This can crash the process and may corrupt memory. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/aafa6c75f7cdabb9f409a8aac7c780bea31d08d9",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-7mwm-ghpf-9vrm"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-112400:pillow:12.1.0",
       "cve": "CVE-2026-112400",
       "package": "pillow",
@@ -1984,6 +1961,29 @@
         "https://github.com/python-pillow/Pillow/commit/6faed707cfb760a4cbd726ddc8406f576cf35bf7",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-65qm-jvmh-6pqg"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-112402:pillow:12.1.0",
+      "cve": "CVE-2026-112402",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00594,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow can double free image memory when ImagingScaleAffine encounters a selective allocation failure. The affected fast path handles Transform.EXTENT or pure scale-and-translate Transform.AFFINE operations with the default NEAREST resampling. The output image allocation must succeed while the additional per-column lookup allocation fails, after which the error path deletes image storage that later cleanup releases again. An attacker who can drive such a large Image.transform() operation under memory pressure may trigger the failure. This can crash the process and may corrupt memory. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/aafa6c75f7cdabb9f409a8aac7c780bea31d08d9",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-7mwm-ghpf-9vrm"
       ]
     },
     {
@@ -2126,29 +2126,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112406:pillow:12.1.0",
-      "cve": "CVE-2026-112406",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00573,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow can enter an infinite loop while rewriting PDF pages. PdfParser.rewrite_pages() follows Parent relationships without detecting a cycle in the page tree. An attacker can supply a cyclic PDF to an application that appends an image to that PDF. This can hold the worker at full CPU and deny service. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/b3ebf20c694f2f12537a629c30229a1d5a53f777",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-f2g6-542v-9j58"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-112399:pillow:12.1.0",
       "cve": "CVE-2026-112399",
       "package": "pillow",
@@ -2169,6 +2146,29 @@
         "https://github.com/python-pillow/Pillow/commit/f1acfc54c53502948d0d14121872061df931db48",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-5xm2-6676-qcp9"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-112406:pillow:12.1.0",
+      "cve": "CVE-2026-112406",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00573,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow can enter an infinite loop while rewriting PDF pages. PdfParser.rewrite_pages() follows Parent relationships without detecting a cycle in the page tree. An attacker can supply a cyclic PDF to an application that appends an image to that PDF. This can hold the worker at full CPU and deny service. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/b3ebf20c694f2f12537a629c30229a1d5a53f777",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-f2g6-542v-9j58"
       ]
     },
     {
@@ -2220,29 +2220,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112405:pillow:12.1.0",
-      "cve": "CVE-2026-112405",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00532,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 12.0.0 until 13.0.0, Pillow's Image.merge() can dereference a null image8 plane. Validation skips the first input band, allowing a 32-bit integer or floating-point image backed by image32 storage to be merged as a narrower multiband image. A crafted IPTC file can reach this path when an application opens and loads it, or a caller can invoke Image.merge() directly with such a first band. This causes a native process crash. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/b6ee66e8b2c2c0932bdf65f963268d9f2927ef86",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-cp9v-662q-vvx9"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-112397:pillow:12.1.0",
       "cve": "CVE-2026-112397",
       "package": "pillow",
@@ -2263,6 +2240,29 @@
         "https://github.com/python-pillow/Pillow/commit/18f7c0dfee93063c51db6ed0ca8c4da2999dcb64",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-58r4-6rv3-gfh8"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-112405:pillow:12.1.0",
+      "cve": "CVE-2026-112405",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00532,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 12.0.0 until 13.0.0, Pillow's Image.merge() can dereference a null image8 plane. Validation skips the first input band, allowing a 32-bit integer or floating-point image backed by image32 storage to be merged as a narrower multiband image. A crafted IPTC file can reach this path when an application opens and loads it, or a caller can invoke Image.merge() directly with such a first band. This causes a native process crash. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/b6ee66e8b2c2c0932bdf65f963268d9f2927ef86",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-cp9v-662q-vvx9"
       ]
     },
     {
@@ -3317,6 +3317,31 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
+      "cve": "CVE-2026-59205",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "12.3.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00385,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image whose mode does not match the transform's declared output mode. This issue is fixed in version 12.3.0.",
+        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, la API ImageCms.ImageCmsTransform.apply(im, imOut) de Pillow puede desencadenar una corrupci\u00f3n controlada del heap nativo cuando el llamador suministra una imagen de salida cuyo modo no coincide con el modo de salida declarado de la transformaci\u00f3n. Este problema se ha corregido en la versi\u00f3n 12.3.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/a9ffc42bedf4fc0a7ef8d6486e7f9e81e3397721",
+        "https://github.com/python-pillow/Pillow/pull/9715",
+        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-59199:pillow:12.1.0",
       "cve": "CVE-2026-59199",
       "package": "pillow",
@@ -3364,31 +3389,6 @@
         "https://github.com/python-pillow/Pillow/pull/9718",
         "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jjj6-mw9f-p565"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
-      "cve": "CVE-2026-59205",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "12.3.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00385,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image whose mode does not match the transform's declared output mode. This issue is fixed in version 12.3.0.",
-        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, la API ImageCms.ImageCmsTransform.apply(im, imOut) de Pillow puede desencadenar una corrupci\u00f3n controlada del heap nativo cuando el llamador suministra una imagen de salida cuyo modo no coincide con el modo de salida declarado de la transformaci\u00f3n. Este problema se ha corregido en la versi\u00f3n 12.3.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/a9ffc42bedf4fc0a7ef8d6486e7f9e81e3397721",
-        "https://github.com/python-pillow/Pillow/pull/9715",
-        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
       ]
     },
     {
@@ -3618,7 +3618,7 @@
       "fixed_version": "2.5.0",
       "app": "pygoat",
       "cvss": 5.3,
-      "epss": 0.00494,
+      "epss": 0.00503,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 14,
@@ -3904,30 +3904,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-96638:pillow:12.1.0",
-      "cve": "CVE-2026-96638",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 6.5,
-      "epss": 0.00364,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 17,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 9.1.0 until 13.0.0, BmpRleDecoder.decode() in src/PIL/BmpImagePlugin.py permits crafted RLE BMP delta escapes and absolute-mode runs to append beyond the remaining dest_length without a per-branch cap. A delta can add roughly 255 image rows in one iteration, so a kilobyte-sized file with a large but permitted width can expand the data bytearray to hundreds of megabytes or more, causing memory-exhaustion denial of service. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/e7794835e323ff2691d9b3a974cade1a44301b9a",
-        "https://github.com/python-pillow/Pillow/pull/10015",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-24rc-8hj2-v98c"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-96636:pillow:12.1.0",
       "cve": "CVE-2026-96636",
       "package": "pillow",
@@ -3949,6 +3925,30 @@
         "https://github.com/python-pillow/Pillow/pull/10011",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p8hx-v2p6-rp84"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-96638:pillow:12.1.0",
+      "cve": "CVE-2026-96638",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 6.5,
+      "epss": 0.00364,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 9.1.0 until 13.0.0, BmpRleDecoder.decode() in src/PIL/BmpImagePlugin.py permits crafted RLE BMP delta escapes and absolute-mode runs to append beyond the remaining dest_length without a per-branch cap. A delta can add roughly 255 image rows in one iteration, so a kilobyte-sized file with a large but permitted width can expand the data bytearray to hundreds of megabytes or more, causing memory-exhaustion denial of service. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/e7794835e323ff2691d9b3a974cade1a44301b9a",
+        "https://github.com/python-pillow/Pillow/pull/10015",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-24rc-8hj2-v98c"
       ]
     },
     {
@@ -7780,6 +7780,52 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2018-16487:lodash:4.17.10",
+      "cve": "CVE-2018-16487",
+      "package": "lodash",
+      "ecosystem": "npm",
+      "installed_version": "4.17.10",
+      "fixed_version": "4.17.11",
+      "app": "nodejs-goof",
+      "cvss": 5.6,
+      "epss": 0.01553,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 15,
+      "priority_label": "low",
+      "summary": {
+        "en": "A prototype pollution vulnerability was found in lodash <4.17.11 where the functions merge, mergeWith, and defaultsDeep can be tricked into adding or modifying properties of Object.prototype.",
+        "es": "Se ha detectado una vulnerabilidad de contaminaci\u00f3n de prototipo en lodash, en versiones anteriores a la 4.17.11, en la que se puede enga\u00f1ar a las funciones merge, mergeWith y defaultsDeep para que a\u00f1adan o modifiquen las propiedades de Object.prototype."
+      },
+      "references": [
+        "https://hackerone.com/reports/380873",
+        "https://security.netapp.com/advisory/ntap-20190919-0004/"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2018-16487:lodash:4.17.4",
+      "cve": "CVE-2018-16487",
+      "package": "lodash",
+      "ecosystem": "npm",
+      "installed_version": "4.17.4",
+      "fixed_version": "4.17.11",
+      "app": "nodejs-goof",
+      "cvss": 5.6,
+      "epss": 0.01553,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 15,
+      "priority_label": "low",
+      "summary": {
+        "en": "A prototype pollution vulnerability was found in lodash <4.17.11 where the functions merge, mergeWith, and defaultsDeep can be tricked into adding or modifying properties of Object.prototype.",
+        "es": "Se ha detectado una vulnerabilidad de contaminaci\u00f3n de prototipo en lodash, en versiones anteriores a la 4.17.11, en la que se puede enga\u00f1ar a las funciones merge, mergeWith y defaultsDeep para que a\u00f1adan o modifiquen las propiedades de Object.prototype."
+      },
+      "references": [
+        "https://hackerone.com/reports/380873",
+        "https://security.netapp.com/advisory/ntap-20190919-0004/"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2017-16119:fresh:0.2.4",
       "cve": "CVE-2017-16119",
       "package": "fresh",
@@ -7869,52 +7915,6 @@
       "references": [
         "https://hackerone.com/reports/966347",
         "https://lists.debian.org/debian-lts-announce/2021/06/msg00028.html"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2018-16487:lodash:4.17.10",
-      "cve": "CVE-2018-16487",
-      "package": "lodash",
-      "ecosystem": "npm",
-      "installed_version": "4.17.10",
-      "fixed_version": "4.17.11",
-      "app": "nodejs-goof",
-      "cvss": 5.6,
-      "epss": 0.01491,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 15,
-      "priority_label": "low",
-      "summary": {
-        "en": "A prototype pollution vulnerability was found in lodash <4.17.11 where the functions merge, mergeWith, and defaultsDeep can be tricked into adding or modifying properties of Object.prototype.",
-        "es": "Se ha detectado una vulnerabilidad de contaminaci\u00f3n de prototipo en lodash, en versiones anteriores a la 4.17.11, en la que se puede enga\u00f1ar a las funciones merge, mergeWith y defaultsDeep para que a\u00f1adan o modifiquen las propiedades de Object.prototype."
-      },
-      "references": [
-        "https://hackerone.com/reports/380873",
-        "https://security.netapp.com/advisory/ntap-20190919-0004/"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2018-16487:lodash:4.17.4",
-      "cve": "CVE-2018-16487",
-      "package": "lodash",
-      "ecosystem": "npm",
-      "installed_version": "4.17.4",
-      "fixed_version": "4.17.11",
-      "app": "nodejs-goof",
-      "cvss": 5.6,
-      "epss": 0.01491,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 15,
-      "priority_label": "low",
-      "summary": {
-        "en": "A prototype pollution vulnerability was found in lodash <4.17.11 where the functions merge, mergeWith, and defaultsDeep can be tricked into adding or modifying properties of Object.prototype.",
-        "es": "Se ha detectado una vulnerabilidad de contaminaci\u00f3n de prototipo en lodash, en versiones anteriores a la 4.17.11, en la que se puede enga\u00f1ar a las funciones merge, mergeWith y defaultsDeep para que a\u00f1adan o modifiquen las propiedades de Object.prototype."
-      },
-      "references": [
-        "https://hackerone.com/reports/380873",
-        "https://security.netapp.com/advisory/ntap-20190919-0004/"
       ]
     },
     {
@@ -9182,7 +9182,7 @@
       "fixed_version": "4.7.9",
       "app": "nodejs-goof",
       "cvss": 8.1,
-      "epss": 0.00788,
+      "epss": 0.00777,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 21,
@@ -9211,7 +9211,7 @@
       "fixed_version": "4.7.9",
       "app": "nodejs-goof",
       "cvss": 8.1,
-      "epss": 0.00788,
+      "epss": 0.00777,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 21,
@@ -9240,7 +9240,7 @@
       "fixed_version": "4.7.9",
       "app": "nodejs-goof",
       "cvss": 8.1,
-      "epss": 0.00782,
+      "epss": 0.0077,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 21,
@@ -9269,7 +9269,7 @@
       "fixed_version": "4.7.9",
       "app": "nodejs-goof",
       "cvss": 8.1,
-      "epss": 0.00782,
+      "epss": 0.0077,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 21,
@@ -9322,7 +9322,7 @@
       "fixed_version": "0.1.13",
       "app": "nodejs-goof",
       "cvss": 7.5,
-      "epss": 0.00778,
+      "epss": 0.00766,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 19,
@@ -9622,7 +9622,7 @@
       "fixed_version": "4.7.9",
       "app": "nodejs-goof",
       "cvss": 7.5,
-      "epss": 0.00673,
+      "epss": 0.00689,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 19,
@@ -9651,7 +9651,7 @@
       "fixed_version": "4.7.9",
       "app": "nodejs-goof",
       "cvss": 7.5,
-      "epss": 0.00673,
+      "epss": 0.00689,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 19,
@@ -9824,7 +9824,7 @@
       "fixed_version": null,
       "app": "nodejs-goof",
       "cvss": 4.0,
-      "epss": 0.00982,
+      "epss": 0.0099,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 11,
@@ -10444,7 +10444,7 @@
       "fixed_version": "1.1.13",
       "app": "nodejs-goof",
       "cvss": 6.5,
-      "epss": 0.00501,
+      "epss": 0.00494,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 17,
@@ -10569,6 +10569,28 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2026-41907:uuid:3.3.2",
+      "cve": "CVE-2026-41907",
+      "package": "uuid",
+      "ecosystem": "npm",
+      "installed_version": "3.3.2",
+      "fixed_version": "11.1.1",
+      "app": "nodejs-goof",
+      "cvss": 7.5,
+      "epss": 0.00439,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "uuid is for the creation of RFC9562 (formerly RFC4122) UUIDs. Prior to 14.0.0, v3, v5, and v6 accept external output buffers but do not reject out-of-range writes (small buf or large offset). This allows silent partial writes into caller-provided buffers. This vulnerability is fixed in 14.0.0.",
+        "es": "uuid es para la creaci\u00f3n de UUIDs RFC9562 (anteriormente RFC4122). Antes de la 14.0.0, v3, v5 y v6 aceptan b\u00faferes de salida externos pero no rechazan escrituras fuera de rango (b\u00fafer peque\u00f1o o desplazamiento grande). Esto permite escrituras parciales silenciosas en b\u00faferes proporcionados por el llamador. Esta vulnerabilidad est\u00e1 corregida en la 14.0.0."
+      },
+      "references": [
+        "https://github.com/uuidjs/uuid/security/advisories/GHSA-w5hq-g745-h8pq"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2026-33941:handlebars:4.0.11",
       "cve": "CVE-2026-33941",
       "package": "handlebars",
@@ -10577,7 +10599,7 @@
       "fixed_version": "4.7.9",
       "app": "nodejs-goof",
       "cvss": 8.2,
-      "epss": 0.00332,
+      "epss": 0.00327,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 21,
@@ -10606,7 +10628,7 @@
       "fixed_version": "4.7.9",
       "app": "nodejs-goof",
       "cvss": 8.2,
-      "epss": 0.00332,
+      "epss": 0.00327,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 21,
@@ -10678,28 +10700,6 @@
         "https://github.com/Automattic/mongoose/releases/tag/8.24.7",
         "https://github.com/Automattic/mongoose/releases/tag/9.11.4",
         "https://github.com/Automattic/mongoose/security/advisories/GHSA-wr5m-5jph-8m96"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2026-41907:uuid:3.3.2",
-      "cve": "CVE-2026-41907",
-      "package": "uuid",
-      "ecosystem": "npm",
-      "installed_version": "3.3.2",
-      "fixed_version": "11.1.1",
-      "app": "nodejs-goof",
-      "cvss": 7.5,
-      "epss": 0.0041,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "uuid is for the creation of RFC9562 (formerly RFC4122) UUIDs. Prior to 14.0.0, v3, v5, and v6 accept external output buffers but do not reject out-of-range writes (small buf or large offset). This allows silent partial writes into caller-provided buffers. This vulnerability is fixed in 14.0.0.",
-        "es": "uuid es para la creaci\u00f3n de UUIDs RFC9562 (anteriormente RFC4122). Antes de la 14.0.0, v3, v5 y v6 aceptan b\u00faferes de salida externos pero no rechazan escrituras fuera de rango (b\u00fafer peque\u00f1o o desplazamiento grande). Esto permite escrituras parciales silenciosas en b\u00faferes proporcionados por el llamador. Esta vulnerabilidad est\u00e1 corregida en la 14.0.0."
-      },
-      "references": [
-        "https://github.com/uuidjs/uuid/security/advisories/GHSA-w5hq-g745-h8pq"
       ]
     },
     {
@@ -10954,7 +10954,7 @@
       "fixed_version": "0.3.26",
       "app": "nodejs-goof",
       "cvss": 6.5,
-      "epss": 0.00265,
+      "epss": 0.00267,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 16,
@@ -11001,7 +11001,7 @@
       "fixed_version": "13.15.20",
       "app": "nodejs-goof",
       "cvss": 6.1,
-      "epss": 0.00337,
+      "epss": 0.00358,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 16,
@@ -11310,7 +11310,7 @@
       "fixed_version": "4.7.9",
       "app": "nodejs-goof",
       "cvss": 4.7,
-      "epss": 0.00286,
+      "epss": 0.00292,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 12,
@@ -11334,7 +11334,7 @@
       "fixed_version": "4.7.9",
       "app": "nodejs-goof",
       "cvss": 4.7,
-      "epss": 0.00286,
+      "epss": 0.00292,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 12,
@@ -11520,12 +11520,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-19",
-      "findings_total": 394,
-      "critical": 3,
-      "high": 3
-    },
-    {
       "date": "2026-11-20",
       "findings_total": 394,
       "critical": 3,
@@ -11695,6 +11689,12 @@
     },
     {
       "date": "2026-12-20",
+      "findings_total": 414,
+      "critical": 3,
+      "high": 4
+    },
+    {
+      "date": "2026-12-21",
       "findings_total": 414,
       "critical": 3,
       "high": 4

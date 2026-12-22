@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:40:30.745185+00:00",
+  "generated_at": "2026-12-22T13:47:44.503212+00:00",
   "sources": {
     "kev": {
       "fetched": true,
@@ -7,11 +7,11 @@
     },
     "epss": {
       "fetched": true,
-      "entries": 348
+      "entries": 347
     },
     "nvd": {
       "fetched": true,
-      "entries": 349
+      "entries": 348
     }
   },
   "apps": [
@@ -1964,29 +1964,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112402:pillow:12.1.0",
-      "cve": "CVE-2026-112402",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00594,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow can double free image memory when ImagingScaleAffine encounters a selective allocation failure. The affected fast path handles Transform.EXTENT or pure scale-and-translate Transform.AFFINE operations with the default NEAREST resampling. The output image allocation must succeed while the additional per-column lookup allocation fails, after which the error path deletes image storage that later cleanup releases again. An attacker who can drive such a large Image.transform() operation under memory pressure may trigger the failure. This can crash the process and may corrupt memory. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/aafa6c75f7cdabb9f409a8aac7c780bea31d08d9",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-7mwm-ghpf-9vrm"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-112894:pillow:12.1.0",
       "cve": "CVE-2026-112894",
       "package": "pillow",
@@ -2007,6 +1984,29 @@
         "https://github.com/python-pillow/Pillow/commit/f6a852555f1a1bdff7781abf25f1a3b8bd6ce6cb",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jg86-v3jv-hrpm"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-112402:pillow:12.1.0",
+      "cve": "CVE-2026-112402",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00594,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow can double free image memory when ImagingScaleAffine encounters a selective allocation failure. The affected fast path handles Transform.EXTENT or pure scale-and-translate Transform.AFFINE operations with the default NEAREST resampling. The output image allocation must succeed while the additional per-column lookup allocation fails, after which the error path deletes image storage that later cleanup releases again. An attacker who can drive such a large Image.transform() operation under memory pressure may trigger the failure. This can crash the process and may corrupt memory. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/aafa6c75f7cdabb9f409a8aac7c780bea31d08d9",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-7mwm-ghpf-9vrm"
       ]
     },
     {
@@ -3317,31 +3317,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
-      "cve": "CVE-2026-59205",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "12.3.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00385,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image whose mode does not match the transform's declared output mode. This issue is fixed in version 12.3.0.",
-        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, la API ImageCms.ImageCmsTransform.apply(im, imOut) de Pillow puede desencadenar una corrupci\u00f3n controlada del heap nativo cuando el llamador suministra una imagen de salida cuyo modo no coincide con el modo de salida declarado de la transformaci\u00f3n. Este problema se ha corregido en la versi\u00f3n 12.3.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/a9ffc42bedf4fc0a7ef8d6486e7f9e81e3397721",
-        "https://github.com/python-pillow/Pillow/pull/9715",
-        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-59199:pillow:12.1.0",
       "cve": "CVE-2026-59199",
       "package": "pillow",
@@ -3389,6 +3364,31 @@
         "https://github.com/python-pillow/Pillow/pull/9718",
         "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jjj6-mw9f-p565"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
+      "cve": "CVE-2026-59205",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "12.3.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00385,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image whose mode does not match the transform's declared output mode. This issue is fixed in version 12.3.0.",
+        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, la API ImageCms.ImageCmsTransform.apply(im, imOut) de Pillow puede desencadenar una corrupci\u00f3n controlada del heap nativo cuando el llamador suministra una imagen de salida cuyo modo no coincide con el modo de salida declarado de la transformaci\u00f3n. Este problema se ha corregido en la versi\u00f3n 12.3.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/a9ffc42bedf4fc0a7ef8d6486e7f9e81e3397721",
+        "https://github.com/python-pillow/Pillow/pull/9715",
+        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
       ]
     },
     {
@@ -3485,30 +3485,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-96643:pillow:12.1.0",
-      "cve": "CVE-2026-96643",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 6.5,
-      "epss": 0.00373,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 17,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 11.0.0 until 13.0.0, Exif.load() in src/PIL/Image.py repeatedly slices the remaining EXIF data while it begins with the six-byte Exif header. src/PIL/PngImagePlugin.py accepts an uncapped PNG eXIf chunk, so a file filled with repeated headers causes a new shrinking copy on every iteration and quadratic CPU work. The condition is reachable through Image.getexif(), Image._getexif(), and ImageOps.exif_transpose(), including common photo-upload rotation workflows. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/806e38381c781f32bbd22f4cd026678acd40fd6c",
-        "https://github.com/python-pillow/Pillow/pull/10073",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-g4qv-2jxx-769h"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-96637:pillow:12.1.0",
       "cve": "CVE-2026-96637",
       "package": "pillow",
@@ -3530,6 +3506,30 @@
         "https://github.com/python-pillow/Pillow/pull/10076",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-g842-9rc4-69pw"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-96643:pillow:12.1.0",
+      "cve": "CVE-2026-96643",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 6.5,
+      "epss": 0.00373,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 11.0.0 until 13.0.0, Exif.load() in src/PIL/Image.py repeatedly slices the remaining EXIF data while it begins with the six-byte Exif header. src/PIL/PngImagePlugin.py accepts an uncapped PNG eXIf chunk, so a file filled with repeated headers causes a new shrinking copy on every iteration and quadratic CPU work. The condition is reachable through Image.getexif(), Image._getexif(), and ImageOps.exif_transpose(), including common photo-upload rotation workflows. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/806e38381c781f32bbd22f4cd026678acd40fd6c",
+        "https://github.com/python-pillow/Pillow/pull/10073",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-g4qv-2jxx-769h"
       ]
     },
     {
@@ -9568,52 +9568,6 @@
       ]
     },
     {
-      "id": "nodejs-goof:CVE-2026-144291:glob:7.1.2",
-      "cve": "CVE-2026-144291",
-      "package": "glob",
-      "ecosystem": "npm",
-      "installed_version": "7.1.2",
-      "fixed_version": "14.0.6",
-      "app": "nodejs-goof",
-      "cvss": null,
-      "epss": 0.00904,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 1,
-      "priority_label": "low",
-      "summary": {
-        "en": "Glob matches files using patterns the shell uses. Prior to 14.0.6, the glob ignore option composes absolute ignore patterns by inserting an escaped root/cwd path into a new glob string in src/ignore.ts, but the escape operation does not preserve braces as literal characters. When an affected application uses an absolute ignore rule and processes a brace-containing root/cwd path, the path is brace-expanded during re-parsing, the ignore matcher no longer matches the real literal path, and files intended to be excluded can be returned to the caller. This issue is fixed in version 14.0.6."
-      },
-      "references": [
-        "https://github.com/isaacs/node-glob/commit/17cb20749bc65a64ec44d40de2736cc587564866",
-        "https://github.com/isaacs/node-glob/releases/tag/v14.0.6",
-        "https://github.com/isaacs/node-glob/security/advisories/GHSA-c6wh-w8c3-cv3g"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2026-144291:glob:7.1.3",
-      "cve": "CVE-2026-144291",
-      "package": "glob",
-      "ecosystem": "npm",
-      "installed_version": "7.1.3",
-      "fixed_version": "14.0.6",
-      "app": "nodejs-goof",
-      "cvss": null,
-      "epss": 0.00904,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 1,
-      "priority_label": "low",
-      "summary": {
-        "en": "Glob matches files using patterns the shell uses. Prior to 14.0.6, the glob ignore option composes absolute ignore patterns by inserting an escaped root/cwd path into a new glob string in src/ignore.ts, but the escape operation does not preserve braces as literal characters. When an affected application uses an absolute ignore rule and processes a brace-containing root/cwd path, the path is brace-expanded during re-parsing, the ignore matcher no longer matches the real literal path, and files intended to be excluded can be returned to the caller. This issue is fixed in version 14.0.6."
-      },
-      "references": [
-        "https://github.com/isaacs/node-glob/commit/17cb20749bc65a64ec44d40de2736cc587564866",
-        "https://github.com/isaacs/node-glob/releases/tag/v14.0.6",
-        "https://github.com/isaacs/node-glob/security/advisories/GHSA-c6wh-w8c3-cv3g"
-      ]
-    },
-    {
       "id": "nodejs-goof:CVE-2026-33939:handlebars:4.0.11",
       "cve": "CVE-2026-33939",
       "package": "handlebars",
@@ -9791,6 +9745,28 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2021-32822:hbs:4.0.4",
+      "cve": "CVE-2021-32822",
+      "package": "hbs",
+      "ecosystem": "npm",
+      "installed_version": "4.0.4",
+      "fixed_version": null,
+      "app": "nodejs-goof",
+      "cvss": 4.0,
+      "epss": 0.0099,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 11,
+      "priority_label": "low",
+      "summary": {
+        "en": "The npm hbs package is an Express view engine wrapper for Handlebars. Depending on usage, users of hbs may be vulnerable to a file disclosure vulnerability. There is currently no patch for this vulnerability. hbs mixes pure template data with engine configuration options through the Express render API. By overwriting internal configuration options a file disclosure vulnerability may be triggered in downstream applications. For an example PoC see the referenced GHSL-2021-020.",
+        "es": "El paquete npm hbs es una envoltura del motor de visualizaci\u00f3n Express para Handlebars. Dependiendo del uso, los usuarios de hbs pueden ser vulnerables a una vulnerabilidad de divulgaci\u00f3n de archivos. Actualmente no se presenta ning\u00fan parche para esta vulnerabilidad. hbs mezcla datos puros de plantillas con opciones de configuraci\u00f3n del motor mediante la API de renderizado Express. Al sobrescribir las opciones de configuraci\u00f3n internas, se puede desencadenar una vulnerabilidad de divulgaci\u00f3n de archivos en las aplicaciones posteriores. Para un ejemplo de PoC vea el GHSL-2021-020 referenciado."
+      },
+      "references": [
+        "https://securitylab.github.com/advisories/GHSL-2021-020-pillarjs-hbs/"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2026-142597:mongoose:4.2.4",
       "cve": "CVE-2026-142597",
       "package": "mongoose",
@@ -9813,28 +9789,6 @@
         "https://github.com/Automattic/mongoose/commit/c5483b71438ececde3a272feef65e14666614093",
         "https://github.com/Automattic/mongoose/commit/e68fc77a51cb5981ef107b823a19120bcd083404",
         "https://github.com/Automattic/mongoose/security/advisories/GHSA-5554-xpxf-j3jr"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2021-32822:hbs:4.0.4",
-      "cve": "CVE-2021-32822",
-      "package": "hbs",
-      "ecosystem": "npm",
-      "installed_version": "4.0.4",
-      "fixed_version": null,
-      "app": "nodejs-goof",
-      "cvss": 4.0,
-      "epss": 0.0099,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 11,
-      "priority_label": "low",
-      "summary": {
-        "en": "The npm hbs package is an Express view engine wrapper for Handlebars. Depending on usage, users of hbs may be vulnerable to a file disclosure vulnerability. There is currently no patch for this vulnerability. hbs mixes pure template data with engine configuration options through the Express render API. By overwriting internal configuration options a file disclosure vulnerability may be triggered in downstream applications. For an example PoC see the referenced GHSL-2021-020.",
-        "es": "El paquete npm hbs es una envoltura del motor de visualizaci\u00f3n Express para Handlebars. Dependiendo del uso, los usuarios de hbs pueden ser vulnerables a una vulnerabilidad de divulgaci\u00f3n de archivos. Actualmente no se presenta ning\u00fan parche para esta vulnerabilidad. hbs mezcla datos puros de plantillas con opciones de configuraci\u00f3n del motor mediante la API de renderizado Express. Al sobrescribir las opciones de configuraci\u00f3n internas, se puede desencadenar una vulnerabilidad de divulgaci\u00f3n de archivos en las aplicaciones posteriores. Para un ejemplo de PoC vea el GHSL-2021-020 referenciado."
-      },
-      "references": [
-        "https://securitylab.github.com/advisories/GHSL-2021-020-pillarjs-hbs/"
       ]
     },
     {
@@ -10206,6 +10160,30 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2026-102278:brace-expansion:1.1.11",
+      "cve": "CVE-2026-102278",
+      "package": "brace-expansion",
+      "ecosystem": "npm",
+      "installed_version": "1.1.11",
+      "fixed_version": "1.1.20",
+      "app": "nodejs-goof",
+      "cvss": 7.5,
+      "epss": 0.00491,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "The brace-expansion library generates arbitrary strings containing a common prefix and suffix. Prior to 1.1.20, 2.1.6, 3.0.8, and 5.0.11, deeply nested brace groups cause expand_() to recurse once per nesting level at comma-member and single-set expansion sites, exhausting the native stack before output limits can apply and potentially terminating the Node.js process. expand_ performs uncontrolled recursion for nested brace alternatives and single-part sets. deeply nested brace groups supplied as an untrusted pattern. expand_ is affected. expand is affected. Comma members is affected. Single set is affected. native stack exhaustion during nested sub-expansion. process-terminating denial of service. This issue is fixed in versions 1.1.20, 2.1.6, 3.0.8, and 5.0.11."
+      },
+      "references": [
+        "https://github.com/juliangruber/brace-expansion/commit/1efee7c397c191da6287a78ec19512476a966a7b",
+        "https://github.com/juliangruber/brace-expansion/commit/935d78f32f335b2ff76578e5c5e877d31ae9888c",
+        "https://github.com/juliangruber/brace-expansion/commit/de84f144e9816f30e25fc8179e2e1249ab6df0db",
+        "https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-qhr7-859c-m2p7"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2026-102276:brace-expansion:1.1.11",
       "cve": "CVE-2026-102276",
       "package": "brace-expansion",
@@ -10228,30 +10206,6 @@
         "https://github.com/juliangruber/brace-expansion/commit/5171e681c0922b7ae8bfaf9a331e309107be6edc",
         "https://github.com/juliangruber/brace-expansion/commit/6735c94873ca570bcdd6a0690033bdd3126379d3",
         "https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-6j4f-fj2g-mc7p"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2026-102278:brace-expansion:1.1.11",
-      "cve": "CVE-2026-102278",
-      "package": "brace-expansion",
-      "ecosystem": "npm",
-      "installed_version": "1.1.11",
-      "fixed_version": "1.1.20",
-      "app": "nodejs-goof",
-      "cvss": 7.5,
-      "epss": 0.00491,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "The brace-expansion library generates arbitrary strings containing a common prefix and suffix. Prior to 1.1.20, 2.1.6, 3.0.8, and 5.0.11, deeply nested brace groups cause expand_() to recurse once per nesting level at comma-member and single-set expansion sites, exhausting the native stack before output limits can apply and potentially terminating the Node.js process. expand_ performs uncontrolled recursion for nested brace alternatives and single-part sets. deeply nested brace groups supplied as an untrusted pattern. expand_ is affected. expand is affected. Comma members is affected. Single set is affected. native stack exhaustion during nested sub-expansion. process-terminating denial of service. This issue is fixed in versions 1.1.20, 2.1.6, 3.0.8, and 5.0.11."
-      },
-      "references": [
-        "https://github.com/juliangruber/brace-expansion/commit/1efee7c397c191da6287a78ec19512476a966a7b",
-        "https://github.com/juliangruber/brace-expansion/commit/935d78f32f335b2ff76578e5c5e877d31ae9888c",
-        "https://github.com/juliangruber/brace-expansion/commit/de84f144e9816f30e25fc8179e2e1249ab6df0db",
-        "https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-qhr7-859c-m2p7"
       ]
     },
     {
@@ -10919,6 +10873,31 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2025-60542:typeorm:0.2.24",
+      "cve": "CVE-2025-60542",
+      "package": "typeorm",
+      "ecosystem": "npm",
+      "installed_version": "0.2.24",
+      "fixed_version": "0.3.26",
+      "app": "nodejs-goof",
+      "cvss": 6.5,
+      "epss": 0.00267,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 16,
+      "priority_label": "low",
+      "summary": {
+        "en": "SQL Injection vulnerability in TypeORM before 0.3.26 via crafted request to repository.save or repository.update due to the sqlstring call using stringifyObjects default to false.",
+        "es": "Vulnerabilidad de inyecci\u00f3n SQL en TypeORM anterior a la 0.3.26 mediante una solicitud manipulada a repository.save o repository.update debido a la llamada a sqlstring con stringifyObjects por defecto en falso."
+      },
+      "references": [
+        "https://github.com/typeorm/typeorm/pull/11574",
+        "https://github.com/typeorm/typeorm/releases/tag/0.3.26",
+        "https://github.com/typeorm/typeorm/releases?q=security&expanded=true",
+        "https://medium.com/@alizada.cavad/cve-2025-60542-typeorm-mysql-sqli-0-3-25-a1b32bc60453"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2025-5889:brace-expansion:1.1.11",
       "cve": "CVE-2025-5889",
       "package": "brace-expansion",
@@ -10943,31 +10922,6 @@
         "https://vuldb.com/?ctiid.311660",
         "https://vuldb.com/?id.311660",
         "https://vuldb.com/?submit.585717"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2025-60542:typeorm:0.2.24",
-      "cve": "CVE-2025-60542",
-      "package": "typeorm",
-      "ecosystem": "npm",
-      "installed_version": "0.2.24",
-      "fixed_version": "0.3.26",
-      "app": "nodejs-goof",
-      "cvss": 6.5,
-      "epss": 0.00267,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 16,
-      "priority_label": "low",
-      "summary": {
-        "en": "SQL Injection vulnerability in TypeORM before 0.3.26 via crafted request to repository.save or repository.update due to the sqlstring call using stringifyObjects default to false.",
-        "es": "Vulnerabilidad de inyecci\u00f3n SQL en TypeORM anterior a la 0.3.26 mediante una solicitud manipulada a repository.save o repository.update debido a la llamada a sqlstring con stringifyObjects por defecto en falso."
-      },
-      "references": [
-        "https://github.com/typeorm/typeorm/pull/11574",
-        "https://github.com/typeorm/typeorm/releases/tag/0.3.26",
-        "https://github.com/typeorm/typeorm/releases?q=security&expanded=true",
-        "https://medium.com/@alizada.cavad/cve-2025-60542-typeorm-mysql-sqli-0-3-25-a1b32bc60453"
       ]
     },
     {
@@ -11520,12 +11474,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-20",
-      "findings_total": 394,
-      "critical": 3,
-      "high": 3
-    },
-    {
       "date": "2026-11-21",
       "findings_total": 394,
       "critical": 3,
@@ -11696,6 +11644,12 @@
     {
       "date": "2026-12-21",
       "findings_total": 414,
+      "critical": 3,
+      "high": 4
+    },
+    {
+      "date": "2026-12-22",
+      "findings_total": 412,
       "critical": 3,
       "high": 4
     }

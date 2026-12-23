@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:47:44.503212+00:00",
+  "generated_at": "2026-12-23T13:25:12.711697+00:00",
   "sources": {
     "kev": {
       "fetched": true,
@@ -7,11 +7,11 @@
     },
     "epss": {
       "fetched": true,
-      "entries": 347
+      "entries": 349
     },
     "nvd": {
       "fetched": true,
-      "entries": 348
+      "entries": 350
     }
   },
   "apps": [
@@ -1870,6 +1870,31 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2025-59681:django:4.2",
+      "cve": "CVE-2025-59681",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "4.2.25",
+      "app": "pygoat",
+      "cvss": 7.1,
+      "epss": 0.00715,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 18,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in Django 4.2 before 4.2.25, 5.1 before 5.1.13, and 5.2 before 5.2.7. QuerySet.annotate(), QuerySet.alias(), QuerySet.aggregate(), and QuerySet.extra() are subject to SQL injection in column aliases, when using a suitably crafted dictionary, with dictionary expansion, as the **kwargs passed to these methods (on MySQL and MariaDB).",
+        "es": "Se descubri\u00f3 un problema en Django 4.2 anterior a 4.2.25, 5.1 anterior a 5.1.13 y 5.2 anterior a 5.2.7. QuerySet.annotate(), QuerySet.alias(), QuerySet.aggregate() y QuerySet.extra() est\u00e1n sujetos a inyecci\u00f3n SQL en los alias de columna, al usar un diccionario adecuadamente dise\u00f1ado, con expansi\u00f3n de diccionario, como los kwargs pasados a estos m\u00e9todos (en MySQL y MariaDB)."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2025/oct/01/security-releases/",
+        "http://www.openwall.com/lists/oss-security/2025/10/01/3"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-112396:pillow:12.1.0",
       "cve": "CVE-2026-112396",
       "package": "pillow",
@@ -1916,31 +1941,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2025-59681:django:4.2",
-      "cve": "CVE-2025-59681",
-      "package": "django",
-      "ecosystem": "PyPI",
-      "installed_version": "4.2",
-      "fixed_version": "4.2.25",
-      "app": "pygoat",
-      "cvss": 7.1,
-      "epss": 0.00662,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 18,
-      "priority_label": "low",
-      "summary": {
-        "en": "An issue was discovered in Django 4.2 before 4.2.25, 5.1 before 5.1.13, and 5.2 before 5.2.7. QuerySet.annotate(), QuerySet.alias(), QuerySet.aggregate(), and QuerySet.extra() are subject to SQL injection in column aliases, when using a suitably crafted dictionary, with dictionary expansion, as the **kwargs passed to these methods (on MySQL and MariaDB).",
-        "es": "Se descubri\u00f3 un problema en Django 4.2 anterior a 4.2.25, 5.1 anterior a 5.1.13 y 5.2 anterior a 5.2.7. QuerySet.annotate(), QuerySet.alias(), QuerySet.aggregate() y QuerySet.extra() est\u00e1n sujetos a inyecci\u00f3n SQL en los alias de columna, al usar un diccionario adecuadamente dise\u00f1ado, con expansi\u00f3n de diccionario, como los kwargs pasados a estos m\u00e9todos (en MySQL y MariaDB)."
-      },
-      "references": [
-        "https://docs.djangoproject.com/en/dev/releases/security/",
-        "https://groups.google.com/g/django-announce",
-        "https://www.djangoproject.com/weblog/2025/oct/01/security-releases/",
-        "http://www.openwall.com/lists/oss-security/2025/10/01/3"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-112400:pillow:12.1.0",
       "cve": "CVE-2026-112400",
       "package": "pillow",
@@ -1964,29 +1964,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112894:pillow:12.1.0",
-      "cve": "CVE-2026-112894",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00594,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow takes quadratic time to reserve PDF object identifiers when saving many frames with save_all enabled. PdfParser.next_object_id() repeatedly rebuilds and scans all previously reserved identifiers for every object. An attacker can supply a multi-frame image, including a small APNG with a large declared frame count, to an application that converts it to a multipage PDF. This can consume excessive CPU and deny service. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/f6a852555f1a1bdff7781abf25f1a3b8bd6ce6cb",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jg86-v3jv-hrpm"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-112402:pillow:12.1.0",
       "cve": "CVE-2026-112402",
       "package": "pillow",
@@ -2007,6 +1984,29 @@
         "https://github.com/python-pillow/Pillow/commit/aafa6c75f7cdabb9f409a8aac7c780bea31d08d9",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-7mwm-ghpf-9vrm"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-112894:pillow:12.1.0",
+      "cve": "CVE-2026-112894",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00594,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow takes quadratic time to reserve PDF object identifiers when saving many frames with save_all enabled. PdfParser.next_object_id() repeatedly rebuilds and scans all previously reserved identifiers for every object. An attacker can supply a multi-frame image, including a small APNG with a large declared frame count, to an application that converts it to a multipage PDF. This can consume excessive CPU and deny service. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/f6a852555f1a1bdff7781abf25f1a3b8bd6ce6cb",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jg86-v3jv-hrpm"
       ]
     },
     {
@@ -2126,29 +2126,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-112399:pillow:12.1.0",
-      "cve": "CVE-2026-112399",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00573,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 8.1.0 until 13.0.0, Pillow can allocate an APNG disposal background at the full canvas size before applying the decompression-bomb check. A crafted APNG with a small first frame, a very large declared canvas, and background disposal or first-frame OP_PREVIOUS reaches PngImageFile._seek while Image.open() positions frame zero. The full-canvas allocation occurs inside Image.open() without requiring pixel loading or frame iteration. This can exhaust memory and deny service. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/f1acfc54c53502948d0d14121872061df931db48",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-5xm2-6676-qcp9"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-112406:pillow:12.1.0",
       "cve": "CVE-2026-112406",
       "package": "pillow",
@@ -2169,6 +2146,29 @@
         "https://github.com/python-pillow/Pillow/commit/b3ebf20c694f2f12537a629c30229a1d5a53f777",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-f2g6-542v-9j58"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-112399:pillow:12.1.0",
+      "cve": "CVE-2026-112399",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00573,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 8.1.0 until 13.0.0, Pillow can allocate an APNG disposal background at the full canvas size before applying the decompression-bomb check. A crafted APNG with a small first frame, a very large declared canvas, and background disposal or first-frame OP_PREVIOUS reaches PngImageFile._seek while Image.open() positions frame zero. The full-canvas allocation occurs inside Image.open() without requiring pixel loading or frame iteration. This can exhaust memory and deny service. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/f1acfc54c53502948d0d14121872061df931db48",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-5xm2-6676-qcp9"
       ]
     },
     {
@@ -3193,6 +3193,31 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2025-59682:django:4.2",
+      "cve": "CVE-2025-59682",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "4.2.25",
+      "app": "pygoat",
+      "cvss": 3.1,
+      "epss": 0.00975,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 8,
+      "priority_label": "low",
+      "summary": {
+        "en": "An issue was discovered in Django 4.2 before 4.2.25, 5.1 before 5.1.13, and 5.2 before 5.2.7. The django.utils.archive.extract() function, used by the \"startapp --template\" and \"startproject --template\" commands, allows partial directory traversal via an archive with file paths sharing a common prefix with the target directory.",
+        "es": "Se descubri\u00f3 un problema en Django 4.2 anterior a 4.2.25, 5.1 anterior a 5.1.13, y 5.2 anterior a 5.2.7. La funci\u00f3n django.utils.archive.extract(), utilizada por los comandos 'startapp --template' y 'startproject --template', permite un salto de directorio parcial a trav\u00e9s de un archivo con rutas de fichero que comparten un prefijo com\u00fan con el directorio objetivo."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2025/oct/01/security-releases/",
+        "http://www.openwall.com/lists/oss-security/2025/10/01/3"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2023-45803:urllib3:1.26.9",
       "cve": "CVE-2023-45803",
       "package": "urllib3",
@@ -3218,31 +3243,6 @@
         "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/PPDPLM6UUMN55ESPQWJFLLIZY4ZKCNRX/",
         "https://www.rfc-editor.org/rfc/rfc9110.html#name-get",
         "https://lists.debian.org/debian-lts-announce/2024/12/msg00020.html"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2025-59682:django:4.2",
-      "cve": "CVE-2025-59682",
-      "package": "django",
-      "ecosystem": "PyPI",
-      "installed_version": "4.2",
-      "fixed_version": "4.2.25",
-      "app": "pygoat",
-      "cvss": 3.1,
-      "epss": 0.00966,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 8,
-      "priority_label": "low",
-      "summary": {
-        "en": "An issue was discovered in Django 4.2 before 4.2.25, 5.1 before 5.1.13, and 5.2 before 5.2.7. The django.utils.archive.extract() function, used by the \"startapp --template\" and \"startproject --template\" commands, allows partial directory traversal via an archive with file paths sharing a common prefix with the target directory.",
-        "es": "Se descubri\u00f3 un problema en Django 4.2 anterior a 4.2.25, 5.1 anterior a 5.1.13, y 5.2 anterior a 5.2.7. La funci\u00f3n django.utils.archive.extract(), utilizada por los comandos 'startapp --template' y 'startproject --template', permite un salto de directorio parcial a trav\u00e9s de un archivo con rutas de fichero que comparten un prefijo com\u00fan con el directorio objetivo."
-      },
-      "references": [
-        "https://docs.djangoproject.com/en/dev/releases/security/",
-        "https://groups.google.com/g/django-announce",
-        "https://www.djangoproject.com/weblog/2025/oct/01/security-releases/",
-        "http://www.openwall.com/lists/oss-security/2025/10/01/3"
       ]
     },
     {
@@ -3317,6 +3317,31 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
+      "cve": "CVE-2026-59205",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "12.3.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00385,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image whose mode does not match the transform's declared output mode. This issue is fixed in version 12.3.0.",
+        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, la API ImageCms.ImageCmsTransform.apply(im, imOut) de Pillow puede desencadenar una corrupci\u00f3n controlada del heap nativo cuando el llamador suministra una imagen de salida cuyo modo no coincide con el modo de salida declarado de la transformaci\u00f3n. Este problema se ha corregido en la versi\u00f3n 12.3.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/a9ffc42bedf4fc0a7ef8d6486e7f9e81e3397721",
+        "https://github.com/python-pillow/Pillow/pull/9715",
+        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-59199:pillow:12.1.0",
       "cve": "CVE-2026-59199",
       "package": "pillow",
@@ -3364,31 +3389,6 @@
         "https://github.com/python-pillow/Pillow/pull/9718",
         "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jjj6-mw9f-p565"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
-      "cve": "CVE-2026-59205",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "12.3.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00385,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image whose mode does not match the transform's declared output mode. This issue is fixed in version 12.3.0.",
-        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, la API ImageCms.ImageCmsTransform.apply(im, imOut) de Pillow puede desencadenar una corrupci\u00f3n controlada del heap nativo cuando el llamador suministra una imagen de salida cuyo modo no coincide con el modo de salida declarado de la transformaci\u00f3n. Este problema se ha corregido en la versi\u00f3n 12.3.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/a9ffc42bedf4fc0a7ef8d6486e7f9e81e3397721",
-        "https://github.com/python-pillow/Pillow/pull/9715",
-        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
       ]
     },
     {
@@ -3904,30 +3904,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-96636:pillow:12.1.0",
-      "cve": "CVE-2026-96636",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 6.5,
-      "epss": 0.00364,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 17,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 13.0.0, MpoImageFile.seek() and DcxImageFile.seek() reparse later MPO or DCX frames and replace self._size without rerunning Image._decompression_bomb_check(). A crafted multi-frame image can use a tiny first frame to pass Image.open() and then declare an over-limit later frame. Normal frame iteration through seek(), load(), or ImageSequence.Iterator can decode that frame and commit hundreds of megabytes or more, causing memory-exhaustion denial of service. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/f1acfc54c53502948d0d14121872061df931db48",
-        "https://github.com/python-pillow/Pillow/pull/10011",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p8hx-v2p6-rp84"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-96638:pillow:12.1.0",
       "cve": "CVE-2026-96638",
       "package": "pillow",
@@ -3949,6 +3925,30 @@
         "https://github.com/python-pillow/Pillow/pull/10015",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-24rc-8hj2-v98c"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-96636:pillow:12.1.0",
+      "cve": "CVE-2026-96636",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 6.5,
+      "epss": 0.00364,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 13.0.0, MpoImageFile.seek() and DcxImageFile.seek() reparse later MPO or DCX frames and replace self._size without rerunning Image._decompression_bomb_check(). A crafted multi-frame image can use a tiny first frame to pass Image.open() and then declare an over-limit later frame. Normal frame iteration through seek(), load(), or ImageSequence.Iterator can decode that frame and commit hundreds of megabytes or more, causing memory-exhaustion denial of service. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/f1acfc54c53502948d0d14121872061df931db48",
+        "https://github.com/python-pillow/Pillow/pull/10011",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p8hx-v2p6-rp84"
       ]
     },
     {
@@ -4364,6 +4364,28 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-137940:pillow:12.1.0",
+      "cve": "CVE-2026-137940",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": null,
+      "app": "pygoat",
+      "cvss": 4.7,
+      "epss": 0.00235,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 12,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow before 13.1.0 contains an integer overflow in the ImageMath integer divide and modulo operators (DIV_I and MOD_I in src/_imagingmath.c), which guard only against a zero divisor, so dividing INT32_MIN by -1 raises a hardware divide exception. Attackers can supply a crafted TIFF that decodes to a mode I image containing INT32_MIN, crashing applications that run an ImageMath divide or modulo with a -1 operand on it."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-rr9w-vmjp-9cg9"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-113593:django:4.2",
       "cve": "CVE-2026-113593",
       "package": "django",
@@ -4487,6 +4509,30 @@
         "https://github.com/django/django/commit/ff27883ca055aa9ab23015b50674a5b10dfe5a41",
         "https://groups.google.com/g/django-announce",
         "https://www.djangoproject.com/weblog/2026/oct/06/security-releases/"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-112307:sqlparse:0.3.1",
+      "cve": "CVE-2026-112307",
+      "package": "sqlparse",
+      "ecosystem": "PyPI",
+      "installed_version": "0.3.1",
+      "fixed_version": "0.6.1",
+      "app": "pygoat",
+      "cvss": 7.3,
+      "epss": 0.00198,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 18,
+      "priority_label": "low",
+      "summary": {
+        "en": "sqlparse through 0.6.0 contains a PHP code injection vulnerability that allows attackers to inject PHP expressions by supplying SQL text containing unescaped dollar signs. Attackers can embed ${expr} or {${expr}} sequences that OutputPHPFilter places in double-quoted strings, executing arbitrary PHP code when the generated snippet runs."
+      },
+      "references": [
+        "https://github.com/andialbrecht/sqlparse/blob/0.6.0/sqlparse/filters/output.py",
+        "https://github.com/andialbrecht/sqlparse/pull/930",
+        "https://www.vulncheck.com/advisories/sqlparse-through-0.6.0-php-code-injection-via-output-format-php",
+        "http://www.openwall.com/lists/oss-security/2026/11/10/20"
       ]
     },
     {
@@ -6168,7 +6214,7 @@
       "fixed_version": "1.12.1",
       "app": "nodejs-goof",
       "cvss": 3.3,
-      "epss": 0.042,
+      "epss": 0.04251,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 11,
@@ -7870,80 +7916,6 @@
       ]
     },
     {
-      "id": "nodejs-goof:CVE-2021-23343:path-parse:1.0.5",
-      "cve": "CVE-2021-23343",
-      "package": "path-parse",
-      "ecosystem": "npm",
-      "installed_version": "1.0.5",
-      "fixed_version": "1.0.7",
-      "app": "nodejs-goof",
-      "cvss": 5.3,
-      "epss": 0.02218,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 15,
-      "priority_label": "low",
-      "summary": {
-        "en": "All versions of package path-parse are vulnerable to Regular Expression Denial of Service (ReDoS) via splitDeviceRe, splitTailRe, and splitPathRe regular expressions. ReDoS exhibits polynomial worst-case time complexity.",
-        "es": "Todas las versiones del paquete path-parse son vulnerables a una Denegaci\u00f3n de Servicio de Expresiones Regulares (ReDoS) por medio de las expresiones regulares splitDeviceRe, splitTailRe y splitPathRe.&#xa0;ReDoS exhibe complejidad de tiempo polinomial en el peor de los casos"
-      },
-      "references": [
-        "https://github.com/jbgutierrez/path-parse/issues/8",
-        "https://lists.apache.org/thread.html/r6a32cb3eda3b19096ad48ef1e7aa8f26e005f2f63765abb69ce08b85%40%3Cdev.myfaces.apache.org%3E",
-        "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSNPM-1279028",
-        "https://snyk.io/vuln/SNYK-JS-PATHPARSE-1077067"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2020-8244:bl:2.2.0",
-      "cve": "CVE-2020-8244",
-      "package": "bl",
-      "ecosystem": "npm",
-      "installed_version": "2.2.0",
-      "fixed_version": "2.2.1",
-      "app": "nodejs-goof",
-      "cvss": 6.5,
-      "epss": 0.0196,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 18,
-      "priority_label": "low",
-      "summary": {
-        "en": "A buffer over-read vulnerability exists in bl <4.0.3, <3.0.1, <2.2.1, and <1.2.3 which could allow an attacker to supply user input (even typed) that if it ends up in consume() argument and can become negative, the BufferList state can be corrupted, tricking it into exposing uninitialized memory via regular .slice() calls.",
-        "es": "Se presenta una vulnerabilidad de lectura excesiva del b\u00fafer en bl versiones anteriores a 4.0.3, versiones anteriores a 3.0.1, versiones anteriores a 2.2.1 versiones anteriores a 1.2.3 que podr\u00eda permitir a un atacante suministrar informaci\u00f3n del usuario (incluso escrita) que si termina en el argumento de consume() y puede volverse negativa, el estado de BufferList puede estar corrupto, enga\u00f1\u00e1ndolo para que exponga la memoria no inicializada por medio de llamadas regulares de .slice()"
-      },
-      "references": [
-        "https://hackerone.com/reports/966347",
-        "https://lists.debian.org/debian-lts-announce/2021/06/msg00028.html"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2024-4068:braces:2.3.2",
-      "cve": "CVE-2024-4068",
-      "package": "braces",
-      "ecosystem": "npm",
-      "installed_version": "2.3.2",
-      "fixed_version": "3.0.3",
-      "app": "nodejs-goof",
-      "cvss": 7.5,
-      "epss": 0.01471,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 20,
-      "priority_label": "medium",
-      "summary": {
-        "en": "The NPM package `braces`, versions prior to 3.0.3, fails to limit the number of characters it can handle, which could lead to Memory Exhaustion. In `lib/parse.js,` if a malicious user sends \"imbalanced braces\" as input, the parsing will enter a loop, which will cause the program to start allocating heap memory without freeing it at any moment of the loop. Eventually, the JavaScript heap limit is reached, and the program will crash.",
-        "es": "El paquete NPM \"braces\" no limita la cantidad de caracteres que puede manejar, lo que podr\u00eda provocar agotamiento de la memoria. En `lib/parse.js`, si un usuario malintencionado env\u00eda \"imbalanced braces\" como entrada, el an\u00e1lisis entrar\u00e1 en un bucle, lo que har\u00e1 que el programa comience a asignar memoria de mont\u00f3n sin liberarla en ning\u00fan momento del bucle. Finalmente, se alcanza el l\u00edmite del mont\u00f3n de JavaScript y el programa fallar\u00e1."
-      },
-      "references": [
-        "https://devhub.checkmarx.com/cve-details/CVE-2024-4068/",
-        "https://github.com/micromatch/braces/commit/415d660c3002d1ab7e63dbf490c9851da80596ff",
-        "https://github.com/micromatch/braces/issues/35",
-        "https://github.com/micromatch/braces/pull/37",
-        "https://github.com/micromatch/braces/pull/40"
-      ]
-    },
-    {
       "id": "nodejs-goof:CVE-2025-13465:lodash:4.17.10",
       "cve": "CVE-2025-13465",
       "package": "lodash",
@@ -7952,7 +7924,7 @@
       "fixed_version": "4.17.23",
       "app": "nodejs-goof",
       "cvss": 5.3,
-      "epss": 0.01823,
+      "epss": 0.01953,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 15,
@@ -8062,7 +8034,7 @@
       "fixed_version": "4.17.23",
       "app": "nodejs-goof",
       "cvss": 5.3,
-      "epss": 0.01823,
+      "epss": 0.01953,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 15,
@@ -8172,7 +8144,7 @@
       "fixed_version": "4.17.23",
       "app": "nodejs-goof",
       "cvss": 5.3,
-      "epss": 0.01823,
+      "epss": 0.01953,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 15,
@@ -8271,6 +8243,80 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2431740",
         "https://cert-portal.siemens.com/productcert/html/ssa-253495.html",
         "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-13465.json"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2021-23343:path-parse:1.0.5",
+      "cve": "CVE-2021-23343",
+      "package": "path-parse",
+      "ecosystem": "npm",
+      "installed_version": "1.0.5",
+      "fixed_version": "1.0.7",
+      "app": "nodejs-goof",
+      "cvss": 5.3,
+      "epss": 0.02218,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 15,
+      "priority_label": "low",
+      "summary": {
+        "en": "All versions of package path-parse are vulnerable to Regular Expression Denial of Service (ReDoS) via splitDeviceRe, splitTailRe, and splitPathRe regular expressions. ReDoS exhibits polynomial worst-case time complexity.",
+        "es": "Todas las versiones del paquete path-parse son vulnerables a una Denegaci\u00f3n de Servicio de Expresiones Regulares (ReDoS) por medio de las expresiones regulares splitDeviceRe, splitTailRe y splitPathRe.&#xa0;ReDoS exhibe complejidad de tiempo polinomial en el peor de los casos"
+      },
+      "references": [
+        "https://github.com/jbgutierrez/path-parse/issues/8",
+        "https://lists.apache.org/thread.html/r6a32cb3eda3b19096ad48ef1e7aa8f26e005f2f63765abb69ce08b85%40%3Cdev.myfaces.apache.org%3E",
+        "https://snyk.io/vuln/SNYK-JAVA-ORGWEBJARSNPM-1279028",
+        "https://snyk.io/vuln/SNYK-JS-PATHPARSE-1077067"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2020-8244:bl:2.2.0",
+      "cve": "CVE-2020-8244",
+      "package": "bl",
+      "ecosystem": "npm",
+      "installed_version": "2.2.0",
+      "fixed_version": "2.2.1",
+      "app": "nodejs-goof",
+      "cvss": 6.5,
+      "epss": 0.0196,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 18,
+      "priority_label": "low",
+      "summary": {
+        "en": "A buffer over-read vulnerability exists in bl <4.0.3, <3.0.1, <2.2.1, and <1.2.3 which could allow an attacker to supply user input (even typed) that if it ends up in consume() argument and can become negative, the BufferList state can be corrupted, tricking it into exposing uninitialized memory via regular .slice() calls.",
+        "es": "Se presenta una vulnerabilidad de lectura excesiva del b\u00fafer en bl versiones anteriores a 4.0.3, versiones anteriores a 3.0.1, versiones anteriores a 2.2.1 versiones anteriores a 1.2.3 que podr\u00eda permitir a un atacante suministrar informaci\u00f3n del usuario (incluso escrita) que si termina en el argumento de consume() y puede volverse negativa, el estado de BufferList puede estar corrupto, enga\u00f1\u00e1ndolo para que exponga la memoria no inicializada por medio de llamadas regulares de .slice()"
+      },
+      "references": [
+        "https://hackerone.com/reports/966347",
+        "https://lists.debian.org/debian-lts-announce/2021/06/msg00028.html"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2024-4068:braces:2.3.2",
+      "cve": "CVE-2024-4068",
+      "package": "braces",
+      "ecosystem": "npm",
+      "installed_version": "2.3.2",
+      "fixed_version": "3.0.3",
+      "app": "nodejs-goof",
+      "cvss": 7.5,
+      "epss": 0.01471,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 20,
+      "priority_label": "medium",
+      "summary": {
+        "en": "The NPM package `braces`, versions prior to 3.0.3, fails to limit the number of characters it can handle, which could lead to Memory Exhaustion. In `lib/parse.js,` if a malicious user sends \"imbalanced braces\" as input, the parsing will enter a loop, which will cause the program to start allocating heap memory without freeing it at any moment of the loop. Eventually, the JavaScript heap limit is reached, and the program will crash.",
+        "es": "El paquete NPM \"braces\" no limita la cantidad de caracteres que puede manejar, lo que podr\u00eda provocar agotamiento de la memoria. En `lib/parse.js`, si un usuario malintencionado env\u00eda \"imbalanced braces\" como entrada, el an\u00e1lisis entrar\u00e1 en un bucle, lo que har\u00e1 que el programa comience a asignar memoria de mont\u00f3n sin liberarla en ning\u00fan momento del bucle. Finalmente, se alcanza el l\u00edmite del mont\u00f3n de JavaScript y el programa fallar\u00e1."
+      },
+      "references": [
+        "https://devhub.checkmarx.com/cve-details/CVE-2024-4068/",
+        "https://github.com/micromatch/braces/commit/415d660c3002d1ab7e63dbf490c9851da80596ff",
+        "https://github.com/micromatch/braces/issues/35",
+        "https://github.com/micromatch/braces/pull/37",
+        "https://github.com/micromatch/braces/pull/40"
       ]
     },
     {
@@ -10160,30 +10206,6 @@
       ]
     },
     {
-      "id": "nodejs-goof:CVE-2026-102278:brace-expansion:1.1.11",
-      "cve": "CVE-2026-102278",
-      "package": "brace-expansion",
-      "ecosystem": "npm",
-      "installed_version": "1.1.11",
-      "fixed_version": "1.1.20",
-      "app": "nodejs-goof",
-      "cvss": 7.5,
-      "epss": 0.00491,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "The brace-expansion library generates arbitrary strings containing a common prefix and suffix. Prior to 1.1.20, 2.1.6, 3.0.8, and 5.0.11, deeply nested brace groups cause expand_() to recurse once per nesting level at comma-member and single-set expansion sites, exhausting the native stack before output limits can apply and potentially terminating the Node.js process. expand_ performs uncontrolled recursion for nested brace alternatives and single-part sets. deeply nested brace groups supplied as an untrusted pattern. expand_ is affected. expand is affected. Comma members is affected. Single set is affected. native stack exhaustion during nested sub-expansion. process-terminating denial of service. This issue is fixed in versions 1.1.20, 2.1.6, 3.0.8, and 5.0.11."
-      },
-      "references": [
-        "https://github.com/juliangruber/brace-expansion/commit/1efee7c397c191da6287a78ec19512476a966a7b",
-        "https://github.com/juliangruber/brace-expansion/commit/935d78f32f335b2ff76578e5c5e877d31ae9888c",
-        "https://github.com/juliangruber/brace-expansion/commit/de84f144e9816f30e25fc8179e2e1249ab6df0db",
-        "https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-qhr7-859c-m2p7"
-      ]
-    },
-    {
       "id": "nodejs-goof:CVE-2026-102276:brace-expansion:1.1.11",
       "cve": "CVE-2026-102276",
       "package": "brace-expansion",
@@ -10206,6 +10228,30 @@
         "https://github.com/juliangruber/brace-expansion/commit/5171e681c0922b7ae8bfaf9a331e309107be6edc",
         "https://github.com/juliangruber/brace-expansion/commit/6735c94873ca570bcdd6a0690033bdd3126379d3",
         "https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-6j4f-fj2g-mc7p"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2026-102278:brace-expansion:1.1.11",
+      "cve": "CVE-2026-102278",
+      "package": "brace-expansion",
+      "ecosystem": "npm",
+      "installed_version": "1.1.11",
+      "fixed_version": "1.1.20",
+      "app": "nodejs-goof",
+      "cvss": 7.5,
+      "epss": 0.00491,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "The brace-expansion library generates arbitrary strings containing a common prefix and suffix. Prior to 1.1.20, 2.1.6, 3.0.8, and 5.0.11, deeply nested brace groups cause expand_() to recurse once per nesting level at comma-member and single-set expansion sites, exhausting the native stack before output limits can apply and potentially terminating the Node.js process. expand_ performs uncontrolled recursion for nested brace alternatives and single-part sets. deeply nested brace groups supplied as an untrusted pattern. expand_ is affected. expand is affected. Comma members is affected. Single set is affected. native stack exhaustion during nested sub-expansion. process-terminating denial of service. This issue is fixed in versions 1.1.20, 2.1.6, 3.0.8, and 5.0.11."
+      },
+      "references": [
+        "https://github.com/juliangruber/brace-expansion/commit/1efee7c397c191da6287a78ec19512476a966a7b",
+        "https://github.com/juliangruber/brace-expansion/commit/935d78f32f335b2ff76578e5c5e877d31ae9888c",
+        "https://github.com/juliangruber/brace-expansion/commit/de84f144e9816f30e25fc8179e2e1249ab6df0db",
+        "https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-qhr7-859c-m2p7"
       ]
     },
     {
@@ -11474,12 +11520,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-21",
-      "findings_total": 394,
-      "critical": 3,
-      "high": 3
-    },
-    {
       "date": "2026-11-22",
       "findings_total": 394,
       "critical": 3,
@@ -11650,6 +11690,12 @@
     {
       "date": "2026-12-22",
       "findings_total": 412,
+      "critical": 3,
+      "high": 4
+    },
+    {
+      "date": "2026-12-23",
+      "findings_total": 414,
       "critical": 3,
       "high": 4
     }

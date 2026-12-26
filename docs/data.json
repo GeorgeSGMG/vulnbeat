@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:23:48.109570+00:00",
+  "generated_at": "2026-12-26T12:43:54.468867+00:00",
   "sources": {
     "kev": {
       "fetched": true,
@@ -2924,7 +2924,7 @@
       "fixed_version": "2.13.0",
       "app": "pygoat",
       "cvss": 7.4,
-      "epss": 0.00427,
+      "epss": 0.00434,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 19,
@@ -2975,30 +2975,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2025-14550:django:4.2",
-      "cve": "CVE-2025-14550",
-      "package": "django",
-      "ecosystem": "PyPI",
-      "installed_version": "4.2",
-      "fixed_version": "4.2.28",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.01112,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 20,
-      "priority_label": "medium",
-      "summary": {
-        "en": "An issue was discovered in 6.0 before 6.0.2, 5.2 before 5.2.11, and 4.2 before 4.2.28.\n`ASGIRequest` allows a remote attacker to cause a potential denial-of-service via a crafted request with multiple duplicate headers.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Jiyong Yang for reporting this issue.",
-        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.2, 5.2 anterior a 5.2.11 y 4.2 anterior a 4.2.28.\n'ASGIRequest' permite a un atacante remoto causar una posible denegaci\u00f3n de servicio mediante una solicitud manipulada con m\u00faltiples encabezados duplicados.\nSeries de Django anteriores y no compatibles (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n podr\u00edan verse afectadas.\nDjango desea agradecer a Jiyong Yang por informar sobre este problema."
-      },
-      "references": [
-        "https://docs.djangoproject.com/en/dev/releases/security/",
-        "https://groups.google.com/g/django-announce",
-        "https://www.djangoproject.com/weblog/2026/feb/03/security-releases/"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-1285:django:4.2",
       "cve": "CVE-2026-1285",
       "package": "django",
@@ -3015,6 +2991,30 @@
       "summary": {
         "en": "An issue was discovered in 6.0 before 6.0.2, 5.2 before 5.2.11, and 4.2 before 4.2.28.\n`django.utils.text.Truncator.chars()` and `Truncator.words()` methods (with `html=True`) and the `truncatechars_html` and `truncatewords_html` template filters allow a remote attacker to cause a potential denial-of-service via crafted inputs containing a large number of unmatched HTML end tags.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Seokchan Yoon for reporting this issue.",
         "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.2, 5.2 anterior a 5.2.11 y 4.2 anterior a 4.2.28.\nLos m\u00e9todos 'django.utils.text.Truncator.chars()' y 'Truncator.words()' (con 'html=True') y los filtros de plantilla 'truncatechars_html' y 'truncatewords_html' permiten a un atacante remoto causar una potencial denegaci\u00f3n de servicio mediante entradas manipuladas que contienen un gran n\u00famero de etiquetas de cierre HTML no coincidentes.\nSeries de Django anteriores y sin soporte (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n pueden verse afectadas.\nDjango desea agradecer a Seokchan Yoon por informar de este problema."
+      },
+      "references": [
+        "https://docs.djangoproject.com/en/dev/releases/security/",
+        "https://groups.google.com/g/django-announce",
+        "https://www.djangoproject.com/weblog/2026/feb/03/security-releases/"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2025-14550:django:4.2",
+      "cve": "CVE-2025-14550",
+      "package": "django",
+      "ecosystem": "PyPI",
+      "installed_version": "4.2",
+      "fixed_version": "4.2.28",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.01112,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 20,
+      "priority_label": "medium",
+      "summary": {
+        "en": "An issue was discovered in 6.0 before 6.0.2, 5.2 before 5.2.11, and 4.2 before 4.2.28.\n`ASGIRequest` allows a remote attacker to cause a potential denial-of-service via a crafted request with multiple duplicate headers.\nEarlier, unsupported Django series (such as 5.0.x, 4.1.x, and 3.2.x) were not evaluated and may also be affected.\nDjango would like to thank Jiyong Yang for reporting this issue.",
+        "es": "Se descubri\u00f3 un problema en 6.0 anterior a 6.0.2, 5.2 anterior a 5.2.11 y 4.2 anterior a 4.2.28.\n'ASGIRequest' permite a un atacante remoto causar una posible denegaci\u00f3n de servicio mediante una solicitud manipulada con m\u00faltiples encabezados duplicados.\nSeries de Django anteriores y no compatibles (como 5.0.x, 4.1.x y 3.2.x) no fueron evaluadas y tambi\u00e9n podr\u00edan verse afectadas.\nDjango desea agradecer a Jiyong Yang por informar sobre este problema."
       },
       "references": [
         "https://docs.djangoproject.com/en/dev/releases/security/",
@@ -3317,6 +3317,31 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
+      "cve": "CVE-2026-59205",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "12.3.0",
+      "app": "pygoat",
+      "cvss": 7.5,
+      "epss": 0.00385,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 19,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image whose mode does not match the transform's declared output mode. This issue is fixed in version 12.3.0.",
+        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, la API ImageCms.ImageCmsTransform.apply(im, imOut) de Pillow puede desencadenar una corrupci\u00f3n controlada del heap nativo cuando el llamador suministra una imagen de salida cuyo modo no coincide con el modo de salida declarado de la transformaci\u00f3n. Este problema se ha corregido en la versi\u00f3n 12.3.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/a9ffc42bedf4fc0a7ef8d6486e7f9e81e3397721",
+        "https://github.com/python-pillow/Pillow/pull/9715",
+        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-59199:pillow:12.1.0",
       "cve": "CVE-2026-59199",
       "package": "pillow",
@@ -3364,31 +3389,6 @@
         "https://github.com/python-pillow/Pillow/pull/9718",
         "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-jjj6-mw9f-p565"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2026-59205:pillow:12.1.0",
-      "cve": "CVE-2026-59205",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "12.3.0",
-      "app": "pygoat",
-      "cvss": 7.5,
-      "epss": 0.00385,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 19,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 12.3.0, Pillow's ImageCms.ImageCmsTransform.apply(im, imOut) API can trigger controlled native heap corruption when the caller supplies an output image whose mode does not match the transform's declared output mode. This issue is fixed in version 12.3.0.",
-        "es": "Pillow es una biblioteca de procesamiento de im\u00e1genes de Python. Antes de la versi\u00f3n 12.3.0, la API ImageCms.ImageCmsTransform.apply(im, imOut) de Pillow puede desencadenar una corrupci\u00f3n controlada del heap nativo cuando el llamador suministra una imagen de salida cuyo modo no coincide con el modo de salida declarado de la transformaci\u00f3n. Este problema se ha corregido en la versi\u00f3n 12.3.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/a9ffc42bedf4fc0a7ef8d6486e7f9e81e3397721",
-        "https://github.com/python-pillow/Pillow/pull/9715",
-        "https://github.com/python-pillow/Pillow/releases/tag/12.3.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-9hw9-ch79-4vh6"
       ]
     },
     {
@@ -3485,30 +3485,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-96643:pillow:12.1.0",
-      "cve": "CVE-2026-96643",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 6.5,
-      "epss": 0.00373,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 17,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. From 11.0.0 until 13.0.0, Exif.load() in src/PIL/Image.py repeatedly slices the remaining EXIF data while it begins with the six-byte Exif header. src/PIL/PngImagePlugin.py accepts an uncapped PNG eXIf chunk, so a file filled with repeated headers causes a new shrinking copy on every iteration and quadratic CPU work. The condition is reachable through Image.getexif(), Image._getexif(), and ImageOps.exif_transpose(), including common photo-upload rotation workflows. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/806e38381c781f32bbd22f4cd026678acd40fd6c",
-        "https://github.com/python-pillow/Pillow/pull/10073",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-g4qv-2jxx-769h"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-96637:pillow:12.1.0",
       "cve": "CVE-2026-96637",
       "package": "pillow",
@@ -3530,6 +3506,30 @@
         "https://github.com/python-pillow/Pillow/pull/10076",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-g842-9rc4-69pw"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-96643:pillow:12.1.0",
+      "cve": "CVE-2026-96643",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 6.5,
+      "epss": 0.00373,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. From 11.0.0 until 13.0.0, Exif.load() in src/PIL/Image.py repeatedly slices the remaining EXIF data while it begins with the six-byte Exif header. src/PIL/PngImagePlugin.py accepts an uncapped PNG eXIf chunk, so a file filled with repeated headers causes a new shrinking copy on every iteration and quadratic CPU work. The condition is reachable through Image.getexif(), Image._getexif(), and ImageOps.exif_transpose(), including common photo-upload rotation workflows. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/806e38381c781f32bbd22f4cd026678acd40fd6c",
+        "https://github.com/python-pillow/Pillow/pull/10073",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-g4qv-2jxx-769h"
       ]
     },
     {
@@ -3904,30 +3904,6 @@
       ]
     },
     {
-      "id": "pygoat:CVE-2026-96636:pillow:12.1.0",
-      "cve": "CVE-2026-96636",
-      "package": "pillow",
-      "ecosystem": "PyPI",
-      "installed_version": "12.1.0",
-      "fixed_version": "13.0.0",
-      "app": "pygoat",
-      "cvss": 6.5,
-      "epss": 0.00364,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 17,
-      "priority_label": "low",
-      "summary": {
-        "en": "Pillow is a Python imaging library. Prior to 13.0.0, MpoImageFile.seek() and DcxImageFile.seek() reparse later MPO or DCX frames and replace self._size without rerunning Image._decompression_bomb_check(). A crafted multi-frame image can use a tiny first frame to pass Image.open() and then declare an over-limit later frame. Normal frame iteration through seek(), load(), or ImageSequence.Iterator can decode that frame and commit hundreds of megabytes or more, causing memory-exhaustion denial of service. This issue is fixed in version 13.0.0."
-      },
-      "references": [
-        "https://github.com/python-pillow/Pillow/commit/f1acfc54c53502948d0d14121872061df931db48",
-        "https://github.com/python-pillow/Pillow/pull/10011",
-        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
-        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p8hx-v2p6-rp84"
-      ]
-    },
-    {
       "id": "pygoat:CVE-2026-96638:pillow:12.1.0",
       "cve": "CVE-2026-96638",
       "package": "pillow",
@@ -3973,6 +3949,30 @@
         "https://github.com/python-pillow/Pillow/pull/10010",
         "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
         "https://github.com/python-pillow/Pillow/security/advisories/GHSA-4rm8-3hmm-39fg"
+      ]
+    },
+    {
+      "id": "pygoat:CVE-2026-96636:pillow:12.1.0",
+      "cve": "CVE-2026-96636",
+      "package": "pillow",
+      "ecosystem": "PyPI",
+      "installed_version": "12.1.0",
+      "fixed_version": "13.0.0",
+      "app": "pygoat",
+      "cvss": 6.5,
+      "epss": 0.00364,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 17,
+      "priority_label": "low",
+      "summary": {
+        "en": "Pillow is a Python imaging library. Prior to 13.0.0, MpoImageFile.seek() and DcxImageFile.seek() reparse later MPO or DCX frames and replace self._size without rerunning Image._decompression_bomb_check(). A crafted multi-frame image can use a tiny first frame to pass Image.open() and then declare an over-limit later frame. Normal frame iteration through seek(), load(), or ImageSequence.Iterator can decode that frame and commit hundreds of megabytes or more, causing memory-exhaustion denial of service. This issue is fixed in version 13.0.0."
+      },
+      "references": [
+        "https://github.com/python-pillow/Pillow/commit/f1acfc54c53502948d0d14121872061df931db48",
+        "https://github.com/python-pillow/Pillow/pull/10011",
+        "https://github.com/python-pillow/Pillow/releases/tag/13.0.0",
+        "https://github.com/python-pillow/Pillow/security/advisories/GHSA-p8hx-v2p6-rp84"
       ]
     },
     {
@@ -4271,6 +4271,28 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-48524:pyjwt:2.4.0",
+      "cve": "CVE-2026-48524",
+      "package": "pyjwt",
+      "ecosystem": "PyPI",
+      "installed_version": "2.4.0",
+      "fixed_version": "2.13.0",
+      "app": "pygoat",
+      "cvss": 3.7,
+      "epss": 0.00407,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 10,
+      "priority_label": "low",
+      "summary": {
+        "en": "PyJWT is a JSON Web Token implementation in Python. Prior to 2.13.0, PyJWKClient.get_signing_key() forces a fresh HTTP request to the JWKS endpoint for every JWT with an unknown kid value, with no rate limiting. Since kid comes from the unverified token header, an attacker can trigger unlimited outbound requests. The vulnerability surfaces only when a JWKS fetch fails; an attacker can attempt to provoke that with sustained unknown-kid traffic, but the outcome depends on upstream JWKS-endpoint behavior (rate limiting, transient errors) which is beyond the attacker's control. This vulnerability is fixed in 2.13.0.",
+        "es": "PyJWT es una implementaci\u00f3n de JSON Web Token en Python. Antes de la versi\u00f3n 2.13.0, PyJWKClient.get_signing_key() fuerza una nueva solicitud HTTP al endpoint JWKS para cada JWT con un valor kid desconocido, sin limitaci\u00f3n de tasa. Dado que kid proviene del encabezado del token no verificado, un atacante puede desencadenar solicitudes salientes ilimitadas. La vulnerabilidad solo se manifiesta cuando una obtenci\u00f3n de JWKS falla; un atacante puede intentar provocar eso con tr\u00e1fico sostenido de kid desconocido, pero el resultado depende del comportamiento del endpoint JWKS ascendente (limitaci\u00f3n de tasa, errores transitorios) lo cual est\u00e1 fuera del control del atacante. Esta vulnerabilidad est\u00e1 corregida en la versi\u00f3n 2.13.0."
+      },
+      "references": [
+        "https://github.com/jpadilla/pyjwt/security/advisories/GHSA-fhv5-28vv-h8m8"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2024-5569:zipp:3.8.0",
       "cve": "CVE-2024-5569",
       "package": "zipp",
@@ -4315,28 +4337,6 @@
         "https://docs.djangoproject.com/en/dev/releases/security/",
         "https://groups.google.com/g/django-announce",
         "https://www.djangoproject.com/weblog/2026/apr/07/security-releases/"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2026-48524:pyjwt:2.4.0",
-      "cve": "CVE-2026-48524",
-      "package": "pyjwt",
-      "ecosystem": "PyPI",
-      "installed_version": "2.4.0",
-      "fixed_version": "2.13.0",
-      "app": "pygoat",
-      "cvss": 3.7,
-      "epss": 0.004,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 10,
-      "priority_label": "low",
-      "summary": {
-        "en": "PyJWT is a JSON Web Token implementation in Python. Prior to 2.13.0, PyJWKClient.get_signing_key() forces a fresh HTTP request to the JWKS endpoint for every JWT with an unknown kid value, with no rate limiting. Since kid comes from the unverified token header, an attacker can trigger unlimited outbound requests. The vulnerability surfaces only when a JWKS fetch fails; an attacker can attempt to provoke that with sustained unknown-kid traffic, but the outcome depends on upstream JWKS-endpoint behavior (rate limiting, transient errors) which is beyond the attacker's control. This vulnerability is fixed in 2.13.0.",
-        "es": "PyJWT es una implementaci\u00f3n de JSON Web Token en Python. Antes de la versi\u00f3n 2.13.0, PyJWKClient.get_signing_key() fuerza una nueva solicitud HTTP al endpoint JWKS para cada JWT con un valor kid desconocido, sin limitaci\u00f3n de tasa. Dado que kid proviene del encabezado del token no verificado, un atacante puede desencadenar solicitudes salientes ilimitadas. La vulnerabilidad solo se manifiesta cuando una obtenci\u00f3n de JWKS falla; un atacante puede intentar provocar eso con tr\u00e1fico sostenido de kid desconocido, pero el resultado depende del comportamiento del endpoint JWKS ascendente (limitaci\u00f3n de tasa, errores transitorios) lo cual est\u00e1 fuera del control del atacante. Esta vulnerabilidad est\u00e1 corregida en la versi\u00f3n 2.13.0."
-      },
-      "references": [
-        "https://github.com/jpadilla/pyjwt/security/advisories/GHSA-fhv5-28vv-h8m8"
       ]
     },
     {
@@ -4631,6 +4631,28 @@
       ]
     },
     {
+      "id": "pygoat:CVE-2026-48522:pyjwt:2.4.0",
+      "cve": "CVE-2026-48522",
+      "package": "pyjwt",
+      "ecosystem": "PyPI",
+      "installed_version": "2.4.0",
+      "fixed_version": "2.13.0",
+      "app": "pygoat",
+      "cvss": 4.2,
+      "epss": 0.00217,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 11,
+      "priority_label": "low",
+      "summary": {
+        "en": "PyJWT is a JSON Web Token implementation in Python. Prior to 2.13.0, PyJWKClient passes its uri argument directly to urllib.request.urlopen() which uses Python stdlib's default OpenerDirector registering HTTPHandler, HTTPSHandler, FTPHandler, FileHandler, and DataHandler. There is currently no documented option to restrict which schemes PyJWKClient will fetch. If an application's jku URL ingestion path accepts attacker-influenced URLs (e.g., from JWT header, configuration file, OAuth flow parameter), the attacker can cause PyJWKClient to read arbitrary local files via file:// (SSRF on local filesystem), cause PyJWKClient to attempt FTP / data-URI fetches (broader SSRF surface), or forge tokens that PyJWT verifies as valid. The library does not directly return non-HTTP(S) URI contents to the attacker; the chained \"plant a JWKS to forge tokens\" scenario described in the original report requires additional application-layer flaws (attacker write access to a filesystem path, untrusted jku derivation) that this fix does not address. This vulnerability is fixed in 2.13.0.",
+        "es": "PyJWT es una implementaci\u00f3n de JSON Web Token en Python. Antes de la versi\u00f3n 2.13.0, PyJWKClient pasa su argumento uri directamente a urllib.request.urlopen(), que utiliza el OpenerDirector predeterminado de la biblioteca est\u00e1ndar de Python, registrando HTTPHandler, HTTPSHandler, FTPHandler, FileHandler y DataHandler. Actualmente no existe una opci\u00f3n documentada para restringir qu\u00e9 esquemas PyJWKClient recuperar\u00e1. Si la ruta de ingesta de URL jku de una aplicaci\u00f3n acepta URL influenciadas por el atacante (por ejemplo, desde el encabezado JWT, archivo de configuraci\u00f3n, par\u00e1metro de flujo OAuth), el atacante puede hacer que PyJWKClient lea archivos locales arbitrarios a trav\u00e9s de file: // (SSRF en el sistema de archivos local), hacer que PyJWKClient intente recuperaciones FTP / data-URI (superficie de SSRF m\u00e1s amplia), o falsificar tokens que PyJWT verifica como v\u00e1lidos. La biblioteca no devuelve directamente contenidos URI que no sean HTTP(S) al atacante; el escenario encadenado de \u2019plantar un JWKS para falsificar tokens\u2019 descrito en el informe original requiere fallas adicionales en la capa de aplicaci\u00f3n (acceso de escritura del atacante a una ruta del sistema de archivos, derivaci\u00f3n jku no confiable) que esta correcci\u00f3n no aborda. Esta vulnerabilidad se corrige en la versi\u00f3n 2.13.0."
+      },
+      "references": [
+        "https://github.com/jpadilla/pyjwt/security/advisories/GHSA-993g-76c3-p5m4"
+      ]
+    },
+    {
       "id": "pygoat:CVE-2026-102270:pyjwt:2.4.0",
       "cve": "CVE-2026-102270",
       "package": "pyjwt",
@@ -4651,28 +4673,6 @@
         "https://github.com/jpadilla/pyjwt/commit/8b4e233a22206b34ec1186e912e75c0b2396ac07",
         "https://github.com/jpadilla/pyjwt/releases/tag/2.14.0",
         "https://github.com/jpadilla/pyjwt/security/advisories/GHSA-jwrc-g2q2-pq5p"
-      ]
-    },
-    {
-      "id": "pygoat:CVE-2026-48522:pyjwt:2.4.0",
-      "cve": "CVE-2026-48522",
-      "package": "pyjwt",
-      "ecosystem": "PyPI",
-      "installed_version": "2.4.0",
-      "fixed_version": "2.13.0",
-      "app": "pygoat",
-      "cvss": 4.2,
-      "epss": 0.00214,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 11,
-      "priority_label": "low",
-      "summary": {
-        "en": "PyJWT is a JSON Web Token implementation in Python. Prior to 2.13.0, PyJWKClient passes its uri argument directly to urllib.request.urlopen() which uses Python stdlib's default OpenerDirector registering HTTPHandler, HTTPSHandler, FTPHandler, FileHandler, and DataHandler. There is currently no documented option to restrict which schemes PyJWKClient will fetch. If an application's jku URL ingestion path accepts attacker-influenced URLs (e.g., from JWT header, configuration file, OAuth flow parameter), the attacker can cause PyJWKClient to read arbitrary local files via file:// (SSRF on local filesystem), cause PyJWKClient to attempt FTP / data-URI fetches (broader SSRF surface), or forge tokens that PyJWT verifies as valid. The library does not directly return non-HTTP(S) URI contents to the attacker; the chained \"plant a JWKS to forge tokens\" scenario described in the original report requires additional application-layer flaws (attacker write access to a filesystem path, untrusted jku derivation) that this fix does not address. This vulnerability is fixed in 2.13.0.",
-        "es": "PyJWT es una implementaci\u00f3n de JSON Web Token en Python. Antes de la versi\u00f3n 2.13.0, PyJWKClient pasa su argumento uri directamente a urllib.request.urlopen(), que utiliza el OpenerDirector predeterminado de la biblioteca est\u00e1ndar de Python, registrando HTTPHandler, HTTPSHandler, FTPHandler, FileHandler y DataHandler. Actualmente no existe una opci\u00f3n documentada para restringir qu\u00e9 esquemas PyJWKClient recuperar\u00e1. Si la ruta de ingesta de URL jku de una aplicaci\u00f3n acepta URL influenciadas por el atacante (por ejemplo, desde el encabezado JWT, archivo de configuraci\u00f3n, par\u00e1metro de flujo OAuth), el atacante puede hacer que PyJWKClient lea archivos locales arbitrarios a trav\u00e9s de file: // (SSRF en el sistema de archivos local), hacer que PyJWKClient intente recuperaciones FTP / data-URI (superficie de SSRF m\u00e1s amplia), o falsificar tokens que PyJWT verifica como v\u00e1lidos. La biblioteca no devuelve directamente contenidos URI que no sean HTTP(S) al atacante; el escenario encadenado de \u2019plantar un JWKS para falsificar tokens\u2019 descrito en el informe original requiere fallas adicionales en la capa de aplicaci\u00f3n (acceso de escritura del atacante a una ruta del sistema de archivos, derivaci\u00f3n jku no confiable) que esta correcci\u00f3n no aborda. Esta vulnerabilidad se corrige en la versi\u00f3n 2.13.0."
-      },
-      "references": [
-        "https://github.com/jpadilla/pyjwt/security/advisories/GHSA-993g-76c3-p5m4"
       ]
     },
     {
@@ -4847,7 +4847,7 @@
       "fixed_version": "46.0.6",
       "app": "pygoat",
       "cvss": 5.3,
-      "epss": 0.00215,
+      "epss": 0.00212,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 13,
@@ -6398,6 +6398,32 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2024-53900:mongoose:4.2.4",
+      "cve": "CVE-2024-53900",
+      "package": "mongoose",
+      "ecosystem": "npm",
+      "installed_version": "4.2.4",
+      "fixed_version": "5.13.23",
+      "app": "nodejs-goof",
+      "cvss": 9.1,
+      "epss": 0.04246,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 26,
+      "priority_label": "medium",
+      "summary": {
+        "en": "Mongoose before 8.8.3 can improperly use $where in match, leading to search injection.",
+        "es": " Mongoose anterior a 8.8.3 puede usar $where incorrectamente en la coincidencia."
+      },
+      "references": [
+        "https://github.com/Automattic/mongoose/blob/master/CHANGELOG.md",
+        "https://github.com/Automattic/mongoose/commit/c9e86bff7eef477da75a29af62a06d41a835a156",
+        "https://github.com/Automattic/mongoose/releases",
+        "https://github.com/advisories/GHSA-m7xq-9374-9rvx",
+        "https://www.npmjs.com/package/mongoose?activeTab=versions"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2019-10746:mixin-deep:1.3.1",
       "cve": "CVE-2019-10746",
       "package": "mixin-deep",
@@ -6420,32 +6446,6 @@
         "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/UXRA365KZCUNXMU3KDH5JN5BEPNIGUKC/",
         "https://snyk.io/vuln/SNYK-JS-MIXINDEEP-450212",
         "https://www.oracle.com//security-alerts/cpujul2021.html"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2024-53900:mongoose:4.2.4",
-      "cve": "CVE-2024-53900",
-      "package": "mongoose",
-      "ecosystem": "npm",
-      "installed_version": "4.2.4",
-      "fixed_version": "5.13.23",
-      "app": "nodejs-goof",
-      "cvss": 9.1,
-      "epss": 0.03402,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 25,
-      "priority_label": "medium",
-      "summary": {
-        "en": "Mongoose before 8.8.3 can improperly use $where in match, leading to search injection.",
-        "es": " Mongoose anterior a 8.8.3 puede usar $where incorrectamente en la coincidencia."
-      },
-      "references": [
-        "https://github.com/Automattic/mongoose/blob/master/CHANGELOG.md",
-        "https://github.com/Automattic/mongoose/commit/c9e86bff7eef477da75a29af62a06d41a835a156",
-        "https://github.com/Automattic/mongoose/releases",
-        "https://github.com/advisories/GHSA-m7xq-9374-9rvx",
-        "https://www.npmjs.com/package/mongoose?activeTab=versions"
       ]
     },
     {
@@ -6701,6 +6701,54 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2019-20920:handlebars:4.0.11",
+      "cve": "CVE-2019-20920",
+      "package": "handlebars",
+      "ecosystem": "npm",
+      "installed_version": "4.0.11",
+      "fixed_version": "4.5.3",
+      "app": "nodejs-goof",
+      "cvss": 8.1,
+      "epss": 0.03031,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 23,
+      "priority_label": "medium",
+      "summary": {
+        "en": "Handlebars before 3.0.8 and 4.x before 4.5.3 is vulnerable to Arbitrary Code Execution. The lookup helper fails to properly validate templates, allowing attackers to submit templates that execute arbitrary JavaScript. This can be used to run arbitrary code on a server processing Handlebars templates or in a victim's browser (effectively serving as XSS).",
+        "es": "Handlebars versiones anteriores a 3.0.8 y versiones 4.x anteriores a 4.5.3, son vulnerables a una ejecuci\u00f3n de c\u00f3digo arbitraria.&#xa0;El asistente de b\u00fasqueda no comprueba apropiadamente las plantillas, permitiendo a atacantes enviar plantillas que ejecutan JavaScript arbitrario.&#xa0;Esto se puede ser usado  para ejecutar c\u00f3digo arbitrario en un servidor que procesa las plantillas de Handlebars o en el navegador de una v\u00edctima (que sirve efectivamente como un XSS)"
+      },
+      "references": [
+        "https://snyk.io/vuln/SNYK-JS-HANDLEBARS-534478",
+        "https://www.npmjs.com/advisories/1316",
+        "https://www.npmjs.com/advisories/1324"
+      ]
+    },
+    {
+      "id": "nodejs-goof:CVE-2019-20920:handlebars:4.0.14",
+      "cve": "CVE-2019-20920",
+      "package": "handlebars",
+      "ecosystem": "npm",
+      "installed_version": "4.0.14",
+      "fixed_version": "4.5.3",
+      "app": "nodejs-goof",
+      "cvss": 8.1,
+      "epss": 0.03031,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 23,
+      "priority_label": "medium",
+      "summary": {
+        "en": "Handlebars before 3.0.8 and 4.x before 4.5.3 is vulnerable to Arbitrary Code Execution. The lookup helper fails to properly validate templates, allowing attackers to submit templates that execute arbitrary JavaScript. This can be used to run arbitrary code on a server processing Handlebars templates or in a victim's browser (effectively serving as XSS).",
+        "es": "Handlebars versiones anteriores a 3.0.8 y versiones 4.x anteriores a 4.5.3, son vulnerables a una ejecuci\u00f3n de c\u00f3digo arbitraria.&#xa0;El asistente de b\u00fasqueda no comprueba apropiadamente las plantillas, permitiendo a atacantes enviar plantillas que ejecutan JavaScript arbitrario.&#xa0;Esto se puede ser usado  para ejecutar c\u00f3digo arbitrario en un servidor que procesa las plantillas de Handlebars o en el navegador de una v\u00edctima (que sirve efectivamente como un XSS)"
+      },
+      "references": [
+        "https://snyk.io/vuln/SNYK-JS-HANDLEBARS-534478",
+        "https://www.npmjs.com/advisories/1316",
+        "https://www.npmjs.com/advisories/1324"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2026-4800:lodash:4.17.10",
       "cve": "CVE-2026-4800",
       "package": "lodash",
@@ -6709,7 +6757,7 @@
       "fixed_version": "4.18.0",
       "app": "nodejs-goof",
       "cvss": 8.1,
-      "epss": 0.03067,
+      "epss": 0.03023,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 23,
@@ -6810,7 +6858,7 @@
       "fixed_version": "4.18.0",
       "app": "nodejs-goof",
       "cvss": 8.1,
-      "epss": 0.03067,
+      "epss": 0.03023,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 23,
@@ -6911,7 +6959,7 @@
       "fixed_version": "4.18.0",
       "app": "nodejs-goof",
       "cvss": 8.1,
-      "epss": 0.03067,
+      "epss": 0.03023,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 23,
@@ -7001,54 +7049,6 @@
         "https://access.redhat.com/security/cve/CVE-2026-4800",
         "https://bugzilla.redhat.com/show_bug.cgi?id=2453496",
         "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-4800.json"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2019-20920:handlebars:4.0.11",
-      "cve": "CVE-2019-20920",
-      "package": "handlebars",
-      "ecosystem": "npm",
-      "installed_version": "4.0.11",
-      "fixed_version": "4.5.3",
-      "app": "nodejs-goof",
-      "cvss": 8.1,
-      "epss": 0.03031,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 23,
-      "priority_label": "medium",
-      "summary": {
-        "en": "Handlebars before 3.0.8 and 4.x before 4.5.3 is vulnerable to Arbitrary Code Execution. The lookup helper fails to properly validate templates, allowing attackers to submit templates that execute arbitrary JavaScript. This can be used to run arbitrary code on a server processing Handlebars templates or in a victim's browser (effectively serving as XSS).",
-        "es": "Handlebars versiones anteriores a 3.0.8 y versiones 4.x anteriores a 4.5.3, son vulnerables a una ejecuci\u00f3n de c\u00f3digo arbitraria.&#xa0;El asistente de b\u00fasqueda no comprueba apropiadamente las plantillas, permitiendo a atacantes enviar plantillas que ejecutan JavaScript arbitrario.&#xa0;Esto se puede ser usado  para ejecutar c\u00f3digo arbitrario en un servidor que procesa las plantillas de Handlebars o en el navegador de una v\u00edctima (que sirve efectivamente como un XSS)"
-      },
-      "references": [
-        "https://snyk.io/vuln/SNYK-JS-HANDLEBARS-534478",
-        "https://www.npmjs.com/advisories/1316",
-        "https://www.npmjs.com/advisories/1324"
-      ]
-    },
-    {
-      "id": "nodejs-goof:CVE-2019-20920:handlebars:4.0.14",
-      "cve": "CVE-2019-20920",
-      "package": "handlebars",
-      "ecosystem": "npm",
-      "installed_version": "4.0.14",
-      "fixed_version": "4.5.3",
-      "app": "nodejs-goof",
-      "cvss": 8.1,
-      "epss": 0.03031,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 23,
-      "priority_label": "medium",
-      "summary": {
-        "en": "Handlebars before 3.0.8 and 4.x before 4.5.3 is vulnerable to Arbitrary Code Execution. The lookup helper fails to properly validate templates, allowing attackers to submit templates that execute arbitrary JavaScript. This can be used to run arbitrary code on a server processing Handlebars templates or in a victim's browser (effectively serving as XSS).",
-        "es": "Handlebars versiones anteriores a 3.0.8 y versiones 4.x anteriores a 4.5.3, son vulnerables a una ejecuci\u00f3n de c\u00f3digo arbitraria.&#xa0;El asistente de b\u00fasqueda no comprueba apropiadamente las plantillas, permitiendo a atacantes enviar plantillas que ejecutan JavaScript arbitrario.&#xa0;Esto se puede ser usado  para ejecutar c\u00f3digo arbitrario en un servidor que procesa las plantillas de Handlebars o en el navegador de una v\u00edctima (que sirve efectivamente como un XSS)"
-      },
-      "references": [
-        "https://snyk.io/vuln/SNYK-JS-HANDLEBARS-534478",
-        "https://www.npmjs.com/advisories/1316",
-        "https://www.npmjs.com/advisories/1324"
       ]
     },
     {
@@ -9791,6 +9791,34 @@
       ]
     },
     {
+      "id": "nodejs-goof:CVE-2023-45133:babel-traverse:6.26.0",
+      "cve": "CVE-2023-45133",
+      "package": "babel-traverse",
+      "ecosystem": "npm",
+      "installed_version": "6.26.0",
+      "fixed_version": null,
+      "app": "nodejs-goof",
+      "cvss": 9.3,
+      "epss": 0.00488,
+      "in_kev": false,
+      "kev_date_added": null,
+      "priority_score": 24,
+      "priority_label": "medium",
+      "summary": {
+        "en": "Babel is a compiler for writingJavaScript. In `@babel/traverse` prior to versions 7.23.2 and 8.0.0-alpha.4 and all versions of `babel-traverse`, using Babel to compile code that was specifically crafted by an attacker can lead to arbitrary code execution during compilation, when using plugins that rely on the `path.evaluate()`or `path.evaluateTruthy()` internal Babel methods. Known affected plugins are `@babel/plugin-transform-runtime`; `@babel/preset-env` when using its `useBuiltIns` option; and any \"polyfill provider\" plugin that depends on `@babel/helper-define-polyfill-provider`, such as `babel-plugin-polyfill-corejs3`, `babel-plugin-polyfill-corejs2`, `babel-plugin-polyfill-es-shims`, `babel-plugin-polyfill-regenerator`. No other plugins under the `@babel/` namespace are impacted, but third-party plugins might be. Users that only compile trusted code are not impacted. The vulnerability has been fixed in `@babel/traverse@7.23.2` and `@babel/traverse@8.0.0-alpha.4`. Those who cannot upgrade `@babel/traverse` and are using one of the affected packages mentioned above should upgrade them to their latest version to avoid triggering the vulnerable code path in affected `@babel/traverse` versions: `@babel/plugin-transform-runtime` v7.23.2, `@babel/preset-env` v7.23.2, `@babel/helper-define-polyfill-provider` v0.4.3, `babel-plugin-polyfill-corejs2` v0.4.6, `babel-plugin-polyfill-corejs3` v0.8.5, `babel-plugin-polyfill-es-shims` v0.10.0, `babel-plugin-polyfill-regenerator` v0.5.3.",
+        "es": "Babel es un compilador para escribir JavaScript. En `@babel/traverse` anterior a las versiones 7.23.2 y 8.0.0-alpha.4 y en todas las versiones de `babel-traverse`, el uso de Babel para compilar c\u00f3digo manipulado espec\u00edficamente por un atacante puede provocar la ejecuci\u00f3n de c\u00f3digo arbitrario durante compilaci\u00f3n, cuando se utilizan complementos que se basan en los m\u00e9todos internos de Babel `path.evaluate()`o `path.evaluateTruthy()`. Los complementos afectados conocidos son `@babel/plugin-transform-runtime`; `@babel/preset-env` cuando se usa su opci\u00f3n `useBuiltIns`; y cualquier complemento de \"proveedor de polyfill\" que dependa de `@babel/helper-define-polyfill-provider`, como `babel-plugin-polyfill-corejs3`, `babel-plugin-polyfill-corejs2`, `babel-plugin- polyfill-es-shims`, `babel-plugin-polyfill-regenerator`. Ning\u00fan otro complemento bajo el espacio de nombres `@babel/` se ve afectado, pero los complementos de terceros podr\u00edan verse afectados. Los usuarios que solo compilan c\u00f3digo confiable no se ven afectados. La vulnerabilidad se ha solucionado en `@babel/traverse@7.23.2` y `@babel/traverse@8.0.0-alpha.4`. Aquellos que no puedan actualizar `@babel/traverse` y est\u00e9n usando uno de los paquetes afectados mencionados anteriormente deben actualizarlos a su \u00faltima versi\u00f3n para evitar activar la ruta de c\u00f3digo vulnerable en las versiones afectadas `@babel/traverse`: `@babel/plugin- transform-runtime` v7.23.2, `@babel/preset-env` v7.23.2, `@babel/helper-define-polyfill-provider` v0.4.3, `babel-plugin-polyfill-corejs2` v0.4.6, ` babel-plugin-polyfill-corejs3` v0.8.5, `babel-plugin-polyfill-es-shims` v0.10.0, `babel-plugin-polyfill-regenerator` v0.5.3."
+      },
+      "references": [
+        "https://github.com/babel/babel/commit/b13376b346946e3f62fc0848c1d2a23223314c82",
+        "https://github.com/babel/babel/pull/16033",
+        "https://github.com/babel/babel/releases/tag/v7.23.2",
+        "https://github.com/babel/babel/releases/tag/v8.0.0-alpha.4",
+        "https://github.com/babel/babel/security/advisories/GHSA-67hx-6x53-jw92",
+        "https://lists.debian.org/debian-lts-announce/2023/10/msg00026.html",
+        "https://www.debian.org/security/2023/dsa-5528"
+      ]
+    },
+    {
       "id": "nodejs-goof:CVE-2021-32822:hbs:4.0.4",
       "cve": "CVE-2021-32822",
       "package": "hbs",
@@ -9891,34 +9919,6 @@
       ]
     },
     {
-      "id": "nodejs-goof:CVE-2023-45133:babel-traverse:6.26.0",
-      "cve": "CVE-2023-45133",
-      "package": "babel-traverse",
-      "ecosystem": "npm",
-      "installed_version": "6.26.0",
-      "fixed_version": null,
-      "app": "nodejs-goof",
-      "cvss": 9.3,
-      "epss": 0.00461,
-      "in_kev": false,
-      "kev_date_added": null,
-      "priority_score": 24,
-      "priority_label": "medium",
-      "summary": {
-        "en": "Babel is a compiler for writingJavaScript. In `@babel/traverse` prior to versions 7.23.2 and 8.0.0-alpha.4 and all versions of `babel-traverse`, using Babel to compile code that was specifically crafted by an attacker can lead to arbitrary code execution during compilation, when using plugins that rely on the `path.evaluate()`or `path.evaluateTruthy()` internal Babel methods. Known affected plugins are `@babel/plugin-transform-runtime`; `@babel/preset-env` when using its `useBuiltIns` option; and any \"polyfill provider\" plugin that depends on `@babel/helper-define-polyfill-provider`, such as `babel-plugin-polyfill-corejs3`, `babel-plugin-polyfill-corejs2`, `babel-plugin-polyfill-es-shims`, `babel-plugin-polyfill-regenerator`. No other plugins under the `@babel/` namespace are impacted, but third-party plugins might be. Users that only compile trusted code are not impacted. The vulnerability has been fixed in `@babel/traverse@7.23.2` and `@babel/traverse@8.0.0-alpha.4`. Those who cannot upgrade `@babel/traverse` and are using one of the affected packages mentioned above should upgrade them to their latest version to avoid triggering the vulnerable code path in affected `@babel/traverse` versions: `@babel/plugin-transform-runtime` v7.23.2, `@babel/preset-env` v7.23.2, `@babel/helper-define-polyfill-provider` v0.4.3, `babel-plugin-polyfill-corejs2` v0.4.6, `babel-plugin-polyfill-corejs3` v0.8.5, `babel-plugin-polyfill-es-shims` v0.10.0, `babel-plugin-polyfill-regenerator` v0.5.3.",
-        "es": "Babel es un compilador para escribir JavaScript. En `@babel/traverse` anterior a las versiones 7.23.2 y 8.0.0-alpha.4 y en todas las versiones de `babel-traverse`, el uso de Babel para compilar c\u00f3digo manipulado espec\u00edficamente por un atacante puede provocar la ejecuci\u00f3n de c\u00f3digo arbitrario durante compilaci\u00f3n, cuando se utilizan complementos que se basan en los m\u00e9todos internos de Babel `path.evaluate()`o `path.evaluateTruthy()`. Los complementos afectados conocidos son `@babel/plugin-transform-runtime`; `@babel/preset-env` cuando se usa su opci\u00f3n `useBuiltIns`; y cualquier complemento de \"proveedor de polyfill\" que dependa de `@babel/helper-define-polyfill-provider`, como `babel-plugin-polyfill-corejs3`, `babel-plugin-polyfill-corejs2`, `babel-plugin- polyfill-es-shims`, `babel-plugin-polyfill-regenerator`. Ning\u00fan otro complemento bajo el espacio de nombres `@babel/` se ve afectado, pero los complementos de terceros podr\u00edan verse afectados. Los usuarios que solo compilan c\u00f3digo confiable no se ven afectados. La vulnerabilidad se ha solucionado en `@babel/traverse@7.23.2` y `@babel/traverse@8.0.0-alpha.4`. Aquellos que no puedan actualizar `@babel/traverse` y est\u00e9n usando uno de los paquetes afectados mencionados anteriormente deben actualizarlos a su \u00faltima versi\u00f3n para evitar activar la ruta de c\u00f3digo vulnerable en las versiones afectadas `@babel/traverse`: `@babel/plugin- transform-runtime` v7.23.2, `@babel/preset-env` v7.23.2, `@babel/helper-define-polyfill-provider` v0.4.3, `babel-plugin-polyfill-corejs2` v0.4.6, ` babel-plugin-polyfill-corejs3` v0.8.5, `babel-plugin-polyfill-es-shims` v0.10.0, `babel-plugin-polyfill-regenerator` v0.5.3."
-      },
-      "references": [
-        "https://github.com/babel/babel/commit/b13376b346946e3f62fc0848c1d2a23223314c82",
-        "https://github.com/babel/babel/pull/16033",
-        "https://github.com/babel/babel/releases/tag/v7.23.2",
-        "https://github.com/babel/babel/releases/tag/v8.0.0-alpha.4",
-        "https://github.com/babel/babel/security/advisories/GHSA-67hx-6x53-jw92",
-        "https://lists.debian.org/debian-lts-announce/2023/10/msg00026.html",
-        "https://www.debian.org/security/2023/dsa-5528"
-      ]
-    },
-    {
       "id": "nodejs-goof:CVE-2026-111181:body-parser:1.9.0",
       "cve": "CVE-2026-111181",
       "package": "body-parser",
@@ -9977,7 +9977,7 @@
       "fixed_version": null,
       "app": "nodejs-goof",
       "cvss": 6.1,
-      "epss": 0.00719,
+      "epss": 0.00727,
       "in_kev": false,
       "kev_date_added": null,
       "priority_score": 16,
@@ -11520,12 +11520,6 @@
   ],
   "history": [
     {
-      "date": "2026-11-24",
-      "findings_total": 394,
-      "critical": 3,
-      "high": 3
-    },
-    {
       "date": "2026-11-25",
       "findings_total": 394,
       "critical": 3,
@@ -11695,6 +11689,12 @@
     },
     {
       "date": "2026-12-25",
+      "findings_total": 414,
+      "critical": 3,
+      "high": 4
+    },
+    {
+      "date": "2026-12-26",
       "findings_total": 414,
       "critical": 3,
       "high": 4
